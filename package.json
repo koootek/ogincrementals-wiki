@@ -1,0 +1,13 @@
+{
+  "name": "og-incrementals-wiki",
+  "version": "1.0.0",
+  "description": "OG Incrementals Wiki (static site)",
+  "scripts": {
+    "build:search": "pagefind --site .",
+    "serve": "pagefind --site . --serve"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
+  },
+  "private": true
+}

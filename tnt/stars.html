@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stars &amp; Star Tree - TNT Incremental 2">
+    <title>Stars &amp; Star Tree - TNT Incremental 2</title>
+    <link rel="icon" href="../assets/og.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./gradients.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html">
+            <img src="../assets/og.png" alt="" width="40" height="40">
+            <h2>OG Incrementals Wiki</h2>
+        </a>
+    </header>
+
+    <main class="article" data-pagefind-body data-pagefind-filter="Area:General">
+<nav class="breadcrumb" data-pagefind-ignore><a href="../tnt.html">TNT Incremental 2</a> / <span>Stars &amp; Star Tree</span></nav>
+<h1>Stars &amp; Star Tree</h1>
+<aside class="infobox" data-pagefind-ignore>
+<h3>Stars</h3>
+<table>
+<tr><td><b>Currency</b></td><td><span class="g g-Stars">Stars</span></td></tr>
+<tr><td><b>Passive gain</b></td><td>1 every 60 s</td></tr>
+<tr><td><b>Boosted by</b></td><td><span class="g g-StarGain">Star Gain</span>, <span class="g g-StarSpeed">Star Speed</span></td></tr>
+<tr><td><b>Star Tree nodes</b></td><td>63</td></tr>
+</table>
+</aside><p class="lead"><span class="g g-Stars">Stars</span> are earned over time (1 Star every 60 seconds at base, multiplied by <span class="g g-StarGain">Star Gain</span>). They are spent on the Star Tree, a large hexagon upgrade tree opened from the Stars menu.</p>
+<section>
+<h2 id="tree">Star Tree</h2>
+<p>The tree as it looks in game: each hexagon is one perk, placed next to the perk it needs. The tint is the perk colour; the top line is the level, the middle the perk name (an icon in game) and the bottom line the price of the first level. Click a hexagon to jump to its row.</p><p class="tree-hint" data-pagefind-ignore>Swipe sideways to see the whole tree.</p><div class="scroll tree-wrap star-wrap"><svg data-pagefind-ignore class="hexmap star" viewBox="-532 -1323 1142 2060" width="1142" role="img" aria-label="Star Tree layout">
+<style>
+.hexmap.star text{font-family:"Gotham SSm","Gotham","Montserrat","Arial Black","Segoe UI",Arial,sans-serif;text-anchor:middle;fill:#fff;paint-order:stroke;stroke-linejoin:round;pointer-events:none}
+.hexmap.star .st-hex{stroke:#1a0b00;stroke-opacity:.85;stroke-width:3;filter:url(#st-shadow)}
+.hexmap.star .st-bevel{fill:none;stroke:#fff;stroke-opacity:.22;stroke-width:2}
+.hexmap.star .st-glow{opacity:.28;filter:url(#st-blur)}
+.hexmap.star .st-lvl{font-size:15px;font-weight:700;stroke:#000;stroke-opacity:.55;stroke-width:3px}
+.hexmap.star .st-name{font-weight:800;stroke:#000;stroke-opacity:.6;stroke-width:2.6px}
+.hexmap.star .st-price{font-size:13.5px;font-weight:800;stroke:#000;stroke-opacity:.6;stroke-width:3px}
+.hexmap.star .st-star{fill:url(#st-cost)}
+.hexmap.star a .st-hex{transition:stroke .12s}
+.hexmap.star a:hover .st-hex,.hexmap.star a:focus .st-hex{stroke:#fff;stroke-opacity:1;stroke-width:4}
+.hexmap.star a:hover .st-bevel,.hexmap.star a:focus .st-bevel{stroke:#fff;stroke-width:2;stroke-opacity:.22}
+</style>
+<defs><linearGradient id="st-bg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#141209"/><stop offset="1" stop-color="#000000"/></linearGradient><linearGradient id="st-cost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFBB0F"/><stop offset="0.5181" stop-color="#FFEDD0"/><stop offset="0.5389" stop-color="#FFD294"/><stop offset="1" stop-color="#FFA60C"/></linearGradient><linearGradient id="st-TheTree" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarExplosionMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EB2E00"/><stop offset="1" stop-color="#EB280E"/></linearGradient><linearGradient id="st-StarRebirthMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#AA3F00"/><stop offset="1" stop-color="#AA3745"/></linearGradient><linearGradient id="st-StarTapMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3C8500"/><stop offset="1" stop-color="#3C7445"/></linearGradient><linearGradient id="st-StarTapXp" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#00A400"/><stop offset="1" stop-color="#008F45"/></linearGradient><linearGradient id="st-StarAutoTapSpeed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#872A00"/><stop offset="1" stop-color="#872545"/></linearGradient><linearGradient id="st-StarMultiV" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarRuneLuck" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF5400"/><stop offset="1" stop-color="#FF4936"/></linearGradient><linearGradient id="st-StarRuneBulk" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8300"/><stop offset="1" stop-color="#FF7200"/></linearGradient><linearGradient id="st-StarRuneSpeed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF0E00"/><stop offset="1" stop-color="#FF0C19"/></linearGradient><linearGradient id="st-StarSpeedMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarRarityLuck" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C41C00"/><stop offset="1" stop-color="#C41829"/></linearGradient><linearGradient id="st-StarRaritySpeed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7D2A00"/><stop offset="1" stop-color="#7D253C"/></linearGradient><linearGradient id="st-StarSquares" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF9600"/><stop offset="1" stop-color="#FF8200"/></linearGradient><linearGradient id="st-StarMeshes" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#008900"/><stop offset="1" stop-color="#007745"/></linearGradient><linearGradient id="st-StarMulti6" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarLogsII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF7100"/><stop offset="1" stop-color="#FF6215"/></linearGradient><linearGradient id="st-StarSwingSpeed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF7100"/><stop offset="1" stop-color="#FF6215"/></linearGradient><linearGradient id="st-StarMoreCoal" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8C6F00"/><stop offset="1" stop-color="#8C612D"/></linearGradient><linearGradient id="st-StarPlotXpII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF9600"/><stop offset="1" stop-color="#FF8200"/></linearGradient><linearGradient id="st-StarCirclesII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#D75000"/><stop offset="1" stop-color="#D74645"/></linearGradient><linearGradient id="st-StarMoreExplosions" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EB2E00"/><stop offset="1" stop-color="#EB280E"/></linearGradient><linearGradient id="st-StarTicketMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF7000"/><stop offset="1" stop-color="#FF610C"/></linearGradient><linearGradient id="st-StarExplosionSpeed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF2A00"/><stop offset="1" stop-color="#FF2503"/></linearGradient><linearGradient id="st-StarFasterStars" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarSilverCoins" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C89000"/><stop offset="1" stop-color="#C87D3A"/></linearGradient><linearGradient id="st-StarSilverCoinsII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C89000"/><stop offset="1" stop-color="#C87D3A"/></linearGradient><linearGradient id="st-StarKitchenRuneLuck" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF5400"/><stop offset="1" stop-color="#FF4936"/></linearGradient><linearGradient id="st-StarKitchenRuneBulk" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8300"/><stop offset="1" stop-color="#FF7200"/></linearGradient><linearGradient id="st-StarKitchenRuneSpeed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF0E00"/><stop offset="1" stop-color="#FF0C19"/></linearGradient><linearGradient id="st-StarMulti9" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarIntervalCut" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarMultiII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarEnergy" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF9600"/><stop offset="1" stop-color="#FF8200"/></linearGradient><linearGradient id="st-StarLightning" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8C8600"/><stop offset="1" stop-color="#8C7545"/></linearGradient><linearGradient id="st-StarLightningII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8C8600"/><stop offset="1" stop-color="#8C7545"/></linearGradient><linearGradient id="st-StarMaterial" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF6900"/><stop offset="1" stop-color="#FF5C10"/></linearGradient><linearGradient id="st-StarExplosionMultiII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EB2E00"/><stop offset="1" stop-color="#EB280E"/></linearGradient><linearGradient id="st-StarIntervalCutII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarMultiIII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarMultiIV" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarOreMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8C6F00"/><stop offset="1" stop-color="#8C612D"/></linearGradient><linearGradient id="st-StarCoinMulti" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8C00"/><stop offset="1" stop-color="#FF7A10"/></linearGradient><linearGradient id="st-StarPickaxeDamage" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6E7E00"/><stop offset="1" stop-color="#6E6E45"/></linearGradient><linearGradient id="st-StarOreRespawn" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#789A00"/><stop offset="1" stop-color="#788726"/></linearGradient><linearGradient id="st-StarCoinMultiII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8C00"/><stop offset="1" stop-color="#FF7A10"/></linearGradient><linearGradient id="st-StarPickaxeDamageII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6E7E00"/><stop offset="1" stop-color="#6E6E45"/></linearGradient><linearGradient id="st-StarSand" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F08C00"/><stop offset="1" stop-color="#F07A20"/></linearGradient><linearGradient id="st-StarDigSpeed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F08C00"/><stop offset="1" stop-color="#F07A20"/></linearGradient><linearGradient id="st-StarSandII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F08C00"/><stop offset="1" stop-color="#F07A20"/></linearGradient><linearGradient id="st-StarCoinMultiIII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8C00"/><stop offset="1" stop-color="#FF7A10"/></linearGradient><linearGradient id="st-StarExplosionMultiIII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EB2E00"/><stop offset="1" stop-color="#EB280E"/></linearGradient><linearGradient id="st-StarGoldNuggets" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8C00"/><stop offset="1" stop-color="#FF7A10"/></linearGradient><linearGradient id="st-StarOreSellValue" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8C00"/><stop offset="1" stop-color="#FF7A10"/></linearGradient><linearGradient id="st-StarCoinMultiIV" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8C00"/><stop offset="1" stop-color="#FF7A10"/></linearGradient><linearGradient id="st-StarPickaxeDamageIII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6E7E00"/><stop offset="1" stop-color="#6E6E45"/></linearGradient><linearGradient id="st-StarMulti7" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarMulti8" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF780E"/></linearGradient><linearGradient id="st-StarRuneLuckII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF5400"/><stop offset="1" stop-color="#FF4936"/></linearGradient><linearGradient id="st-StarRuneBulkII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF8300"/><stop offset="1" stop-color="#FF7200"/></linearGradient><linearGradient id="st-StarRuneSpeedII" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF0E00"/><stop offset="1" stop-color="#FF0C19"/></linearGradient><linearGradient id="st-StarEnchantLuck" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF5400"/><stop offset="1" stop-color="#FF493C"/></linearGradient><filter id="st-shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#000" flood-opacity=".55"/></filter><filter id="st-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<a href="#node-StarIntervalCutII" id="tree-StarIntervalCutII"><title>Faster Stars 2: Stars arrive -2.5s → -7.5s sooner</title><polygon class="st-hex" points="130.9,-313.0 181.0,-313.0 205.9,-270.2 181.0,-227.4 130.9,-227.4 106.1,-270.2" fill="url(#st-StarIntervalCutII)"/><polygon class="st-bevel" points="133.9,-307.9 178.0,-307.9 199.9,-270.2 178.0,-232.5 133.9,-232.5 112.1,-270.2"/><ellipse class="st-glow" cx="156.0" cy="-269.2" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="156.0" y="-291.8">0/3</text><text class="st-name" x="156.0" y="-271.3" font-size="13.0">Faster</text><text class="st-name" x="156.0" y="-257.7" font-size="13.0">Stars 2</text><text class="st-price" x="156.0" y="-238.5"><tspan class="st-star">★</tspan> 75</text></a>
+<a href="#node-TheTree" id="tree-TheTree"><title>The Tree: Starts the Star Tree</title><polygon class="st-hex" points="-25.1,-42.8 25.0,-42.8 49.9,0.0 25.0,42.8 -25.1,42.8 -49.9,0.0" fill="url(#st-TheTree)"/><polygon class="st-bevel" points="-22.1,-37.7 22.0,-37.7 43.9,0.0 22.0,37.7 -22.1,37.7 -43.9,0.0"/><ellipse class="st-glow" cx="0.0" cy="1.0" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="0.0" y="-21.6">0/1</text><text class="st-name" x="0.0" y="6.4" font-size="15.0">The Tree</text><text class="st-price" x="0.0" y="31.7"><tspan class="st-star">★</tspan> 0</text></a>
+<a href="#node-StarMulti" id="tree-StarMulti"><title>Star Multi: Multiplies stars gained by x1.5 → x7.59</title><polygon class="st-hex" points="-25.1,-132.9 25.0,-132.9 49.9,-90.1 25.0,-47.3 -25.1,-47.3 -49.9,-90.1" fill="url(#st-StarMulti)"/><polygon class="st-bevel" points="-22.1,-127.7 22.0,-127.7 43.9,-90.1 22.0,-52.4 -22.1,-52.4 -43.9,-90.1"/><ellipse class="st-glow" cx="0.0" cy="-89.1" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="0.0" y="-111.7">0/5</text><text class="st-name" x="0.0" y="-91.2" font-size="13.0">Star</text><text class="st-name" x="0.0" y="-77.6" font-size="13.0">Multi</text><text class="st-price" x="0.0" y="-58.4"><tspan class="st-star">★</tspan> 1</text></a>
+<a href="#node-StarIntervalCut" id="tree-StarIntervalCut"><title>Faster Stars: Stars arrive -5s → -15s sooner</title><polygon class="st-hex" points="52.9,-177.9 103.0,-177.9 127.9,-135.1 103.0,-92.3 52.9,-92.3 28.1,-135.1" fill="url(#st-StarIntervalCut)"/><polygon class="st-bevel" points="55.9,-172.8 100.0,-172.8 121.9,-135.1 100.0,-97.4 55.9,-97.4 34.1,-135.1"/><ellipse class="st-glow" cx="78.0" cy="-134.1" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="78.0" y="-156.7">0/3</text><text class="st-name" x="78.0" y="-136.2" font-size="13.0">Faster</text><text class="st-name" x="78.0" y="-122.6" font-size="13.0">Stars</text><text class="st-price" x="78.0" y="-103.4"><tspan class="st-star">★</tspan> 5</text></a>
+<a href="#node-StarMultiII" id="tree-StarMultiII"><title>Star Multi 2: Multiplies stars gained by x1.75 → x4.75</title><polygon class="st-hex" points="52.9,-268.0 103.0,-268.0 127.9,-225.2 103.0,-182.4 52.9,-182.4 28.1,-225.2" fill="url(#st-StarMultiII)"/><polygon class="st-bevel" points="55.9,-262.8 100.0,-262.8 121.9,-225.2 100.0,-187.5 55.9,-187.5 34.1,-225.2"/><ellipse class="st-glow" cx="78.0" cy="-224.2" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="78.0" y="-246.8">0/5</text><text class="st-name" x="78.0" y="-226.3" font-size="13.0">Star</text><text class="st-name" x="78.0" y="-212.7" font-size="13.0">Multi 2</text><text class="st-price" x="78.0" y="-193.5"><tspan class="st-star">★</tspan> 12</text></a>
+<a href="#node-StarAutoTapSpeed" id="tree-StarAutoTapSpeed"><title>Faster Auto Taps: Auto taps fire 10% → 50% faster</title><polygon class="st-hex" points="286.9,47.3 337.0,47.3 361.9,90.1 337.0,132.9 286.9,132.9 262.1,90.1" fill="url(#st-StarAutoTapSpeed)"/><polygon class="st-bevel" points="289.9,52.4 334.0,52.4 355.9,90.1 334.0,127.7 289.9,127.7 268.1,90.1"/><ellipse class="st-glow" cx="312.0" cy="91.1" rx="27" ry="20" fill="#873CFF"/><text class="st-lvl" x="312.0" y="68.4">0/5</text><text class="st-name" x="312.0" y="88.9" font-size="13.0">Faster</text><text class="st-name" x="312.0" y="102.6" font-size="13.0">Auto Taps</text><text class="st-price" x="312.0" y="121.7"><tspan class="st-star">★</tspan> 1k</text></a>
+<a href="#node-StarCirclesII" id="tree-StarCirclesII"><title>Circles Multi: Multiplies circles by x1.25 → x9.31</title><polygon class="st-hex" points="-337.1,-132.9 -287.0,-132.9 -262.1,-90.1 -287.0,-47.3 -337.1,-47.3 -361.9,-90.1" fill="url(#st-StarCirclesII)"/><polygon class="st-bevel" points="-334.1,-127.7 -290.0,-127.7 -268.1,-90.1 -290.0,-52.4 -334.1,-52.4 -355.9,-90.1"/><ellipse class="st-glow" cx="-312.0" cy="-89.1" rx="27" ry="20" fill="#D772FF"/><text class="st-lvl" x="-312.0" y="-111.7">0/10</text><text class="st-name" x="-312.0" y="-91.2" font-size="13.0">Circles</text><text class="st-name" x="-312.0" y="-77.6" font-size="13.0">Multi</text><text class="st-price" x="-312.0" y="-58.4"><tspan class="st-star">★</tspan> 1k</text></a>
+<a href="#node-StarCoinMulti" id="tree-StarCoinMulti"><title>Coin Multi: Multiplies coins gained by x1.1 → x1.61</title><polygon class="st-hex" points="208.9,-448.1 259.0,-448.1 283.9,-405.3 259.0,-362.5 208.9,-362.5 184.1,-405.3" fill="url(#st-StarCoinMulti)"/><polygon class="st-bevel" points="211.9,-443.0 256.0,-443.0 277.9,-405.3 256.0,-367.6 211.9,-367.6 190.1,-405.3"/><ellipse class="st-glow" cx="234.0" cy="-404.3" rx="27" ry="20" fill="#FFC83C"/><text class="st-lvl" x="234.0" y="-426.9">0/5</text><text class="st-name" x="234.0" y="-406.4" font-size="13.0">Coin</text><text class="st-name" x="234.0" y="-392.8" font-size="13.0">Multi</text><text class="st-price" x="234.0" y="-373.6"><tspan class="st-star">★</tspan> 35M</text></a>
+<a href="#node-StarCoinMultiII" id="tree-StarCoinMultiII"><title>Coin Multi 2: Multiplies coins gained by x1.25 → x9.31</title><polygon class="st-hex" points="52.9,-628.2 103.0,-628.2 127.9,-585.4 103.0,-542.6 52.9,-542.6 28.1,-585.4" fill="url(#st-StarCoinMultiII)"/><polygon class="st-bevel" points="55.9,-623.1 100.0,-623.1 121.9,-585.4 100.0,-547.8 55.9,-547.8 34.1,-585.4"/><ellipse class="st-glow" cx="78.0" cy="-584.4" rx="27" ry="20" fill="#FFC83C"/><text class="st-lvl" x="78.0" y="-607.1">0/10</text><text class="st-name" x="78.0" y="-586.6" font-size="13.0">Coin</text><text class="st-name" x="78.0" y="-572.9" font-size="13.0">Multi 2</text><text class="st-price" x="78.0" y="-553.8"><tspan class="st-star">★</tspan> 200M</text></a>
+<a href="#node-StarCoinMultiIII" id="tree-StarCoinMultiIII"><title>Coin Multi 3: Multiplies coins gained by x2.5 → x16</title><polygon class="st-hex" points="208.9,-988.5 259.0,-988.5 283.9,-945.7 259.0,-902.9 208.9,-902.9 184.1,-945.7" fill="url(#st-StarCoinMultiIII)"/><polygon class="st-bevel" points="211.9,-983.4 256.0,-983.4 277.9,-945.7 256.0,-908.0 211.9,-908.0 190.1,-945.7"/><ellipse class="st-glow" cx="234.0" cy="-944.7" rx="27" ry="20" fill="#FFC83C"/><text class="st-lvl" x="234.0" y="-967.3">0/10</text><text class="st-name" x="234.0" y="-946.8" font-size="13.0">Coin</text><text class="st-name" x="234.0" y="-933.2" font-size="13.0">Multi 3</text><text class="st-price" x="234.0" y="-914.0"><tspan class="st-star">★</tspan> 1B</text></a>
+<a href="#node-StarCoinMultiIV" id="tree-StarCoinMultiIV"><title>Coin Multi 4: Multiplies coins gained by x1.5 → x7.59</title><polygon class="st-hex" points="130.9,-1303.7 181.0,-1303.7 205.9,-1260.9 181.0,-1218.1 130.9,-1218.1 106.1,-1260.9" fill="url(#st-StarCoinMultiIV)"/><polygon class="st-bevel" points="133.9,-1298.6 178.0,-1298.6 199.9,-1260.9 178.0,-1223.3 133.9,-1223.3 112.1,-1260.9"/><ellipse class="st-glow" cx="156.0" cy="-1259.9" rx="27" ry="20" fill="#FFC83C"/><text class="st-lvl" x="156.0" y="-1282.6">0/5</text><text class="st-name" x="156.0" y="-1262.1" font-size="13.0">Coin</text><text class="st-name" x="156.0" y="-1248.4" font-size="13.0">Multi 4</text><text class="st-price" x="156.0" y="-1229.3"><tspan class="st-star">★</tspan> 15B</text></a>
+<a href="#node-StarDigSpeed" id="tree-StarDigSpeed"><title>Digging Speed: Digs sand +5% → +25% faster</title><polygon class="st-hex" points="130.9,-853.4 181.0,-853.4 205.9,-810.6 181.0,-767.8 130.9,-767.8 106.1,-810.6" fill="url(#st-StarDigSpeed)"/><polygon class="st-bevel" points="133.9,-848.3 178.0,-848.3 199.9,-810.6 178.0,-772.9 133.9,-772.9 112.1,-810.6"/><ellipse class="st-glow" cx="156.0" cy="-809.6" rx="27" ry="20" fill="#F0C878"/><text class="st-lvl" x="156.0" y="-832.2">0/5</text><text class="st-name" x="156.0" y="-811.7" font-size="13.0">Digging</text><text class="st-name" x="156.0" y="-798.1" font-size="13.0">Speed</text><text class="st-price" x="156.0" y="-778.9"><tspan class="st-star">★</tspan> 600M</text></a>
+<a href="#node-StarEnchantLuck" id="tree-StarEnchantLuck"><title>Pickaxe Enchant Luck: Raises pickaxe enchant luck by +5% → +25%</title><polygon class="st-hex" points="364.9,-718.3 415.0,-718.3 439.9,-675.5 415.0,-632.7 364.9,-632.7 340.1,-675.5" fill="url(#st-StarEnchantLuck)"/><polygon class="st-bevel" points="367.9,-713.2 412.0,-713.2 433.9,-675.5 412.0,-637.8 367.9,-637.8 346.1,-675.5"/><ellipse class="st-glow" cx="390.0" cy="-674.5" rx="27" ry="20" fill="#FF78DC"/><text class="st-lvl" x="390.0" y="-697.1">0/5</text><text class="st-name" x="390.0" y="-676.2" font-size="10.6">Pickaxe</text><text class="st-name" x="390.0" y="-665.2" font-size="10.6">Enchant Luck</text><text class="st-price" x="390.0" y="-643.8"><tspan class="st-star">★</tspan> 350M</text></a>
+<a href="#node-StarEnergy" id="tree-StarEnergy"><title>Energy Multi: Multiplies energy by x1.15 → x4.05</title><polygon class="st-hex" points="52.9,-358.0 103.0,-358.0 127.9,-315.2 103.0,-272.4 52.9,-272.4 28.1,-315.2" fill="url(#st-StarEnergy)"/><polygon class="st-bevel" points="55.9,-352.9 100.0,-352.9 121.9,-315.2 100.0,-277.6 55.9,-277.6 34.1,-315.2"/><ellipse class="st-glow" cx="78.0" cy="-314.2" rx="27" ry="20" fill="#FFD501"/><text class="st-lvl" x="78.0" y="-336.9">0/10</text><text class="st-name" x="78.0" y="-316.4" font-size="13.0">Energy</text><text class="st-name" x="78.0" y="-302.7" font-size="13.0">Multi</text><text class="st-price" x="78.0" y="-283.6"><tspan class="st-star">★</tspan> 300k</text></a>
+<a href="#node-StarExplosionMulti" id="tree-StarExplosionMulti"><title>More Explosions: Multiplies explosions by x1.15 → x4.05</title><polygon class="st-hex" points="-25.1,47.3 25.0,47.3 49.9,90.1 25.0,132.9 -25.1,132.9 -49.9,90.1" fill="url(#st-StarExplosionMulti)"/><polygon class="st-bevel" points="-22.1,52.4 22.0,52.4 43.9,90.1 22.0,127.7 -22.1,127.7 -43.9,90.1"/><ellipse class="st-glow" cx="0.0" cy="91.1" rx="27" ry="20" fill="#EB4132"/><text class="st-lvl" x="0.0" y="68.4">0/10</text><text class="st-name" x="0.0" y="89.0" font-size="12.7">More</text><text class="st-name" x="0.0" y="102.3" font-size="12.7">Explosions</text><text class="st-price" x="0.0" y="121.7"><tspan class="st-star">★</tspan> 5</text></a>
+<a href="#node-StarExplosionMultiII" id="tree-StarExplosionMultiII"><title>Explosion Multi: Multiplies explosions by x2 → x32</title><polygon class="st-hex" points="-103.1,-628.2 -53.0,-628.2 -28.1,-585.4 -53.0,-542.6 -103.1,-542.6 -127.9,-585.4" fill="url(#st-StarExplosionMultiII)"/><polygon class="st-bevel" points="-100.1,-623.1 -56.0,-623.1 -34.1,-585.4 -56.0,-547.8 -100.1,-547.8 -121.9,-585.4"/><ellipse class="st-glow" cx="-78.0" cy="-584.4" rx="27" ry="20" fill="#EB4132"/><text class="st-lvl" x="-78.0" y="-607.1">0/5</text><text class="st-name" x="-78.0" y="-586.6" font-size="13.0">Explosion</text><text class="st-name" x="-78.0" y="-572.9" font-size="13.0">Multi</text><text class="st-price" x="-78.0" y="-553.8"><tspan class="st-star">★</tspan> 250k</text></a>
+<a href="#node-StarExplosionMultiIII" id="tree-StarExplosionMultiIII"><title>Explosion Multi 2: Multiplies explosions by x1.5 → x57.67</title><polygon class="st-hex" points="208.9,-1078.6 259.0,-1078.6 283.9,-1035.8 259.0,-993.0 208.9,-993.0 184.1,-1035.8" fill="url(#st-StarExplosionMultiIII)"/><polygon class="st-bevel" points="211.9,-1073.4 256.0,-1073.4 277.9,-1035.8 256.0,-998.1 211.9,-998.1 190.1,-1035.8"/><ellipse class="st-glow" cx="234.0" cy="-1034.8" rx="27" ry="20" fill="#EB4132"/><text class="st-lvl" x="234.0" y="-1057.4">0/10</text><text class="st-name" x="234.0" y="-1036.9" font-size="13.0">Explosion</text><text class="st-name" x="234.0" y="-1023.3" font-size="13.0">Multi 2</text><text class="st-price" x="234.0" y="-1004.1"><tspan class="st-star">★</tspan> 1.2B</text></a>
+<a href="#node-StarExplosionSpeed" id="tree-StarExplosionSpeed"><title>Faster Explosions: Explosions go off 5% → 50% faster</title><polygon class="st-hex" points="-25.1,227.4 25.0,227.4 49.9,270.2 25.0,313.0 -25.1,313.0 -49.9,270.2" fill="url(#st-StarExplosionSpeed)"/><polygon class="st-bevel" points="-22.1,232.5 22.0,232.5 43.9,270.2 22.0,307.9 -22.1,307.9 -43.9,270.2"/><ellipse class="st-glow" cx="0.0" cy="271.2" rx="27" ry="20" fill="#FF3C0B"/><text class="st-lvl" x="0.0" y="248.6">0/10</text><text class="st-name" x="0.0" y="269.1" font-size="12.7">Faster</text><text class="st-name" x="0.0" y="282.4" font-size="12.7">Explosions</text><text class="st-price" x="0.0" y="301.9"><tspan class="st-star">★</tspan> 100</text></a>
+<a href="#node-StarFasterStars" id="tree-StarFasterStars"><title>Faster Stars: Stars arrive 3% → 34.39% faster</title><polygon class="st-hex" points="52.9,272.4 103.0,272.4 127.9,315.2 103.0,358.0 52.9,358.0 28.1,315.2" fill="url(#st-StarFasterStars)"/><polygon class="st-bevel" points="55.9,277.6 100.0,277.6 121.9,315.2 100.0,352.9 55.9,352.9 34.1,315.2"/><ellipse class="st-glow" cx="78.0" cy="316.2" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="78.0" y="293.6">0/10</text><text class="st-name" x="78.0" y="314.1" font-size="13.0">Faster</text><text class="st-name" x="78.0" y="327.7" font-size="13.0">Stars</text><text class="st-price" x="78.0" y="346.9"><tspan class="st-star">★</tspan> 400k</text></a>
+<a href="#node-StarGoldNuggets" id="tree-StarGoldNuggets"><title>Gold Nuggets: Multiplies gold nuggets gained by x1.1 → x2.59</title><polygon class="st-hex" points="130.9,-1123.6 181.0,-1123.6 205.9,-1080.8 181.0,-1038.0 130.9,-1038.0 106.1,-1080.8" fill="url(#st-StarGoldNuggets)"/><polygon class="st-bevel" points="133.9,-1118.5 178.0,-1118.5 199.9,-1080.8 178.0,-1043.1 133.9,-1043.1 112.1,-1080.8"/><ellipse class="st-glow" cx="156.0" cy="-1079.8" rx="27" ry="20" fill="#FFC83C"/><text class="st-lvl" x="156.0" y="-1102.4">0/10</text><text class="st-name" x="156.0" y="-1081.9" font-size="13.0">Gold</text><text class="st-name" x="156.0" y="-1068.3" font-size="13.0">Nuggets</text><text class="st-price" x="156.0" y="-1049.1"><tspan class="st-star">★</tspan> 1B</text></a>
+<a href="#node-StarKitchenRuneBulk" id="tree-StarKitchenRuneBulk"><title>Kitchen Rune Bulk: Multiplies kitchen rune bulk by x1.2 → x2.49</title><polygon class="st-hex" points="52.9,542.6 103.0,542.6 127.9,585.4 103.0,628.2 52.9,628.2 28.1,585.4" fill="url(#st-StarKitchenRuneBulk)"/><polygon class="st-bevel" points="55.9,547.8 100.0,547.8 121.9,585.4 100.0,623.1 55.9,623.1 34.1,585.4"/><ellipse class="st-glow" cx="78.0" cy="586.4" rx="27" ry="20" fill="#FFBB00"/><text class="st-lvl" x="78.0" y="563.8">0/5</text><text class="st-name" x="78.0" y="584.3" font-size="13.0">Kitchen</text><text class="st-name" x="78.0" y="597.9" font-size="13.0">Rune Bulk</text><text class="st-price" x="78.0" y="617.1"><tspan class="st-star">★</tspan> 15M</text></a>
+<a href="#node-StarKitchenRuneLuck" id="tree-StarKitchenRuneLuck"><title>Kitchen Rune Luck: Multiplies kitchen rune luck by x1.1 → x1.61</title><polygon class="st-hex" points="-25.1,497.6 25.0,497.6 49.9,540.4 25.0,583.2 -25.1,583.2 -49.9,540.4" fill="url(#st-StarKitchenRuneLuck)"/><polygon class="st-bevel" points="-22.1,502.7 22.0,502.7 43.9,540.4 22.0,578.1 -22.1,578.1 -43.9,540.4"/><ellipse class="st-glow" cx="0.0" cy="541.4" rx="27" ry="20" fill="#FF78C8"/><text class="st-lvl" x="0.0" y="518.8">0/5</text><text class="st-name" x="0.0" y="539.3" font-size="13.0">Kitchen</text><text class="st-name" x="0.0" y="552.9" font-size="13.0">Rune Luck</text><text class="st-price" x="0.0" y="572.1"><tspan class="st-star">★</tspan> 15M</text></a>
+<a href="#node-StarKitchenRuneSpeed" id="tree-StarKitchenRuneSpeed"><title>Kitchen Rune Speed: Multiplies kitchen rune speed by x1.1 → x1.33</title><polygon class="st-hex" points="52.9,632.7 103.0,632.7 127.9,675.5 103.0,718.3 52.9,718.3 28.1,675.5" fill="url(#st-StarKitchenRuneSpeed)"/><polygon class="st-bevel" points="55.9,637.8 100.0,637.8 121.9,675.5 100.0,713.2 55.9,713.2 34.1,675.5"/><ellipse class="st-glow" cx="78.0" cy="676.5" rx="27" ry="20" fill="#FF145E"/><text class="st-lvl" x="78.0" y="653.9">0/3</text><text class="st-name" x="78.0" y="674.4" font-size="12.7">Kitchen</text><text class="st-name" x="78.0" y="687.7" font-size="12.7">Rune Speed</text><text class="st-price" x="78.0" y="707.2"><tspan class="st-star">★</tspan> 30M</text></a>
+<a href="#node-StarLightning" id="tree-StarLightning"><title>Lightning Multi: Multiplies lightning by x1.25 → x9.31</title><polygon class="st-hex" points="-25.1,-403.1 25.0,-403.1 49.9,-360.3 25.0,-317.5 -25.1,-317.5 -49.9,-360.3" fill="url(#st-StarLightning)"/><polygon class="st-bevel" points="-22.1,-397.9 22.0,-397.9 43.9,-360.3 22.0,-322.6 -22.1,-322.6 -43.9,-360.3"/><ellipse class="st-glow" cx="0.0" cy="-359.3" rx="27" ry="20" fill="#8CBFFF"/><text class="st-lvl" x="0.0" y="-381.9">0/10</text><text class="st-name" x="0.0" y="-361.4" font-size="13.0">Lightning</text><text class="st-name" x="0.0" y="-347.8" font-size="13.0">Multi</text><text class="st-price" x="0.0" y="-328.6"><tspan class="st-star">★</tspan> 400k</text></a>
+<a href="#node-StarLightningII" id="tree-StarLightningII"><title>Lightning Multi 2: Multiplies lightning by x1.5 → x7.59</title><polygon class="st-hex" points="-25.1,-493.1 25.0,-493.1 49.9,-450.3 25.0,-407.5 -25.1,-407.5 -49.9,-450.3" fill="url(#st-StarLightningII)"/><polygon class="st-bevel" points="-22.1,-488.0 22.0,-488.0 43.9,-450.3 22.0,-412.7 -22.1,-412.7 -43.9,-450.3"/><ellipse class="st-glow" cx="0.0" cy="-449.3" rx="27" ry="20" fill="#8CBFFF"/><text class="st-lvl" x="0.0" y="-472.0">0/5</text><text class="st-name" x="0.0" y="-451.5" font-size="13.0">Lightning</text><text class="st-name" x="0.0" y="-437.8" font-size="13.0">Multi 2</text><text class="st-price" x="0.0" y="-418.7"><tspan class="st-star">★</tspan> 500k</text></a>
+<a href="#node-StarLogsII" id="tree-StarLogsII"><title>Logs Multi: Multiplies logs by x1.25 → x9.31</title><polygon class="st-hex" points="-337.1,47.3 -287.0,47.3 -262.1,90.1 -287.0,132.9 -337.1,132.9 -361.9,90.1" fill="url(#st-StarLogsII)"/><polygon class="st-bevel" points="-334.1,52.4 -290.0,52.4 -268.1,90.1 -290.0,127.7 -334.1,127.7 -355.9,90.1"/><ellipse class="st-glow" cx="-312.0" cy="91.1" rx="27" ry="20" fill="#FFA14E"/><text class="st-lvl" x="-312.0" y="68.4">0/10</text><text class="st-name" x="-312.0" y="88.9" font-size="13.0">Logs</text><text class="st-name" x="-312.0" y="102.6" font-size="13.0">Multi</text><text class="st-price" x="-312.0" y="121.7"><tspan class="st-star">★</tspan> 10k</text></a>
+<a href="#node-StarMaterial" id="tree-StarMaterial"><title>Material Multi: Multiplies material by x2 → x32</title><polygon class="st-hex" points="-103.1,-538.2 -53.0,-538.2 -28.1,-495.4 -53.0,-452.6 -103.1,-452.6 -127.9,-495.4" fill="url(#st-StarMaterial)"/><polygon class="st-bevel" points="-100.1,-533.0 -56.0,-533.0 -34.1,-495.4 -56.0,-457.7 -100.1,-457.7 -121.9,-495.4"/><ellipse class="st-glow" cx="-78.0" cy="-494.4" rx="27" ry="20" fill="#FF963C"/><text class="st-lvl" x="-78.0" y="-517.0">0/5</text><text class="st-name" x="-78.0" y="-496.5" font-size="13.0">Material</text><text class="st-name" x="-78.0" y="-482.9" font-size="13.0">Multi</text><text class="st-price" x="-78.0" y="-463.7"><tspan class="st-star">★</tspan> 500k</text></a>
+<a href="#node-StarMeshes" id="tree-StarMeshes"><title>Meshes Multi: Multiplies meshes by x1.15 → x4.05</title><polygon class="st-hex" points="-181.1,47.3 -131.0,47.3 -106.1,90.1 -131.0,132.9 -181.1,132.9 -205.9,90.1" fill="url(#st-StarMeshes)"/><polygon class="st-bevel" points="-178.1,52.4 -134.0,52.4 -112.1,90.1 -134.0,127.7 -178.1,127.7 -199.9,90.1"/><ellipse class="st-glow" cx="-156.0" cy="91.1" rx="27" ry="20" fill="#00C3FF"/><text class="st-lvl" x="-156.0" y="68.4">0/10</text><text class="st-name" x="-156.0" y="88.9" font-size="13.0">Meshes</text><text class="st-name" x="-156.0" y="102.6" font-size="13.0">Multi</text><text class="st-price" x="-156.0" y="121.7"><tspan class="st-star">★</tspan> 500</text></a>
+<a href="#node-StarMoreCoal" id="tree-StarMoreCoal"><title>More Coal: Coal conversion gives x1.5 → x7.59 more Coal</title><polygon class="st-hex" points="-493.1,47.3 -443.0,47.3 -418.1,90.1 -443.0,132.9 -493.1,132.9 -517.9,90.1" fill="url(#st-StarMoreCoal)"/><polygon class="st-bevel" points="-490.1,52.4 -446.0,52.4 -424.1,90.1 -446.0,127.7 -490.1,127.7 -511.9,90.1"/><ellipse class="st-glow" cx="-468.0" cy="91.1" rx="27" ry="20" fill="#8C9EA6"/><text class="st-lvl" x="-468.0" y="68.4">0/5</text><text class="st-name" x="-468.0" y="96.1" font-size="14.1">More Coal</text><text class="st-price" x="-468.0" y="121.7"><tspan class="st-star">★</tspan> 120k</text></a>
+<a href="#node-StarMoreExplosions" id="tree-StarMoreExplosions"><title>More Explosions: Multiplies explosions by x1.2 → x2.49</title><polygon class="st-hex" points="-415.1,-177.9 -365.0,-177.9 -340.1,-135.1 -365.0,-92.3 -415.1,-92.3 -439.9,-135.1" fill="url(#st-StarMoreExplosions)"/><polygon class="st-bevel" points="-412.1,-172.8 -368.0,-172.8 -346.1,-135.1 -368.0,-97.4 -412.1,-97.4 -433.9,-135.1"/><ellipse class="st-glow" cx="-390.0" cy="-134.1" rx="27" ry="20" fill="#EB4132"/><text class="st-lvl" x="-390.0" y="-156.7">0/5</text><text class="st-name" x="-390.0" y="-136.2" font-size="12.7">More</text><text class="st-name" x="-390.0" y="-122.9" font-size="12.7">Explosions</text><text class="st-price" x="-390.0" y="-103.4"><tspan class="st-star">★</tspan> 100k</text></a>
+<a href="#node-StarMulti6" id="tree-StarMulti6"><title>Star Multi 6: Multiplies stars gained by x1.2 → x2.49</title><polygon class="st-hex" points="-259.1,2.2 -209.0,2.2 -184.1,45.0 -209.0,87.8 -259.1,87.8 -283.9,45.0" fill="url(#st-StarMulti6)"/><polygon class="st-bevel" points="-256.1,7.4 -212.0,7.4 -190.1,45.0 -212.0,82.7 -256.1,82.7 -277.9,45.0"/><ellipse class="st-glow" cx="-234.0" cy="46.0" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="-234.0" y="23.4">0/5</text><text class="st-name" x="-234.0" y="43.9" font-size="13.0">Star</text><text class="st-name" x="-234.0" y="57.5" font-size="13.0">Multi 6</text><text class="st-price" x="-234.0" y="76.7"><tspan class="st-star">★</tspan> 2.5k</text></a>
+<a href="#node-StarMulti7" id="tree-StarMulti7"><title>Star Multi 7: Multiplies stars gained by x1.05 → x1.63</title><polygon class="st-hex" points="286.9,-1033.5 337.0,-1033.5 361.9,-990.7 337.0,-947.9 286.9,-947.9 262.1,-990.7" fill="url(#st-StarMulti7)"/><polygon class="st-bevel" points="289.9,-1028.4 334.0,-1028.4 355.9,-990.7 334.0,-953.1 289.9,-953.1 268.1,-990.7"/><ellipse class="st-glow" cx="312.0" cy="-989.7" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="312.0" y="-1012.4">0/10</text><text class="st-name" x="312.0" y="-991.9" font-size="13.0">Star</text><text class="st-name" x="312.0" y="-978.2" font-size="13.0">Multi 7</text><text class="st-price" x="312.0" y="-959.1"><tspan class="st-star">★</tspan> 2B</text></a>
+<a href="#node-StarMulti8" id="tree-StarMulti8"><title>Star Multi 8: Multiplies stars gained by x1.12 → x2.21</title><polygon class="st-hex" points="364.9,-988.5 415.0,-988.5 439.9,-945.7 415.0,-902.9 364.9,-902.9 340.1,-945.7" fill="url(#st-StarMulti8)"/><polygon class="st-bevel" points="367.9,-983.4 412.0,-983.4 433.9,-945.7 412.0,-908.0 367.9,-908.0 346.1,-945.7"/><ellipse class="st-glow" cx="390.0" cy="-944.7" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="390.0" y="-967.3">0/7</text><text class="st-name" x="390.0" y="-946.8" font-size="13.0">Star</text><text class="st-name" x="390.0" y="-933.2" font-size="13.0">Multi 8</text><text class="st-price" x="390.0" y="-914.0"><tspan class="st-star">★</tspan> 10B</text></a>
+<a href="#node-StarMultiIII" id="tree-StarMultiIII"><title>Star Multi 3: Multiplies stars gained by x1.25 → x3.5</title><polygon class="st-hex" points="208.9,-268.0 259.0,-268.0 283.9,-225.2 259.0,-182.4 208.9,-182.4 184.1,-225.2" fill="url(#st-StarMultiIII)"/><polygon class="st-bevel" points="211.9,-262.8 256.0,-262.8 277.9,-225.2 256.0,-187.5 211.9,-187.5 190.1,-225.2"/><ellipse class="st-glow" cx="234.0" cy="-224.2" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="234.0" y="-246.8">0/10</text><text class="st-name" x="234.0" y="-226.3" font-size="13.0">Star</text><text class="st-name" x="234.0" y="-212.7" font-size="13.0">Multi 3</text><text class="st-price" x="234.0" y="-193.5"><tspan class="st-star">★</tspan> 50</text></a>
+<a href="#node-StarMultiIV" id="tree-StarMultiIV"><title>Star Multi 4: Multiplies stars gained by x1.35 → x20.11</title><polygon class="st-hex" points="286.9,-313.0 337.0,-313.0 361.9,-270.2 337.0,-227.4 286.9,-227.4 262.1,-270.2" fill="url(#st-StarMultiIV)"/><polygon class="st-bevel" points="289.9,-307.9 334.0,-307.9 355.9,-270.2 334.0,-232.5 289.9,-232.5 268.1,-270.2"/><ellipse class="st-glow" cx="312.0" cy="-269.2" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="312.0" y="-291.8">0/10</text><text class="st-name" x="312.0" y="-271.3" font-size="13.0">Star</text><text class="st-name" x="312.0" y="-257.7" font-size="13.0">Multi 4</text><text class="st-price" x="312.0" y="-238.5"><tspan class="st-star">★</tspan> 250</text></a>
+<a href="#node-StarMultiV" id="tree-StarMultiV"><title>Star Multi 5: Multiplies stars gained by x1.25 → x3.05</title><polygon class="st-hex" points="364.9,2.2 415.0,2.2 439.9,45.0 415.0,87.8 364.9,87.8 340.1,45.0" fill="url(#st-StarMultiV)"/><polygon class="st-bevel" points="367.9,7.4 412.0,7.4 433.9,45.0 412.0,82.7 367.9,82.7 346.1,45.0"/><ellipse class="st-glow" cx="390.0" cy="46.0" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="390.0" y="23.4">0/5</text><text class="st-name" x="390.0" y="43.9" font-size="13.0">Star</text><text class="st-name" x="390.0" y="57.5" font-size="13.0">Multi 5</text><text class="st-price" x="390.0" y="76.7"><tspan class="st-star">★</tspan> 9.75k</text></a>
+<a href="#node-StarOreMulti" id="tree-StarOreMulti"><title>Ore Multi: Multiplies ore gained by x1.1 → x1.61</title><polygon class="st-hex" points="286.9,-403.1 337.0,-403.1 361.9,-360.3 337.0,-317.5 286.9,-317.5 262.1,-360.3" fill="url(#st-StarOreMulti)"/><polygon class="st-bevel" points="289.9,-397.9 334.0,-397.9 355.9,-360.3 334.0,-322.6 289.9,-322.6 268.1,-360.3"/><ellipse class="st-glow" cx="312.0" cy="-359.3" rx="27" ry="20" fill="#8C9EA6"/><text class="st-lvl" x="312.0" y="-381.9">0/5</text><text class="st-name" x="312.0" y="-354.2" font-size="14.1">Ore Multi</text><text class="st-price" x="312.0" y="-328.6"><tspan class="st-star">★</tspan> 30M</text></a>
+<a href="#node-StarOreRespawn" id="tree-StarOreRespawn"><title>Ore Respawn Speed: Multiplies ore respawn speed by x1.1 → x1.33</title><polygon class="st-hex" points="130.9,-583.2 181.0,-583.2 205.9,-540.4 181.0,-497.6 130.9,-497.6 106.1,-540.4" fill="url(#st-StarOreRespawn)"/><polygon class="st-bevel" points="133.9,-578.1 178.0,-578.1 199.9,-540.4 178.0,-502.7 133.9,-502.7 112.1,-540.4"/><ellipse class="st-glow" cx="156.0" cy="-539.4" rx="27" ry="20" fill="#78DC8C"/><text class="st-lvl" x="156.0" y="-562.0">0/3</text><text class="st-name" x="156.0" y="-541.3" font-size="11.5">Ore Respawn</text><text class="st-name" x="156.0" y="-529.2" font-size="11.5">Speed</text><text class="st-price" x="156.0" y="-508.7"><tspan class="st-star">★</tspan> 50M</text></a>
+<a href="#node-StarOreSellValue" id="tree-StarOreSellValue"><title>Ore Sell Value: Multiplies ore sell value by x1.2 → x6.19</title><polygon class="st-hex" points="130.9,-1213.7 181.0,-1213.7 205.9,-1170.9 181.0,-1128.1 130.9,-1128.1 106.1,-1170.9" fill="url(#st-StarOreSellValue)"/><polygon class="st-bevel" points="133.9,-1208.5 178.0,-1208.5 199.9,-1170.9 178.0,-1133.2 133.9,-1133.2 112.1,-1170.9"/><ellipse class="st-glow" cx="156.0" cy="-1169.9" rx="27" ry="20" fill="#FFC83C"/><text class="st-lvl" x="156.0" y="-1192.5">0/10</text><text class="st-name" x="156.0" y="-1172.0" font-size="13.0">Ore Sell</text><text class="st-name" x="156.0" y="-1158.4" font-size="13.0">Value</text><text class="st-price" x="156.0" y="-1139.2"><tspan class="st-star">★</tspan> 1B</text></a>
+<a href="#node-StarPickaxeDamage" id="tree-StarPickaxeDamage"><title>Pickaxe Damage: Multiplies pickaxe damage by x1.1 → x1.61</title><polygon class="st-hex" points="130.9,-493.1 181.0,-493.1 205.9,-450.3 181.0,-407.5 130.9,-407.5 106.1,-450.3" fill="url(#st-StarPickaxeDamage)"/><polygon class="st-bevel" points="133.9,-488.0 178.0,-488.0 199.9,-450.3 178.0,-412.7 133.9,-412.7 112.1,-450.3"/><ellipse class="st-glow" cx="156.0" cy="-449.3" rx="27" ry="20" fill="#6EB4FF"/><text class="st-lvl" x="156.0" y="-472.0">0/5</text><text class="st-name" x="156.0" y="-451.5" font-size="13.0">Pickaxe</text><text class="st-name" x="156.0" y="-437.8" font-size="13.0">Damage</text><text class="st-price" x="156.0" y="-418.7"><tspan class="st-star">★</tspan> 40M</text></a>
+<a href="#node-StarPickaxeDamageII" id="tree-StarPickaxeDamageII"><title>Pickaxe Damage 2: Multiplies pickaxe damage by x1.1 → x1.61</title><polygon class="st-hex" points="52.9,-718.3 103.0,-718.3 127.9,-675.5 103.0,-632.7 52.9,-632.7 28.1,-675.5" fill="url(#st-StarPickaxeDamageII)"/><polygon class="st-bevel" points="55.9,-713.2 100.0,-713.2 121.9,-675.5 100.0,-637.8 55.9,-637.8 34.1,-675.5"/><ellipse class="st-glow" cx="78.0" cy="-674.5" rx="27" ry="20" fill="#6EB4FF"/><text class="st-lvl" x="78.0" y="-697.1">0/5</text><text class="st-name" x="78.0" y="-676.6" font-size="13.0">Pickaxe</text><text class="st-name" x="78.0" y="-663.0" font-size="13.0">Damage 2</text><text class="st-price" x="78.0" y="-643.8"><tspan class="st-star">★</tspan> 230M</text></a>
+<a href="#node-StarPickaxeDamageIII" id="tree-StarPickaxeDamageIII"><title>Pickaxe Damage 3: Multiplies pickaxe damage by x1.5 → x57.67</title><polygon class="st-hex" points="208.9,-1258.7 259.0,-1258.7 283.9,-1215.9 259.0,-1173.1 208.9,-1173.1 184.1,-1215.9" fill="url(#st-StarPickaxeDamageIII)"/><polygon class="st-bevel" points="211.9,-1253.6 256.0,-1253.6 277.9,-1215.9 256.0,-1178.2 211.9,-1178.2 190.1,-1215.9"/><ellipse class="st-glow" cx="234.0" cy="-1214.9" rx="27" ry="20" fill="#6EB4FF"/><text class="st-lvl" x="234.0" y="-1237.5">0/10</text><text class="st-name" x="234.0" y="-1217.0" font-size="13.0">Pickaxe</text><text class="st-name" x="234.0" y="-1203.4" font-size="13.0">Damage 3</text><text class="st-price" x="234.0" y="-1184.2"><tspan class="st-star">★</tspan> 15B</text></a>
+<a href="#node-StarPlotXpII" id="tree-StarPlotXpII"><title>Plot XP Multi: Multiplies plot XP by x1.2 → x6.19</title><polygon class="st-hex" points="-337.1,-42.8 -287.0,-42.8 -262.1,0.0 -287.0,42.8 -337.1,42.8 -361.9,0.0" fill="url(#st-StarPlotXpII)"/><polygon class="st-bevel" points="-334.1,-37.7 -290.0,-37.7 -268.1,0.0 -290.0,37.7 -334.1,37.7 -355.9,0.0"/><ellipse class="st-glow" cx="-312.0" cy="1.0" rx="27" ry="20" fill="#FFD501"/><text class="st-lvl" x="-312.0" y="-21.6">0/10</text><text class="st-name" x="-312.0" y="-1.1" font-size="13.0">Plot XP</text><text class="st-name" x="-312.0" y="12.5" font-size="13.0">Multi</text><text class="st-price" x="-312.0" y="31.7"><tspan class="st-star">★</tspan> 700</text></a>
+<a href="#node-StarRarityLuck" id="tree-StarRarityLuck"><title>Rarity Luck Multi: Multiplies rarity luck by x1.07 → x2</title><polygon class="st-hex" points="442.9,137.3 493.0,137.3 517.9,180.1 493.0,222.9 442.9,222.9 418.1,180.1" fill="url(#st-StarRarityLuck)"/><polygon class="st-bevel" points="445.9,142.5 490.0,142.5 511.9,180.1 490.0,217.8 445.9,217.8 424.1,180.1"/><ellipse class="st-glow" cx="468.0" cy="181.1" rx="27" ry="20" fill="#C42896"/><text class="st-lvl" x="468.0" y="158.5">0/10</text><text class="st-name" x="468.0" y="179.0" font-size="12.7">Rarity</text><text class="st-name" x="468.0" y="192.3" font-size="12.7">Luck Multi</text><text class="st-price" x="468.0" y="211.8"><tspan class="st-star">★</tspan> 200k</text></a>
+<a href="#node-StarRaritySpeed" id="tree-StarRaritySpeed"><title>Rarity Speed Multi: Multiplies rarity speed by x1.2 → x6.19</title><polygon class="st-hex" points="520.9,182.4 571.0,182.4 595.9,225.2 571.0,268.0 520.9,268.0 496.1,225.2" fill="url(#st-StarRaritySpeed)"/><polygon class="st-bevel" points="523.9,187.5 568.0,187.5 589.9,225.2 568.0,262.8 523.9,262.8 502.1,225.2"/><ellipse class="st-glow" cx="546.0" cy="226.2" rx="27" ry="20" fill="#7D3CDC"/><text class="st-lvl" x="546.0" y="203.5">0/10</text><text class="st-name" x="546.0" y="224.3" font-size="11.5">Rarity</text><text class="st-name" x="546.0" y="236.4" font-size="11.5">Speed Multi</text><text class="st-price" x="546.0" y="256.8"><tspan class="st-star">★</tspan> 300k</text></a>
+<a href="#node-StarRebirthMulti" id="tree-StarRebirthMulti"><title>More Rebirths: Multiplies rebirth points by x1.25 → x9.31</title><polygon class="st-hex" points="52.9,92.3 103.0,92.3 127.9,135.1 103.0,177.9 52.9,177.9 28.1,135.1" fill="url(#st-StarRebirthMulti)"/><polygon class="st-bevel" points="55.9,97.4 100.0,97.4 121.9,135.1 100.0,172.8 55.9,172.8 34.1,135.1"/><ellipse class="st-glow" cx="78.0" cy="136.1" rx="27" ry="20" fill="#AA5AFF"/><text class="st-lvl" x="78.0" y="113.5">0/10</text><text class="st-name" x="78.0" y="134.0" font-size="13.0">More</text><text class="st-name" x="78.0" y="147.6" font-size="13.0">Rebirths</text><text class="st-price" x="78.0" y="166.8"><tspan class="st-star">★</tspan> 15</text></a>
+<a href="#node-StarRuneBulk" id="tree-StarRuneBulk"><title>Rune Bulk: Multiplies rune bulk by x1.25 → x3.05</title><polygon class="st-hex" points="442.9,-132.9 493.0,-132.9 517.9,-90.1 493.0,-47.3 442.9,-47.3 418.1,-90.1" fill="url(#st-StarRuneBulk)"/><polygon class="st-bevel" points="445.9,-127.7 490.0,-127.7 511.9,-90.1 490.0,-52.4 445.9,-52.4 424.1,-90.1"/><ellipse class="st-glow" cx="468.0" cy="-89.1" rx="27" ry="20" fill="#FFBB00"/><text class="st-lvl" x="468.0" y="-111.7">0/5</text><text class="st-name" x="468.0" y="-84.0" font-size="14.1">Rune Bulk</text><text class="st-price" x="468.0" y="-58.4"><tspan class="st-star">★</tspan> 125k</text></a>
+<a href="#node-StarRuneBulkII" id="tree-StarRuneBulkII"><title>Rune Bulk 2: Multiplies rune bulk by x1.2 → x2.49</title><polygon class="st-hex" points="286.9,-583.2 337.0,-583.2 361.9,-540.4 337.0,-497.6 286.9,-497.6 262.1,-540.4" fill="url(#st-StarRuneBulkII)"/><polygon class="st-bevel" points="289.9,-578.1 334.0,-578.1 355.9,-540.4 334.0,-502.7 289.9,-502.7 268.1,-540.4"/><ellipse class="st-glow" cx="312.0" cy="-539.4" rx="27" ry="20" fill="#FFBB00"/><text class="st-lvl" x="312.0" y="-562.0">0/5</text><text class="st-name" x="312.0" y="-541.5" font-size="13.0">Rune</text><text class="st-name" x="312.0" y="-527.9" font-size="13.0">Bulk 2</text><text class="st-price" x="312.0" y="-508.7"><tspan class="st-star">★</tspan> 55M</text></a>
+<a href="#node-StarRuneLuck" id="tree-StarRuneLuck"><title>Rune Luck: Multiplies rune luck by x1.25 → x3.05</title><polygon class="st-hex" points="442.9,-42.8 493.0,-42.8 517.9,0.0 493.0,42.8 442.9,42.8 418.1,0.0" fill="url(#st-StarRuneLuck)"/><polygon class="st-bevel" points="445.9,-37.7 490.0,-37.7 511.9,0.0 490.0,37.7 445.9,37.7 424.1,0.0"/><ellipse class="st-glow" cx="468.0" cy="1.0" rx="27" ry="20" fill="#FF78C8"/><text class="st-lvl" x="468.0" y="-21.6">0/5</text><text class="st-name" x="468.0" y="6.1" font-size="14.1">Rune Luck</text><text class="st-price" x="468.0" y="31.7"><tspan class="st-star">★</tspan> 100k</text></a>
+<a href="#node-StarRuneLuckII" id="tree-StarRuneLuckII"><title>Rune Luck 2: Multiplies rune luck by x1.25 → x9.31</title><polygon class="st-hex" points="208.9,-538.2 259.0,-538.2 283.9,-495.4 259.0,-452.6 208.9,-452.6 184.1,-495.4" fill="url(#st-StarRuneLuckII)"/><polygon class="st-bevel" points="211.9,-533.0 256.0,-533.0 277.9,-495.4 256.0,-457.7 211.9,-457.7 190.1,-495.4"/><ellipse class="st-glow" cx="234.0" cy="-494.4" rx="27" ry="20" fill="#FF78C8"/><text class="st-lvl" x="234.0" y="-517.0">0/10</text><text class="st-name" x="234.0" y="-496.5" font-size="13.0">Rune</text><text class="st-name" x="234.0" y="-482.9" font-size="13.0">Luck 2</text><text class="st-price" x="234.0" y="-463.7"><tspan class="st-star">★</tspan> 45M</text></a>
+<a href="#node-StarRuneSpeed" id="tree-StarRuneSpeed"><title>Faster Runes: Runes roll 25% → 95.31% faster</title><polygon class="st-hex" points="520.9,-177.9 571.0,-177.9 595.9,-135.1 571.0,-92.3 520.9,-92.3 496.1,-135.1" fill="url(#st-StarRuneSpeed)"/><polygon class="st-bevel" points="523.9,-172.8 568.0,-172.8 589.9,-135.1 568.0,-97.4 523.9,-97.4 502.1,-135.1"/><ellipse class="st-glow" cx="546.0" cy="-134.1" rx="27" ry="20" fill="#FF145E"/><text class="st-lvl" x="546.0" y="-156.7">0/3</text><text class="st-name" x="546.0" y="-136.2" font-size="13.0">Faster</text><text class="st-name" x="546.0" y="-122.6" font-size="13.0">Runes</text><text class="st-price" x="546.0" y="-103.4"><tspan class="st-star">★</tspan> 170k</text></a>
+<a href="#node-StarRuneSpeedII" id="tree-StarRuneSpeedII"><title>Rune Speed 2: Multiplies rune speed by x1.1 → x1.33</title><polygon class="st-hex" points="286.9,-673.3 337.0,-673.3 361.9,-630.5 337.0,-587.7 286.9,-587.7 262.1,-630.5" fill="url(#st-StarRuneSpeedII)"/><polygon class="st-bevel" points="289.9,-668.1 334.0,-668.1 355.9,-630.5 334.0,-592.8 289.9,-592.8 268.1,-630.5"/><ellipse class="st-glow" cx="312.0" cy="-629.5" rx="27" ry="20" fill="#FF145E"/><text class="st-lvl" x="312.0" y="-652.1">0/3</text><text class="st-name" x="312.0" y="-631.6" font-size="13.0">Rune</text><text class="st-name" x="312.0" y="-618.0" font-size="13.0">Speed 2</text><text class="st-price" x="312.0" y="-598.8"><tspan class="st-star">★</tspan> 125M</text></a>
+<a href="#node-StarSand" id="tree-StarSand"><title>Sand Multi: Multiplies sand gained by x1.25 → x9.31</title><polygon class="st-hex" points="130.9,-763.3 181.0,-763.3 205.9,-720.5 181.0,-677.7 130.9,-677.7 106.1,-720.5" fill="url(#st-StarSand)"/><polygon class="st-bevel" points="133.9,-758.2 178.0,-758.2 199.9,-720.5 178.0,-682.9 133.9,-682.9 112.1,-720.5"/><ellipse class="st-glow" cx="156.0" cy="-719.5" rx="27" ry="20" fill="#F0C878"/><text class="st-lvl" x="156.0" y="-742.2">0/10</text><text class="st-name" x="156.0" y="-721.7" font-size="13.0">Sand</text><text class="st-name" x="156.0" y="-708.0" font-size="13.0">Multi</text><text class="st-price" x="156.0" y="-688.9"><tspan class="st-star">★</tspan> 500M</text></a>
+<a href="#node-StarSandII" id="tree-StarSandII"><title>Sand Multi 2: Multiplies sand gained by x1.1 → x4.18</title><polygon class="st-hex" points="208.9,-898.4 259.0,-898.4 283.9,-855.6 259.0,-812.8 208.9,-812.8 184.1,-855.6" fill="url(#st-StarSandII)"/><polygon class="st-bevel" points="211.9,-893.3 256.0,-893.3 277.9,-855.6 256.0,-818.0 211.9,-818.0 190.1,-855.6"/><ellipse class="st-glow" cx="234.0" cy="-854.6" rx="27" ry="20" fill="#F0C878"/><text class="st-lvl" x="234.0" y="-877.3">0/15</text><text class="st-name" x="234.0" y="-856.8" font-size="13.0">Sand</text><text class="st-name" x="234.0" y="-843.1" font-size="13.0">Multi 2</text><text class="st-price" x="234.0" y="-824.0"><tspan class="st-star">★</tspan> 500M</text></a>
+<a href="#node-StarSilverCoins" id="tree-StarSilverCoins"><title>Silver Coins Multi: Multiplies silver coins by x1.25 → x3.05</title><polygon class="st-hex" points="52.9,362.5 103.0,362.5 127.9,405.3 103.0,448.1 52.9,448.1 28.1,405.3" fill="url(#st-StarSilverCoins)"/><polygon class="st-bevel" points="55.9,367.6 100.0,367.6 121.9,405.3 100.0,443.0 55.9,443.0 34.1,405.3"/><ellipse class="st-glow" cx="78.0" cy="406.3" rx="27" ry="20" fill="#C8CDD7"/><text class="st-lvl" x="78.0" y="383.7">0/5</text><text class="st-name" x="78.0" y="404.4" font-size="11.5">Silver</text><text class="st-name" x="78.0" y="416.5" font-size="11.5">Coins Multi</text><text class="st-price" x="78.0" y="437.0"><tspan class="st-star">★</tspan> 3M</text></a>
+<a href="#node-StarSilverCoinsII" id="tree-StarSilverCoinsII"><title>Silver Coins Multi 2: Multiplies silver coins by x1.05 → x1.28</title><polygon class="st-hex" points="-25.1,407.5 25.0,407.5 49.9,450.3 25.0,493.1 -25.1,493.1 -49.9,450.3" fill="url(#st-StarSilverCoinsII)"/><polygon class="st-bevel" points="-22.1,412.7 22.0,412.7 43.9,450.3 22.0,488.0 -22.1,488.0 -43.9,450.3"/><ellipse class="st-glow" cx="0.0" cy="451.3" rx="27" ry="20" fill="#C8CDD7"/><text class="st-lvl" x="0.0" y="428.7">0/5</text><text class="st-name" x="0.0" y="449.6" font-size="10.6">Silver Coins</text><text class="st-name" x="0.0" y="460.7" font-size="10.6">Multi 2</text><text class="st-price" x="0.0" y="482.0"><tspan class="st-star">★</tspan> 10M</text></a>
+<a href="#node-StarSpeedMulti" id="tree-StarSpeedMulti"><title>Star Speed: Stars arrive 5% → 27.63% faster</title><polygon class="st-hex" points="442.9,47.3 493.0,47.3 517.9,90.1 493.0,132.9 442.9,132.9 418.1,90.1" fill="url(#st-StarSpeedMulti)"/><polygon class="st-bevel" points="445.9,52.4 490.0,52.4 511.9,90.1 490.0,127.7 445.9,127.7 424.1,90.1"/><ellipse class="st-glow" cx="468.0" cy="91.1" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="468.0" y="68.4">0/5</text><text class="st-name" x="468.0" y="88.9" font-size="13.0">Star</text><text class="st-name" x="468.0" y="102.6" font-size="13.0">Speed</text><text class="st-price" x="468.0" y="121.7"><tspan class="st-star">★</tspan> 100k</text></a>
+<a href="#node-StarSquares" id="tree-StarSquares"><title>Squares Multi: Multiplies squares by x1.15 → x4.05</title><polygon class="st-hex" points="-103.1,92.3 -53.0,92.3 -28.1,135.1 -53.0,177.9 -103.1,177.9 -127.9,135.1" fill="url(#st-StarSquares)"/><polygon class="st-bevel" points="-100.1,97.4 -56.0,97.4 -34.1,135.1 -56.0,172.8 -100.1,172.8 -121.9,135.1"/><ellipse class="st-glow" cx="-78.0" cy="136.1" rx="27" ry="20" fill="#FFD501"/><text class="st-lvl" x="-78.0" y="113.5">0/10</text><text class="st-name" x="-78.0" y="134.0" font-size="13.0">Squares</text><text class="st-name" x="-78.0" y="147.6" font-size="13.0">Multi</text><text class="st-price" x="-78.0" y="166.8"><tspan class="st-star">★</tspan> 300</text></a>
+<a href="#node-StarSwingSpeed" id="tree-StarSwingSpeed"><title>Swing Speed: Axe swings +15% → +75% faster</title><polygon class="st-hex" points="-415.1,92.3 -365.0,92.3 -340.1,135.1 -365.0,177.9 -415.1,177.9 -439.9,135.1" fill="url(#st-StarSwingSpeed)"/><polygon class="st-bevel" points="-412.1,97.4 -368.0,97.4 -346.1,135.1 -368.0,172.8 -412.1,172.8 -433.9,135.1"/><ellipse class="st-glow" cx="-390.0" cy="136.1" rx="27" ry="20" fill="#FFA14E"/><text class="st-lvl" x="-390.0" y="113.5">0/5</text><text class="st-name" x="-390.0" y="134.0" font-size="13.0">Swing</text><text class="st-name" x="-390.0" y="147.6" font-size="13.0">Speed</text><text class="st-price" x="-390.0" y="166.8"><tspan class="st-star">★</tspan> 35k</text></a>
+<a href="#node-StarTapMulti" id="tree-StarTapMulti"><title>More Taps: Multiplies taps by x1.15 → x4.05</title><polygon class="st-hex" points="130.9,47.3 181.0,47.3 205.9,90.1 181.0,132.9 130.9,132.9 106.1,90.1" fill="url(#st-StarTapMulti)"/><polygon class="st-bevel" points="133.9,52.4 178.0,52.4 199.9,90.1 178.0,127.7 133.9,127.7 112.1,90.1"/><ellipse class="st-glow" cx="156.0" cy="91.1" rx="27" ry="20" fill="#3CBEFF"/><text class="st-lvl" x="156.0" y="68.4">0/10</text><text class="st-name" x="156.0" y="96.1" font-size="14.1">More Taps</text><text class="st-price" x="156.0" y="121.7"><tspan class="st-star">★</tspan> 50</text></a>
+<a href="#node-StarTapXp" id="tree-StarTapXp"><title>More Tap XP: Multiplies tap XP by x1.15 → x4.05</title><polygon class="st-hex" points="208.9,2.2 259.0,2.2 283.9,45.0 259.0,87.8 208.9,87.8 184.1,45.0" fill="url(#st-StarTapXp)"/><polygon class="st-bevel" points="211.9,7.4 256.0,7.4 277.9,45.0 256.0,82.7 211.9,82.7 190.1,45.0"/><ellipse class="st-glow" cx="234.0" cy="46.0" rx="27" ry="20" fill="#00EAFF"/><text class="st-lvl" x="234.0" y="23.4">0/10</text><text class="st-name" x="234.0" y="43.9" font-size="13.0">More</text><text class="st-name" x="234.0" y="57.5" font-size="13.0">Tap XP</text><text class="st-price" x="234.0" y="76.7"><tspan class="st-star">★</tspan> 250</text></a>
+<a href="#node-StarTicketMulti" id="tree-StarTicketMulti"><title>Ticket Multi: Multiplies tickets gained by x1.05 → x1.2</title><polygon class="st-hex" points="-25.1,137.3 25.0,137.3 49.9,180.1 25.0,222.9 -25.1,222.9 -49.9,180.1" fill="url(#st-StarTicketMulti)"/><polygon class="st-bevel" points="-22.1,142.5 22.0,142.5 43.9,180.1 22.0,217.8 -22.1,217.8 -43.9,180.1"/><ellipse class="st-glow" cx="0.0" cy="181.1" rx="27" ry="20" fill="#FF9F2E"/><text class="st-lvl" x="0.0" y="158.5">0/4</text><text class="st-name" x="0.0" y="179.0" font-size="13.0">Ticket</text><text class="st-name" x="0.0" y="192.6" font-size="13.0">Multi</text><text class="st-price" x="0.0" y="211.8"><tspan class="st-star">★</tspan> 25</text></a>
+<a href="#node-StarMulti9" id="tree-StarMulti9"><title>Star Multi 9: Multiplies stars gained by x1.25 → x9.31</title><polygon class="st-hex" points="-103.1,272.4 -53.0,272.4 -28.1,315.2 -53.0,358.0 -103.1,358.0 -127.9,315.2" fill="url(#st-StarMulti9)"/><polygon class="st-bevel" points="-100.1,277.6 -56.0,277.6 -34.1,315.2 -56.0,352.9 -100.1,352.9 -121.9,315.2"/><ellipse class="st-glow" cx="-78.0" cy="316.2" rx="27" ry="20" fill="#FFC432"/><text class="st-lvl" x="-78.0" y="293.6">0/10</text><text class="st-name" x="-78.0" y="314.1" font-size="13.0">Star</text><text class="st-name" x="-78.0" y="327.7" font-size="13.0">Multi 9</text><text class="st-price" x="-78.0" y="346.9"><tspan class="st-star">★</tspan> 50B</text></a>
+</svg></div>
+</section><section>
+<h2 id="perks">Perks</h2>
+<table class="tree">
+<tr><th>Node</th><th>Effect</th><th>Levels</th><th>Cost</th><th>Requires</th></tr>
+<tr><td><span id="node-TheTree"><span class="dot" style="background:#FFC432"></span>The Tree</span></td><td>Starts the Star Tree</td><td>1</td><td>Free</td><td>Root node</td></tr>
+<tr><td><span id="node-StarExplosionMulti"><span class="dot" style="background:#EB4132"></span>More Explosions</span></td><td>Multiplies explosions by x1.15 → x4.05<br><span class="hint"><span class="g g-Explosions">Explosions</span></span></td><td>10</td><td>5 <span class="g g-Stars">Stars</span> → 37</td><td><a href="#node-TheTree">The Tree</a></td></tr>
+<tr><td><span id="node-StarRebirthMulti"><span class="dot" style="background:#AA5AFF"></span>More Rebirths</span></td><td>Multiplies rebirth points by x1.25 → x9.31<br><span class="hint"><span class="g g-RebirthPoints">Rebirth Points</span></span></td><td>10</td><td>15 <span class="g g-Stars">Stars</span> → 111</td><td><a href="#node-StarExplosionMulti">More Explosions</a></td></tr>
+<tr><td><span id="node-StarTapMulti"><span class="dot" style="background:#3CBEFF"></span>More Taps</span></td><td>Multiplies taps by x1.15 → x4.05<br><span class="hint"><span class="g g-Taps">Taps</span></span></td><td>10</td><td>50 <span class="g g-Stars">Stars</span> → 372</td><td><a href="#node-StarRebirthMulti">More Rebirths</a></td></tr>
+<tr><td><span id="node-StarTapXp"><span class="dot" style="background:#00EAFF"></span>More Tap XP</span></td><td>Multiplies tap XP by x1.15 → x4.05<br><span class="hint"><span class="g g-TapXp">Tap XP</span></span></td><td>10</td><td>250 <span class="g g-Stars">Stars</span> → 1.86k</td><td><a href="#node-StarTapMulti">More Taps</a></td></tr>
+<tr><td><span id="node-StarAutoTapSpeed"><span class="dot" style="background:#873CFF"></span>Faster Auto Taps</span></td><td>Auto taps fire 10% → 50% faster<br><span class="hint"><span class="g g-AutoTapSpeed">Auto Tap Speed</span></span></td><td>5</td><td>1k <span class="g g-Stars">Stars</span> → 2.44k</td><td><a href="#node-StarTapXp">More Tap XP</a></td></tr>
+<tr><td><span id="node-StarMultiV"><span class="dot" style="background:#FFC432"></span>Star Multi 5</span></td><td>Multiplies stars gained by x1.25 → x3.05<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>5</td><td>9.75k <span class="g g-Stars">Stars</span> → 30.05k</td><td><a href="#node-StarAutoTapSpeed">Faster Auto Taps</a></td></tr>
+<tr><td><span id="node-StarRuneLuck"><span class="dot" style="background:#FF78C8"></span>Rune Luck</span></td><td>Multiplies rune luck by x1.25 → x3.05<br><span class="hint"><span class="g g-RuneLuck">Rune Luck</span></span></td><td>5</td><td>100k <span class="g g-Stars">Stars</span> → 146.4k</td><td><a href="#node-StarMultiV">Star Multi 5</a></td></tr>
+<tr><td><span id="node-StarRuneBulk"><span class="dot" style="background:#FFBB00"></span>Rune Bulk</span></td><td>Multiplies rune bulk by x1.25 → x3.05<br><span class="hint"><span class="g g-RuneBulk">Rune Bulk</span></span></td><td>5</td><td>125k <span class="g g-Stars">Stars</span> → 305.2k</td><td><a href="#node-StarRuneLuck">Rune Luck</a></td></tr>
+<tr><td><span id="node-StarRuneSpeed"><span class="dot" style="background:#FF145E"></span>Faster Runes</span></td><td>Runes roll 25% → 95.31% faster<br><span class="hint"><span class="g g-RuneSpeed">Rune Speed</span></span></td><td>3</td><td>170k <span class="g g-Stars">Stars</span> → 333.2k</td><td><a href="#node-StarRuneBulk">Rune Bulk</a></td></tr>
+<tr><td><span id="node-StarSpeedMulti"><span class="dot" style="background:#FFC432"></span>Star Speed</span></td><td>Stars arrive 5% → 27.63% faster<br><span class="hint"><span class="g g-StarSpeed">Star Speed</span></span></td><td>5</td><td>100k <span class="g g-Stars">Stars</span> → 146.4k</td><td><a href="#node-StarMultiV">Star Multi 5</a></td></tr>
+<tr><td><span id="node-StarRarityLuck"><span class="dot" style="background:#C42896"></span>Rarity Luck Multi</span></td><td>Multiplies rarity luck by x1.07 → x2<br><span class="hint"><span class="g g-RarityLuck">Rarity Luck</span></span></td><td>10</td><td>200k <span class="g g-Stars">Stars</span> → 1.03M</td><td><a href="#node-StarSpeedMulti">Star Speed</a><br>Needs <a href="./tiers.html">Tier 6</a></td></tr>
+<tr><td><span id="node-StarRaritySpeed"><span class="dot" style="background:#7D3CDC"></span>Rarity Speed Multi</span></td><td>Multiplies rarity speed by x1.2 → x6.19<br><span class="hint"><span class="g g-RaritySpeed">Rarity Speed</span></span></td><td>10</td><td>300k <span class="g g-Stars">Stars</span> → 707.4k</td><td><a href="#node-StarRarityLuck">Rarity Luck Multi</a><br>Needs <a href="./tiers.html">Tier 6</a></td></tr>
+<tr><td><span id="node-StarSquares"><span class="dot" style="background:#FFD501"></span>Squares Multi</span></td><td>Multiplies squares by x1.15 → x4.05<br><span class="hint"><span class="g g-Squares">Squares</span></span></td><td>10</td><td>300 <span class="g g-Stars">Stars</span> → 2.23k</td><td><a href="#node-StarExplosionMulti">More Explosions</a></td></tr>
+<tr><td><span id="node-StarMeshes"><span class="dot" style="background:#00C3FF"></span>Meshes Multi</span></td><td>Multiplies meshes by x1.15 → x4.05<br><span class="hint"><span class="g g-Meshes">Meshes</span></span></td><td>10</td><td>500 <span class="g g-Stars">Stars</span> → 3.73k</td><td><a href="#node-StarSquares">Squares Multi</a></td></tr>
+<tr><td><span id="node-StarMulti6"><span class="dot" style="background:#FFC432"></span>Star Multi 6</span></td><td>Multiplies stars gained by x1.2 → x2.49<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>5</td><td>2.5k <span class="g g-Stars">Stars</span> → 8.3k</td><td><a href="#node-StarMeshes">Meshes Multi</a></td></tr>
+<tr><td><span id="node-StarLogsII"><span class="dot" style="background:#FFA14E"></span>Logs Multi</span></td><td>Multiplies logs by x1.25 → x9.31<br><span class="hint"><span class="g g-TreeLogReward">Logs</span></span></td><td>10</td><td>10k <span class="g g-Stars">Stars</span> → 23.58k</td><td><a href="#node-StarMulti6">Star Multi 6</a><br>Needs <a href="./tiers.html">Tier 5</a></td></tr>
+<tr><td><span id="node-StarSwingSpeed"><span class="dot" style="background:#FFA14E"></span>Swing Speed</span></td><td>Axe swings +15% → +75% faster<br><span class="hint"><b>Tree Swing Speed</b></span></td><td>5</td><td>35k <span class="g g-Stars">Stars</span> → 61.22k</td><td><a href="#node-StarLogsII">Logs Multi</a><br>Needs <a href="./tiers.html">Tier 5</a></td></tr>
+<tr><td><span id="node-StarMoreCoal"><span class="dot" style="background:#8C9EA6"></span>More Coal</span></td><td>Coal conversion gives x1.5 → x7.59 more Coal<br><span class="hint"><span class="g g-CoalConversionRate">Coal</span></span></td><td>5</td><td>120k <span class="g g-Stars">Stars</span> → 248.8k</td><td><a href="#node-StarSwingSpeed">Swing Speed</a><br>Needs <a href="./tiers.html">Tier 5</a></td></tr>
+<tr><td><span id="node-StarPlotXpII"><span class="dot" style="background:#FFD501"></span>Plot XP Multi</span></td><td>Multiplies plot XP by x1.2 → x6.19<br><span class="hint"><span class="g g-MeshPlotXp">Mesh Plot Xp</span></span></td><td>10</td><td>700 <span class="g g-Stars">Stars</span> → 83.01k</td><td><a href="#node-StarMulti6">Star Multi 6</a><br>Needs <a href="./tiers.html">Tier 4</a></td></tr>
+<tr><td><span id="node-StarCirclesII"><span class="dot" style="background:#D772FF"></span>Circles Multi</span></td><td>Multiplies circles by x1.25 → x9.31<br><span class="hint"><span class="g g-Circles">Circles</span></span></td><td>10</td><td>1k <span class="g g-Stars">Stars</span> → 118.6k</td><td><a href="#node-StarPlotXpII">Plot XP Multi</a><br>Needs <a href="./tiers.html">Tier 4</a></td></tr>
+<tr><td><span id="node-StarMoreExplosions"><span class="dot" style="background:#EB4132"></span>More Explosions</span></td><td>Multiplies explosions by x1.2 → x2.49<br><span class="hint"><span class="g g-Explosions">Explosions</span></span></td><td>5</td><td>100k <span class="g g-Stars">Stars</span> → 207.4k</td><td><a href="#node-StarCirclesII">Circles Multi</a><br>Needs <a href="./tiers.html">Tier 4</a></td></tr>
+<tr><td><span id="node-StarTicketMulti"><span class="dot" style="background:#FF9F2E"></span>Ticket Multi</span></td><td>Multiplies tickets gained by x1.05 → x1.2<br><span class="hint"><span class="g g-TicketGain">Ticket Gain</span></span></td><td>4</td><td>25 <span class="g g-Stars">Stars</span> → 84</td><td><a href="#node-StarExplosionMulti">More Explosions</a></td></tr>
+<tr><td><span id="node-StarExplosionSpeed"><span class="dot" style="background:#FF3C0B"></span>Faster Explosions</span></td><td>Explosions go off 5% → 50% faster<br><span class="hint"><b>Explosion Speed Multi</b></span></td><td>10</td><td>100 <span class="g g-Stars">Stars</span> → 745</td><td><a href="#node-StarTicketMulti">Ticket Multi</a></td></tr>
+<tr><td><span id="node-StarFasterStars"><span class="dot" style="background:#FFC432"></span>Faster Stars</span></td><td>Stars arrive 3% → 34.39% faster<br><span class="hint"><span class="g g-StarSpeed">Star Speed</span></span></td><td>10</td><td>400k <span class="g g-Stars">Stars</span> → 1.41M</td><td><a href="#node-StarExplosionSpeed">Faster Explosions</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarSilverCoins"><span class="dot" style="background:#C8CDD7"></span>Silver Coins Multi</span></td><td>Multiplies silver coins by x1.25 → x3.05<br><span class="hint"><span class="g g-SilverCoins">Silver Coins</span></span></td><td>5</td><td>3M <span class="g g-Stars">Stars</span> → 8.57M</td><td><a href="#node-StarFasterStars">Faster Stars</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarSilverCoinsII"><span class="dot" style="background:#C8CDD7"></span>Silver Coins Multi 2</span></td><td>Multiplies silver coins by x1.05 → x1.28<br><span class="hint"><span class="g g-SilverCoins">Silver Coins</span></span></td><td>5</td><td>10M <span class="g g-Stars">Stars</span> → 14.64M</td><td><a href="#node-StarSilverCoins">Silver Coins Multi</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarKitchenRuneLuck"><span class="dot" style="background:#FF78C8"></span>Kitchen Rune Luck</span></td><td>Multiplies kitchen rune luck by x1.1 → x1.61<br><span class="hint"><span class="g g-KitchenRuneLuck">Kitchen Rune Luck</span></span></td><td>5</td><td>15M <span class="g g-Stars">Stars</span> → 31.1M</td><td><a href="#node-StarSilverCoinsII">Silver Coins Multi 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarKitchenRuneBulk"><span class="dot" style="background:#FFBB00"></span>Kitchen Rune Bulk</span></td><td>Multiplies kitchen rune bulk by x1.2 → x2.49<br><span class="hint"><span class="g g-KitchenRuneBulk">Kitchen Rune Bulk</span></span></td><td>5</td><td>15M <span class="g g-Stars">Stars</span> → 21.96M</td><td><a href="#node-StarKitchenRuneLuck">Kitchen Rune Luck</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarKitchenRuneSpeed"><span class="dot" style="background:#FF145E"></span>Kitchen Rune Speed</span></td><td>Multiplies kitchen rune speed by x1.1 → x1.33<br><span class="hint"><span class="g g-KitchenRuneSpeed">Kitchen Rune Speed</span></span></td><td>3</td><td>30M <span class="g g-Stars">Stars</span> → 43.2M</td><td><a href="#node-StarKitchenRuneBulk">Kitchen Rune Bulk</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarMulti9"><span class="dot" style="background:#FFC432"></span>Star Multi 9</span></td><td>Multiplies stars gained by x1.25 → x9.31<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>10</td><td>50B <span class="g g-Stars">Stars</span> → 258B</td><td><a href="#node-StarExplosionSpeed">Faster Explosions</a><br>Needs <a href="./tiers.html">Tier 14</a></td></tr>
+<tr><td><span id="node-StarMulti"><span class="dot" style="background:#FFC432"></span>Star Multi</span></td><td>Multiplies stars gained by x1.5 → x7.59<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>5</td><td>1 <span class="g g-Stars">Stars</span> → 7</td><td><a href="#node-TheTree">The Tree</a></td></tr>
+<tr><td><span id="node-StarIntervalCut"><span class="dot" style="background:#FFC432"></span>Faster Stars</span></td><td>Stars arrive -5s → -15s sooner<br><span class="hint"><b>Star Interval Cut</b></span></td><td>3</td><td>5 <span class="g g-Stars">Stars</span> → 9</td><td><a href="#node-StarMulti">Star Multi</a></td></tr>
+<tr><td><span id="node-StarMultiII"><span class="dot" style="background:#FFC432"></span>Star Multi 2</span></td><td>Multiplies stars gained by x1.75 → x4.75<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>5</td><td>12 <span class="g g-Stars">Stars</span> → 30</td><td><a href="#node-StarIntervalCut">Faster Stars</a></td></tr>
+<tr><td><span id="node-StarEnergy"><span class="dot" style="background:#FFD501"></span>Energy Multi</span></td><td>Multiplies energy by x1.15 → x4.05<br><span class="hint"><span class="g g-Energy">Energy</span></span></td><td>10</td><td>300k <span class="g g-Stars">Stars</span> → 6.2M</td><td><a href="#node-StarMultiII">Star Multi 2</a><br>Needs <a href="./tiers.html">Tier 7</a></td></tr>
+<tr><td><span id="node-StarLightning"><span class="dot" style="background:#8CBFFF"></span>Lightning Multi</span></td><td>Multiplies lightning by x1.25 → x9.31<br><span class="hint"><span class="g g-Lightning">Lightning</span></span></td><td>10</td><td>400k <span class="g g-Stars">Stars</span> → 8.26M</td><td><a href="#node-StarEnergy">Energy Multi</a><br>Needs <a href="./tiers.html">Tier 7</a></td></tr>
+<tr><td><span id="node-StarLightningII"><span class="dot" style="background:#8CBFFF"></span>Lightning Multi 2</span></td><td>Multiplies lightning by x1.5 → x7.59<br><span class="hint"><span class="g g-Lightning">Lightning</span></span></td><td>5</td><td>500k <span class="g g-Stars">Stars</span> → 1.92M</td><td><a href="#node-StarLightning">Lightning Multi</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarMaterial"><span class="dot" style="background:#FF963C"></span>Material Multi</span></td><td>Multiplies material by x2 → x32<br><span class="hint"><span class="g g-Material">Material</span></span></td><td>5</td><td>500k <span class="g g-Stars">Stars</span> → 1.92M</td><td><a href="#node-StarLightningII">Lightning Multi 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarExplosionMultiII"><span class="dot" style="background:#EB4132"></span>Explosion Multi</span></td><td>Multiplies explosions by x2 → x32<br><span class="hint"><span class="g g-Explosions">Explosions</span></span></td><td>5</td><td>250k <span class="g g-Stars">Stars</span> → 1.27M</td><td><a href="#node-StarMaterial">Material Multi</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarIntervalCutII"><span class="dot" style="background:#FFC432"></span>Faster Stars 2</span></td><td>Stars arrive -2.5s → -7.5s sooner<br><span class="hint"><b>Star Interval Cut</b></span></td><td>3</td><td>75 <span class="g g-Stars">Stars</span> → 117</td><td><a href="#node-StarMultiII">Star Multi 2</a></td></tr>
+<tr><td><span id="node-StarMultiIII"><span class="dot" style="background:#FFC432"></span>Star Multi 3</span></td><td>Multiplies stars gained by x1.25 → x3.5<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>10</td><td>50 <span class="g g-Stars">Stars</span> → 372</td><td><a href="#node-StarIntervalCutII">Faster Stars 2</a></td></tr>
+<tr><td><span id="node-StarMultiIV"><span class="dot" style="background:#FFC432"></span>Star Multi 4</span></td><td>Multiplies stars gained by x1.35 → x20.11<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>10</td><td>250 <span class="g g-Stars">Stars</span> → 9.61k</td><td><a href="#node-StarMultiIII">Star Multi 3</a></td></tr>
+<tr><td><span id="node-StarOreMulti"><span class="dot" style="background:#8C9EA6"></span>Ore Multi</span></td><td>Multiplies ore gained by x1.1 → x1.61<br><span class="hint"><span class="g g-MiningOreReward">Ore Gain</span></span></td><td>5</td><td>30M <span class="g g-Stars">Stars</span> → 43.92M</td><td><a href="#node-StarMultiIV">Star Multi 4</a><br>Needs <a href="./tiers.html">Tier 11</a></td></tr>
+<tr><td><span id="node-StarCoinMulti"><span class="dot" style="background:#FFC83C"></span>Coin Multi</span></td><td>Multiplies coins gained by x1.1 → x1.61<br><span class="hint"><span class="g g-MiningCoinReward">Sell Price</span></span></td><td>5</td><td>35M <span class="g g-Stars">Stars</span> → 42.54M</td><td><a href="#node-StarOreMulti">Ore Multi</a><br>Needs <a href="./tiers.html">Tier 11</a></td></tr>
+<tr><td><span id="node-StarPickaxeDamage"><span class="dot" style="background:#6EB4FF"></span>Pickaxe Damage</span></td><td>Multiplies pickaxe damage by x1.1 → x1.61<br><span class="hint"><span class="g g-MiningDamage">Mining Damage</span></span></td><td>5</td><td>40M <span class="g g-Stars">Stars</span> → 46.79M</td><td><a href="#node-StarCoinMulti">Coin Multi</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarOreRespawn"><span class="dot" style="background:#78DC8C"></span>Ore Respawn Speed</span></td><td>Multiplies ore respawn speed by x1.1 → x1.33<br><span class="hint"><span class="g g-MiningRespawnSpeed">Ore Respawn</span></span></td><td>3</td><td>50M <span class="g g-Stars">Stars</span> → 112.5M</td><td><a href="#node-StarPickaxeDamage">Pickaxe Damage</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarCoinMultiII"><span class="dot" style="background:#FFC83C"></span>Coin Multi 2</span></td><td>Multiplies coins gained by x1.25 → x9.31<br><span class="hint"><span class="g g-MiningCoinReward">Sell Price</span></span></td><td>10</td><td>200M <span class="g g-Stars">Stars</span> → 703.6M</td><td><a href="#node-StarOreRespawn">Ore Respawn Speed</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarPickaxeDamageII"><span class="dot" style="background:#6EB4FF"></span>Pickaxe Damage 2</span></td><td>Multiplies pickaxe damage by x1.1 → x1.61<br><span class="hint"><span class="g g-MiningDamage">Mining Damage</span></span></td><td>5</td><td>230M <span class="g g-Stars">Stars</span> → 279.6M</td><td><a href="#node-StarCoinMultiII">Coin Multi 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarSand"><span class="dot" style="background:#F0C878"></span>Sand Multi</span></td><td>Multiplies sand gained by x1.25 → x9.31<br><span class="hint"><span class="g g-Sand">Sand</span></span></td><td>10</td><td>500M <span class="g g-Stars">Stars</span> → 1.18B</td><td><a href="#node-StarPickaxeDamageII">Pickaxe Damage 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarDigSpeed"><span class="dot" style="background:#F0C878"></span>Digging Speed</span></td><td>Digs sand +5% → +25% faster<br><span class="hint"><b>Dig Speed</b></span></td><td>5</td><td>600M <span class="g g-Stars">Stars</span> → 729.3M</td><td><a href="#node-StarSand">Sand Multi</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarSandII"><span class="dot" style="background:#F0C878"></span>Sand Multi 2</span></td><td>Multiplies sand gained by x1.1 → x4.18<br><span class="hint"><span class="g g-Sand">Sand</span></span></td><td>15</td><td>500M <span class="g g-Stars">Stars</span> → 865.8M</td><td><a href="#node-StarDigSpeed">Digging Speed</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarCoinMultiIII"><span class="dot" style="background:#FFC83C"></span>Coin Multi 3</span></td><td>Multiplies coins gained by x2.5 → x16<br><span class="hint"><span class="g g-MiningCoinReward">Sell Price</span></span></td><td>10</td><td>1B <span class="g g-Stars">Stars</span> → 1.55B</td><td><a href="#node-StarSandII">Sand Multi 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarExplosionMultiIII"><span class="dot" style="background:#EB4132"></span>Explosion Multi 2</span></td><td>Multiplies explosions by x1.5 → x57.67<br><span class="hint"><span class="g g-Explosions">Explosions</span></span></td><td>10</td><td>1.2B <span class="g g-Stars">Stars</span> → 1.2B</td><td><a href="#node-StarCoinMultiIII">Coin Multi 3</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarGoldNuggets"><span class="dot" style="background:#FFC83C"></span>Gold Nuggets</span></td><td>Multiplies gold nuggets gained by x1.1 → x2.59<br><span class="hint"><span class="g g-GoldNuggets">Gold Nuggets</span></span></td><td>10</td><td>1B <span class="g g-Stars">Stars</span> → 1.3B</td><td><a href="#node-StarExplosionMultiIII">Explosion Multi 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarOreSellValue"><span class="dot" style="background:#FFC83C"></span>Ore Sell Value</span></td><td>Multiplies ore sell value by x1.2 → x6.19<br><span class="hint"><span class="g g-MiningCoinReward">Sell Price</span></span></td><td>10</td><td>1B <span class="g g-Stars">Stars</span> → 2.36B</td><td><a href="#node-StarGoldNuggets">Gold Nuggets</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarCoinMultiIV"><span class="dot" style="background:#FFC83C"></span>Coin Multi 4</span></td><td>Multiplies coins gained by x1.5 → x7.59<br><span class="hint"><span class="g g-MiningCoinReward">Sell Price</span></span></td><td>5</td><td>15B <span class="g g-Stars">Stars</span> → 21.96B</td><td><a href="#node-StarOreSellValue">Ore Sell Value</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarPickaxeDamageIII"><span class="dot" style="background:#6EB4FF"></span>Pickaxe Damage 3</span></td><td>Multiplies pickaxe damage by x1.5 → x57.67<br><span class="hint"><span class="g g-MiningDamage">Mining Damage</span></span></td><td>10</td><td>15B <span class="g g-Stars">Stars</span> → 35.37B</td><td><a href="#node-StarOreSellValue">Ore Sell Value</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarMulti7"><span class="dot" style="background:#FFC432"></span>Star Multi 7</span></td><td>Multiplies stars gained by x1.05 → x1.63<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>10</td><td>2B <span class="g g-Stars">Stars</span> → 10.32B</td><td><a href="#node-StarCoinMultiIII">Coin Multi 3</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarMulti8"><span class="dot" style="background:#FFC432"></span>Star Multi 8</span></td><td>Multiplies stars gained by x1.12 → x2.21<br><span class="hint"><span class="g g-StarGain">Star Gain</span></span></td><td>7</td><td>10B <span class="g g-Stars">Stars</span> → 29.86B</td><td><a href="#node-StarMulti7">Star Multi 7</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarRuneLuckII"><span class="dot" style="background:#FF78C8"></span>Rune Luck 2</span></td><td>Multiplies rune luck by x1.25 → x9.31<br><span class="hint"><span class="g g-RuneLuck">Rune Luck</span></span></td><td>10</td><td>45M <span class="g g-Stars">Stars</span> → 232.2M</td><td><a href="#node-StarCoinMulti">Coin Multi</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarRuneBulkII"><span class="dot" style="background:#FFBB00"></span>Rune Bulk 2</span></td><td>Multiplies rune bulk by x1.2 → x2.49<br><span class="hint"><span class="g g-RuneBulk">Rune Bulk</span></span></td><td>5</td><td>55M <span class="g g-Stars">Stars</span> → 69.44M</td><td><a href="#node-StarRuneLuckII">Rune Luck 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarRuneSpeedII"><span class="dot" style="background:#FF145E"></span>Rune Speed 2</span></td><td>Multiplies rune speed by x1.1 → x1.33<br><span class="hint"><span class="g g-RuneSpeed">Rune Speed</span></span></td><td>3</td><td>125M <span class="g g-Stars">Stars</span> → 151.3M</td><td><a href="#node-StarRuneBulkII">Rune Bulk 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+<tr><td><span id="node-StarEnchantLuck"><span class="dot" style="background:#FF78DC"></span>Pickaxe Enchant Luck</span></td><td>Raises pickaxe enchant luck by +5% → +25%<br><span class="hint"><b>Enchant Luck</b></span></td><td>5</td><td>350M <span class="g g-Stars">Stars</span> → 725.8M</td><td><a href="#node-StarRuneSpeedII">Rune Speed 2</a><br>Needs <a href="./tiers.html">Tier 10</a></td></tr>
+</table>
+<h3>Level costs</h3>
+<details data-pagefind-ignore><summary>More Explosions</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>5 <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>2</td><td>6 <span class="g g-Stars">Stars</span></td><td>x1.32</td></tr>
+<tr><td>3</td><td>7 <span class="g g-Stars">Stars</span></td><td>x1.52</td></tr>
+<tr><td>4</td><td>9 <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>5</td><td>12 <span class="g g-Stars">Stars</span></td><td>x2.01</td></tr>
+<tr><td>6</td><td>15 <span class="g g-Stars">Stars</span></td><td>x2.31</td></tr>
+<tr><td>7</td><td>19 <span class="g g-Stars">Stars</span></td><td>x2.66</td></tr>
+<tr><td>8</td><td>23 <span class="g g-Stars">Stars</span></td><td>x3.06</td></tr>
+<tr><td>9</td><td>29 <span class="g g-Stars">Stars</span></td><td>x3.52</td></tr>
+<tr><td>10</td><td>37 <span class="g g-Stars">Stars</span></td><td>x4.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>More Rebirths</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15 <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>18 <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>23 <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>29 <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>36 <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>45 <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>57 <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>71 <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>89 <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>111 <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>More Taps</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>50 <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>2</td><td>62 <span class="g g-Stars">Stars</span></td><td>x1.32</td></tr>
+<tr><td>3</td><td>78 <span class="g g-Stars">Stars</span></td><td>x1.52</td></tr>
+<tr><td>4</td><td>97 <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>5</td><td>122 <span class="g g-Stars">Stars</span></td><td>x2.01</td></tr>
+<tr><td>6</td><td>152 <span class="g g-Stars">Stars</span></td><td>x2.31</td></tr>
+<tr><td>7</td><td>190 <span class="g g-Stars">Stars</span></td><td>x2.66</td></tr>
+<tr><td>8</td><td>238 <span class="g g-Stars">Stars</span></td><td>x3.06</td></tr>
+<tr><td>9</td><td>298 <span class="g g-Stars">Stars</span></td><td>x3.52</td></tr>
+<tr><td>10</td><td>372 <span class="g g-Stars">Stars</span></td><td>x4.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>More Tap XP</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>250 <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>2</td><td>312 <span class="g g-Stars">Stars</span></td><td>x1.32</td></tr>
+<tr><td>3</td><td>390 <span class="g g-Stars">Stars</span></td><td>x1.52</td></tr>
+<tr><td>4</td><td>488 <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>5</td><td>610 <span class="g g-Stars">Stars</span></td><td>x2.01</td></tr>
+<tr><td>6</td><td>762 <span class="g g-Stars">Stars</span></td><td>x2.31</td></tr>
+<tr><td>7</td><td>953 <span class="g g-Stars">Stars</span></td><td>x2.66</td></tr>
+<tr><td>8</td><td>1.19k <span class="g g-Stars">Stars</span></td><td>x3.06</td></tr>
+<tr><td>9</td><td>1.49k <span class="g g-Stars">Stars</span></td><td>x3.52</td></tr>
+<tr><td>10</td><td>1.86k <span class="g g-Stars">Stars</span></td><td>x4.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Faster Auto Taps</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1k <span class="g g-Stars">Stars</span></td><td>10%</td></tr>
+<tr><td>2</td><td>1.25k <span class="g g-Stars">Stars</span></td><td>20%</td></tr>
+<tr><td>3</td><td>1.56k <span class="g g-Stars">Stars</span></td><td>30%</td></tr>
+<tr><td>4</td><td>1.95k <span class="g g-Stars">Stars</span></td><td>40%</td></tr>
+<tr><td>5</td><td>2.44k <span class="g g-Stars">Stars</span></td><td>50%</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 5</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>9.75k <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>12.92k <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>17.12k <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>22.68k <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>30.05k <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Rune Luck</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>100k <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>110k <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>121k <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>133.1k <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>146.4k <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Rune Bulk</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>125k <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>156.3k <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>195.3k <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>244.1k <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>305.2k <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Faster Runes</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>170k <span class="g g-Stars">Stars</span></td><td>25%</td></tr>
+<tr><td>2</td><td>238k <span class="g g-Stars">Stars</span></td><td>56.25%</td></tr>
+<tr><td>3</td><td>333.2k <span class="g g-Stars">Stars</span></td><td>95.31%</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Speed</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>100k <span class="g g-Stars">Stars</span></td><td>5%</td></tr>
+<tr><td>2</td><td>110k <span class="g g-Stars">Stars</span></td><td>10.25%</td></tr>
+<tr><td>3</td><td>121k <span class="g g-Stars">Stars</span></td><td>15.76%</td></tr>
+<tr><td>4</td><td>133.1k <span class="g g-Stars">Stars</span></td><td>21.55%</td></tr>
+<tr><td>5</td><td>146.4k <span class="g g-Stars">Stars</span></td><td>27.63%</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Rarity Luck Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>200k <span class="g g-Stars">Stars</span></td><td>x1.07</td></tr>
+<tr><td>2</td><td>240k <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>3</td><td>288k <span class="g g-Stars">Stars</span></td><td>x1.23</td></tr>
+<tr><td>4</td><td>345.6k <span class="g g-Stars">Stars</span></td><td>x1.32</td></tr>
+<tr><td>5</td><td>414.7k <span class="g g-Stars">Stars</span></td><td>x1.41</td></tr>
+<tr><td>6</td><td>497.7k <span class="g g-Stars">Stars</span></td><td>x1.52</td></tr>
+<tr><td>7</td><td>597.2k <span class="g g-Stars">Stars</span></td><td>x1.62</td></tr>
+<tr><td>8</td><td>716.6k <span class="g g-Stars">Stars</span></td><td>x1.74</td></tr>
+<tr><td>9</td><td>860k <span class="g g-Stars">Stars</span></td><td>x1.87</td></tr>
+<tr><td>10</td><td>1.03M <span class="g g-Stars">Stars</span></td><td>x2</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Rarity Speed Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>300k <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+<tr><td>2</td><td>330k <span class="g g-Stars">Stars</span></td><td>x1.44</td></tr>
+<tr><td>3</td><td>363k <span class="g g-Stars">Stars</span></td><td>x1.73</td></tr>
+<tr><td>4</td><td>399.3k <span class="g g-Stars">Stars</span></td><td>x2.07</td></tr>
+<tr><td>5</td><td>439.2k <span class="g g-Stars">Stars</span></td><td>x2.49</td></tr>
+<tr><td>6</td><td>483.2k <span class="g g-Stars">Stars</span></td><td>x2.99</td></tr>
+<tr><td>7</td><td>531.5k <span class="g g-Stars">Stars</span></td><td>x3.58</td></tr>
+<tr><td>8</td><td>584.6k <span class="g g-Stars">Stars</span></td><td>x4.3</td></tr>
+<tr><td>9</td><td>643.1k <span class="g g-Stars">Stars</span></td><td>x5.16</td></tr>
+<tr><td>10</td><td>707.4k <span class="g g-Stars">Stars</span></td><td>x6.19</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Squares Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>300 <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>2</td><td>375 <span class="g g-Stars">Stars</span></td><td>x1.32</td></tr>
+<tr><td>3</td><td>468 <span class="g g-Stars">Stars</span></td><td>x1.52</td></tr>
+<tr><td>4</td><td>585 <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>5</td><td>732 <span class="g g-Stars">Stars</span></td><td>x2.01</td></tr>
+<tr><td>6</td><td>915 <span class="g g-Stars">Stars</span></td><td>x2.31</td></tr>
+<tr><td>7</td><td>1.14k <span class="g g-Stars">Stars</span></td><td>x2.66</td></tr>
+<tr><td>8</td><td>1.43k <span class="g g-Stars">Stars</span></td><td>x3.06</td></tr>
+<tr><td>9</td><td>1.79k <span class="g g-Stars">Stars</span></td><td>x3.52</td></tr>
+<tr><td>10</td><td>2.23k <span class="g g-Stars">Stars</span></td><td>x4.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Meshes Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>500 <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>2</td><td>625 <span class="g g-Stars">Stars</span></td><td>x1.32</td></tr>
+<tr><td>3</td><td>781 <span class="g g-Stars">Stars</span></td><td>x1.52</td></tr>
+<tr><td>4</td><td>976 <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>5</td><td>1.22k <span class="g g-Stars">Stars</span></td><td>x2.01</td></tr>
+<tr><td>6</td><td>1.52k <span class="g g-Stars">Stars</span></td><td>x2.31</td></tr>
+<tr><td>7</td><td>1.91k <span class="g g-Stars">Stars</span></td><td>x2.66</td></tr>
+<tr><td>8</td><td>2.38k <span class="g g-Stars">Stars</span></td><td>x3.06</td></tr>
+<tr><td>9</td><td>2.98k <span class="g g-Stars">Stars</span></td><td>x3.52</td></tr>
+<tr><td>10</td><td>3.73k <span class="g g-Stars">Stars</span></td><td>x4.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 6</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>2.5k <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+<tr><td>2</td><td>3.38k <span class="g g-Stars">Stars</span></td><td>x1.44</td></tr>
+<tr><td>3</td><td>4.56k <span class="g g-Stars">Stars</span></td><td>x1.73</td></tr>
+<tr><td>4</td><td>6.15k <span class="g g-Stars">Stars</span></td><td>x2.07</td></tr>
+<tr><td>5</td><td>8.3k <span class="g g-Stars">Stars</span></td><td>x2.49</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Logs Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>10k <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>11k <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>12.1k <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>13.31k <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>14.64k <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>16.11k <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>17.71k <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>19.49k <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>21.43k <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>23.58k <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Swing Speed</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>35k <span class="g g-Stars">Stars</span></td><td>+15%</td></tr>
+<tr><td>2</td><td>40.25k <span class="g g-Stars">Stars</span></td><td>+30%</td></tr>
+<tr><td>3</td><td>46.29k <span class="g g-Stars">Stars</span></td><td>+45%</td></tr>
+<tr><td>4</td><td>53.23k <span class="g g-Stars">Stars</span></td><td>+60%</td></tr>
+<tr><td>5</td><td>61.22k <span class="g g-Stars">Stars</span></td><td>+75%</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>More Coal</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>120k <span class="g g-Stars">Stars</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>144k <span class="g g-Stars">Stars</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>172.8k <span class="g g-Stars">Stars</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>207.4k <span class="g g-Stars">Stars</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>248.8k <span class="g g-Stars">Stars</span></td><td>x7.59</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Plot XP Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>700 <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+<tr><td>2</td><td>1.19k <span class="g g-Stars">Stars</span></td><td>x1.44</td></tr>
+<tr><td>3</td><td>2.02k <span class="g g-Stars">Stars</span></td><td>x1.73</td></tr>
+<tr><td>4</td><td>3.44k <span class="g g-Stars">Stars</span></td><td>x2.07</td></tr>
+<tr><td>5</td><td>5.85k <span class="g g-Stars">Stars</span></td><td>x2.49</td></tr>
+<tr><td>6</td><td>9.94k <span class="g g-Stars">Stars</span></td><td>x2.99</td></tr>
+<tr><td>7</td><td>16.9k <span class="g g-Stars">Stars</span></td><td>x3.58</td></tr>
+<tr><td>8</td><td>28.72k <span class="g g-Stars">Stars</span></td><td>x4.3</td></tr>
+<tr><td>9</td><td>48.83k <span class="g g-Stars">Stars</span></td><td>x5.16</td></tr>
+<tr><td>10</td><td>83.01k <span class="g g-Stars">Stars</span></td><td>x6.19</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Circles Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1k <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>1.7k <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>2.89k <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>4.91k <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>8.35k <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>14.2k <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>24.14k <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>41.03k <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>69.76k <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>118.6k <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>More Explosions</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>100k <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+<tr><td>2</td><td>120k <span class="g g-Stars">Stars</span></td><td>x1.44</td></tr>
+<tr><td>3</td><td>144k <span class="g g-Stars">Stars</span></td><td>x1.73</td></tr>
+<tr><td>4</td><td>172.8k <span class="g g-Stars">Stars</span></td><td>x2.07</td></tr>
+<tr><td>5</td><td>207.4k <span class="g g-Stars">Stars</span></td><td>x2.49</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Ticket Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>25 <span class="g g-Stars">Stars</span></td><td>x1.05</td></tr>
+<tr><td>2</td><td>37 <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>3</td><td>56 <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>4</td><td>84 <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Faster Explosions</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>100 <span class="g g-Stars">Stars</span></td><td>5%</td></tr>
+<tr><td>2</td><td>125 <span class="g g-Stars">Stars</span></td><td>10%</td></tr>
+<tr><td>3</td><td>156 <span class="g g-Stars">Stars</span></td><td>15%</td></tr>
+<tr><td>4</td><td>195 <span class="g g-Stars">Stars</span></td><td>20%</td></tr>
+<tr><td>5</td><td>244 <span class="g g-Stars">Stars</span></td><td>25%</td></tr>
+<tr><td>6</td><td>305 <span class="g g-Stars">Stars</span></td><td>30%</td></tr>
+<tr><td>7</td><td>381 <span class="g g-Stars">Stars</span></td><td>35%</td></tr>
+<tr><td>8</td><td>476 <span class="g g-Stars">Stars</span></td><td>40%</td></tr>
+<tr><td>9</td><td>596 <span class="g g-Stars">Stars</span></td><td>45%</td></tr>
+<tr><td>10</td><td>745 <span class="g g-Stars">Stars</span></td><td>50%</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Faster Stars</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>400k <span class="g g-Stars">Stars</span></td><td>3%</td></tr>
+<tr><td>2</td><td>460k <span class="g g-Stars">Stars</span></td><td>6.09%</td></tr>
+<tr><td>3</td><td>529k <span class="g g-Stars">Stars</span></td><td>9.27%</td></tr>
+<tr><td>4</td><td>608.4k <span class="g g-Stars">Stars</span></td><td>12.55%</td></tr>
+<tr><td>5</td><td>699.6k <span class="g g-Stars">Stars</span></td><td>15.93%</td></tr>
+<tr><td>6</td><td>804.5k <span class="g g-Stars">Stars</span></td><td>19.41%</td></tr>
+<tr><td>7</td><td>925.2k <span class="g g-Stars">Stars</span></td><td>22.99%</td></tr>
+<tr><td>8</td><td>1.06M <span class="g g-Stars">Stars</span></td><td>26.68%</td></tr>
+<tr><td>9</td><td>1.22M <span class="g g-Stars">Stars</span></td><td>30.48%</td></tr>
+<tr><td>10</td><td>1.41M <span class="g g-Stars">Stars</span></td><td>34.39%</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Silver Coins Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>3M <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>3.9M <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>5.07M <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>6.59M <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>8.57M <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Silver Coins Multi 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>10M <span class="g g-Stars">Stars</span></td><td>x1.05</td></tr>
+<tr><td>2</td><td>11M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>3</td><td>12.1M <span class="g g-Stars">Stars</span></td><td>x1.16</td></tr>
+<tr><td>4</td><td>13.31M <span class="g g-Stars">Stars</span></td><td>x1.22</td></tr>
+<tr><td>5</td><td>14.64M <span class="g g-Stars">Stars</span></td><td>x1.28</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Kitchen Rune Luck</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>18M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>21.6M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+<tr><td>4</td><td>25.92M <span class="g g-Stars">Stars</span></td><td>x1.46</td></tr>
+<tr><td>5</td><td>31.1M <span class="g g-Stars">Stars</span></td><td>x1.61</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Kitchen Rune Bulk</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15M <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+<tr><td>2</td><td>16.5M <span class="g g-Stars">Stars</span></td><td>x1.44</td></tr>
+<tr><td>3</td><td>18.15M <span class="g g-Stars">Stars</span></td><td>x1.73</td></tr>
+<tr><td>4</td><td>19.96M <span class="g g-Stars">Stars</span></td><td>x2.07</td></tr>
+<tr><td>5</td><td>21.96M <span class="g g-Stars">Stars</span></td><td>x2.49</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Kitchen Rune Speed</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>30M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>36M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>43.2M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 9</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>50B <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>60B <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>72B <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>86.4B <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>103.7B <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>124.4B <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>149.3B <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>179.2B <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>215B <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>258B <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1 <span class="g g-Stars">Stars</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>1 <span class="g g-Stars">Stars</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>2 <span class="g g-Stars">Stars</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>4 <span class="g g-Stars">Stars</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>7 <span class="g g-Stars">Stars</span></td><td>x7.59</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Faster Stars</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>5 <span class="g g-Stars">Stars</span></td><td>-5s</td></tr>
+<tr><td>2</td><td>6 <span class="g g-Stars">Stars</span></td><td>-10s</td></tr>
+<tr><td>3</td><td>9 <span class="g g-Stars">Stars</span></td><td>-15s</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>12 <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>2</td><td>15 <span class="g g-Stars">Stars</span></td><td>x2.5</td></tr>
+<tr><td>3</td><td>19 <span class="g g-Stars">Stars</span></td><td>x3.25</td></tr>
+<tr><td>4</td><td>24 <span class="g g-Stars">Stars</span></td><td>x4</td></tr>
+<tr><td>5</td><td>30 <span class="g g-Stars">Stars</span></td><td>x4.75</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Energy Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>300k <span class="g g-Stars">Stars</span></td><td>x1.15</td></tr>
+<tr><td>2</td><td>420k <span class="g g-Stars">Stars</span></td><td>x1.32</td></tr>
+<tr><td>3</td><td>588k <span class="g g-Stars">Stars</span></td><td>x1.52</td></tr>
+<tr><td>4</td><td>823.2k <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>5</td><td>1.15M <span class="g g-Stars">Stars</span></td><td>x2.01</td></tr>
+<tr><td>6</td><td>1.61M <span class="g g-Stars">Stars</span></td><td>x2.31</td></tr>
+<tr><td>7</td><td>2.26M <span class="g g-Stars">Stars</span></td><td>x2.66</td></tr>
+<tr><td>8</td><td>3.16M <span class="g g-Stars">Stars</span></td><td>x3.06</td></tr>
+<tr><td>9</td><td>4.43M <span class="g g-Stars">Stars</span></td><td>x3.52</td></tr>
+<tr><td>10</td><td>6.2M <span class="g g-Stars">Stars</span></td><td>x4.05</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Lightning Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>400k <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>560k <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>784k <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>1.1M <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>1.54M <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>2.15M <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>3.01M <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>4.22M <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>5.9M <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>8.26M <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Lightning Multi 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>500k <span class="g g-Stars">Stars</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>700k <span class="g g-Stars">Stars</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>980k <span class="g g-Stars">Stars</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>1.37M <span class="g g-Stars">Stars</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>1.92M <span class="g g-Stars">Stars</span></td><td>x7.59</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Material Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>500k <span class="g g-Stars">Stars</span></td><td>x2</td></tr>
+<tr><td>2</td><td>700k <span class="g g-Stars">Stars</span></td><td>x4</td></tr>
+<tr><td>3</td><td>980k <span class="g g-Stars">Stars</span></td><td>x8</td></tr>
+<tr><td>4</td><td>1.37M <span class="g g-Stars">Stars</span></td><td>x16</td></tr>
+<tr><td>5</td><td>1.92M <span class="g g-Stars">Stars</span></td><td>x32</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Explosion Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>250k <span class="g g-Stars">Stars</span></td><td>x2</td></tr>
+<tr><td>2</td><td>375k <span class="g g-Stars">Stars</span></td><td>x4</td></tr>
+<tr><td>3</td><td>562.5k <span class="g g-Stars">Stars</span></td><td>x8</td></tr>
+<tr><td>4</td><td>843.8k <span class="g g-Stars">Stars</span></td><td>x16</td></tr>
+<tr><td>5</td><td>1.27M <span class="g g-Stars">Stars</span></td><td>x32</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Faster Stars 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>75 <span class="g g-Stars">Stars</span></td><td>-2.5s</td></tr>
+<tr><td>2</td><td>93 <span class="g g-Stars">Stars</span></td><td>-5s</td></tr>
+<tr><td>3</td><td>117 <span class="g g-Stars">Stars</span></td><td>-7.5s</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 3</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>50 <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>62 <span class="g g-Stars">Stars</span></td><td>x1.5</td></tr>
+<tr><td>3</td><td>78 <span class="g g-Stars">Stars</span></td><td>x1.75</td></tr>
+<tr><td>4</td><td>97 <span class="g g-Stars">Stars</span></td><td>x2</td></tr>
+<tr><td>5</td><td>122 <span class="g g-Stars">Stars</span></td><td>x2.25</td></tr>
+<tr><td>6</td><td>152 <span class="g g-Stars">Stars</span></td><td>x2.5</td></tr>
+<tr><td>7</td><td>190 <span class="g g-Stars">Stars</span></td><td>x2.75</td></tr>
+<tr><td>8</td><td>238 <span class="g g-Stars">Stars</span></td><td>x3</td></tr>
+<tr><td>9</td><td>298 <span class="g g-Stars">Stars</span></td><td>x3.25</td></tr>
+<tr><td>10</td><td>372 <span class="g g-Stars">Stars</span></td><td>x3.5</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 4</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>250 <span class="g g-Stars">Stars</span></td><td>x1.35</td></tr>
+<tr><td>2</td><td>375 <span class="g g-Stars">Stars</span></td><td>x1.82</td></tr>
+<tr><td>3</td><td>562 <span class="g g-Stars">Stars</span></td><td>x2.46</td></tr>
+<tr><td>4</td><td>843 <span class="g g-Stars">Stars</span></td><td>x3.32</td></tr>
+<tr><td>5</td><td>1.26k <span class="g g-Stars">Stars</span></td><td>x4.48</td></tr>
+<tr><td>6</td><td>1.9k <span class="g g-Stars">Stars</span></td><td>x6.05</td></tr>
+<tr><td>7</td><td>2.85k <span class="g g-Stars">Stars</span></td><td>x8.17</td></tr>
+<tr><td>8</td><td>4.27k <span class="g g-Stars">Stars</span></td><td>x11.03</td></tr>
+<tr><td>9</td><td>6.41k <span class="g g-Stars">Stars</span></td><td>x14.89</td></tr>
+<tr><td>10</td><td>9.61k <span class="g g-Stars">Stars</span></td><td>x20.11</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Ore Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>30M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>33M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>36.3M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+<tr><td>4</td><td>39.93M <span class="g g-Stars">Stars</span></td><td>x1.46</td></tr>
+<tr><td>5</td><td>43.92M <span class="g g-Stars">Stars</span></td><td>x1.61</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Coin Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>35M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>36.75M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>38.59M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+<tr><td>4</td><td>40.52M <span class="g g-Stars">Stars</span></td><td>x1.46</td></tr>
+<tr><td>5</td><td>42.54M <span class="g g-Stars">Stars</span></td><td>x1.61</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Pickaxe Damage</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>40M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>41.6M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>43.26M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+<tr><td>4</td><td>44.99M <span class="g g-Stars">Stars</span></td><td>x1.46</td></tr>
+<tr><td>5</td><td>46.79M <span class="g g-Stars">Stars</span></td><td>x1.61</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Ore Respawn Speed</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>50M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>75M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>112.5M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Coin Multi 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>200M <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>230M <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>264.5M <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>304.2M <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>349.8M <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>402.3M <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>462.6M <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>532M <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>611.8M <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>703.6M <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Pickaxe Damage 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>230M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>241.5M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>253.6M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+<tr><td>4</td><td>266.3M <span class="g g-Stars">Stars</span></td><td>x1.46</td></tr>
+<tr><td>5</td><td>279.6M <span class="g g-Stars">Stars</span></td><td>x1.61</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Sand Multi</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>500M <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>550M <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>605M <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>665.5M <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>732M <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>805.3M <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>885.8M <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>974.4M <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>1.07B <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>1.18B <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Digging Speed</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>600M <span class="g g-Stars">Stars</span></td><td>+5%</td></tr>
+<tr><td>2</td><td>630M <span class="g g-Stars">Stars</span></td><td>+10%</td></tr>
+<tr><td>3</td><td>661.5M <span class="g g-Stars">Stars</span></td><td>+15%</td></tr>
+<tr><td>4</td><td>694.6M <span class="g g-Stars">Stars</span></td><td>+20%</td></tr>
+<tr><td>5</td><td>729.3M <span class="g g-Stars">Stars</span></td><td>+25%</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Sand Multi 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>500M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>520M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>540.8M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+<tr><td>4</td><td>562.4M <span class="g g-Stars">Stars</span></td><td>x1.46</td></tr>
+<tr><td>5</td><td>584.9M <span class="g g-Stars">Stars</span></td><td>x1.61</td></tr>
+<tr><td>6</td><td>608.3M <span class="g g-Stars">Stars</span></td><td>x1.77</td></tr>
+<tr><td>7</td><td>632.7M <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>8</td><td>658M <span class="g g-Stars">Stars</span></td><td>x2.14</td></tr>
+<tr><td>9</td><td>684.3M <span class="g g-Stars">Stars</span></td><td>x2.36</td></tr>
+<tr><td>10</td><td>711.7M <span class="g g-Stars">Stars</span></td><td>x2.59</td></tr>
+<tr><td>11</td><td>740.1M <span class="g g-Stars">Stars</span></td><td>x2.85</td></tr>
+<tr><td>12</td><td>769.7M <span class="g g-Stars">Stars</span></td><td>x3.14</td></tr>
+<tr><td>13</td><td>800.5M <span class="g g-Stars">Stars</span></td><td>x3.45</td></tr>
+<tr><td>14</td><td>832.5M <span class="g g-Stars">Stars</span></td><td>x3.8</td></tr>
+<tr><td>15</td><td>865.8M <span class="g g-Stars">Stars</span></td><td>x4.18</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Coin Multi 3</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1B <span class="g g-Stars">Stars</span></td><td>x2.5</td></tr>
+<tr><td>2</td><td>1.05B <span class="g g-Stars">Stars</span></td><td>x4</td></tr>
+<tr><td>3</td><td>1.1B <span class="g g-Stars">Stars</span></td><td>x5.5</td></tr>
+<tr><td>4</td><td>1.16B <span class="g g-Stars">Stars</span></td><td>x7</td></tr>
+<tr><td>5</td><td>1.22B <span class="g g-Stars">Stars</span></td><td>x8.5</td></tr>
+<tr><td>6</td><td>1.28B <span class="g g-Stars">Stars</span></td><td>x10</td></tr>
+<tr><td>7</td><td>1.34B <span class="g g-Stars">Stars</span></td><td>x11.5</td></tr>
+<tr><td>8</td><td>1.41B <span class="g g-Stars">Stars</span></td><td>x13</td></tr>
+<tr><td>9</td><td>1.48B <span class="g g-Stars">Stars</span></td><td>x14.5</td></tr>
+<tr><td>10</td><td>1.55B <span class="g g-Stars">Stars</span></td><td>x16</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Explosion Multi 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>1.2B <span class="g g-Stars">Stars</span></td><td>x57.67</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Gold Nuggets</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1B <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>1.03B <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>1.06B <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+<tr><td>4</td><td>1.09B <span class="g g-Stars">Stars</span></td><td>x1.46</td></tr>
+<tr><td>5</td><td>1.13B <span class="g g-Stars">Stars</span></td><td>x1.61</td></tr>
+<tr><td>6</td><td>1.16B <span class="g g-Stars">Stars</span></td><td>x1.77</td></tr>
+<tr><td>7</td><td>1.19B <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>8</td><td>1.23B <span class="g g-Stars">Stars</span></td><td>x2.14</td></tr>
+<tr><td>9</td><td>1.27B <span class="g g-Stars">Stars</span></td><td>x2.36</td></tr>
+<tr><td>10</td><td>1.3B <span class="g g-Stars">Stars</span></td><td>x2.59</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Ore Sell Value</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1B <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+<tr><td>2</td><td>1.1B <span class="g g-Stars">Stars</span></td><td>x1.44</td></tr>
+<tr><td>3</td><td>1.21B <span class="g g-Stars">Stars</span></td><td>x1.73</td></tr>
+<tr><td>4</td><td>1.33B <span class="g g-Stars">Stars</span></td><td>x2.07</td></tr>
+<tr><td>5</td><td>1.46B <span class="g g-Stars">Stars</span></td><td>x2.49</td></tr>
+<tr><td>6</td><td>1.61B <span class="g g-Stars">Stars</span></td><td>x2.99</td></tr>
+<tr><td>7</td><td>1.77B <span class="g g-Stars">Stars</span></td><td>x3.58</td></tr>
+<tr><td>8</td><td>1.95B <span class="g g-Stars">Stars</span></td><td>x4.3</td></tr>
+<tr><td>9</td><td>2.14B <span class="g g-Stars">Stars</span></td><td>x5.16</td></tr>
+<tr><td>10</td><td>2.36B <span class="g g-Stars">Stars</span></td><td>x6.19</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Coin Multi 4</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15B <span class="g g-Stars">Stars</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>16.5B <span class="g g-Stars">Stars</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>18.15B <span class="g g-Stars">Stars</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>19.96B <span class="g g-Stars">Stars</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>21.96B <span class="g g-Stars">Stars</span></td><td>x7.59</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Pickaxe Damage 3</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15B <span class="g g-Stars">Stars</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>16.5B <span class="g g-Stars">Stars</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>18.15B <span class="g g-Stars">Stars</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>19.96B <span class="g g-Stars">Stars</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>21.96B <span class="g g-Stars">Stars</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>24.16B <span class="g g-Stars">Stars</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>26.57B <span class="g g-Stars">Stars</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>29.23B <span class="g g-Stars">Stars</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>32.15B <span class="g g-Stars">Stars</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>35.37B <span class="g g-Stars">Stars</span></td><td>x57.67</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 7</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>2B <span class="g g-Stars">Stars</span></td><td>x1.05</td></tr>
+<tr><td>2</td><td>2.4B <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>3</td><td>2.88B <span class="g g-Stars">Stars</span></td><td>x1.16</td></tr>
+<tr><td>4</td><td>3.46B <span class="g g-Stars">Stars</span></td><td>x1.22</td></tr>
+<tr><td>5</td><td>4.15B <span class="g g-Stars">Stars</span></td><td>x1.28</td></tr>
+<tr><td>6</td><td>4.98B <span class="g g-Stars">Stars</span></td><td>x1.34</td></tr>
+<tr><td>7</td><td>5.97B <span class="g g-Stars">Stars</span></td><td>x1.41</td></tr>
+<tr><td>8</td><td>7.17B <span class="g g-Stars">Stars</span></td><td>x1.48</td></tr>
+<tr><td>9</td><td>8.6B <span class="g g-Stars">Stars</span></td><td>x1.55</td></tr>
+<tr><td>10</td><td>10.32B <span class="g g-Stars">Stars</span></td><td>x1.63</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Star Multi 8</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>10B <span class="g g-Stars">Stars</span></td><td>x1.12</td></tr>
+<tr><td>2</td><td>12B <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>3</td><td>14.4B <span class="g g-Stars">Stars</span></td><td>x1.4</td></tr>
+<tr><td>4</td><td>17.28B <span class="g g-Stars">Stars</span></td><td>x1.57</td></tr>
+<tr><td>5</td><td>20.74B <span class="g g-Stars">Stars</span></td><td>x1.76</td></tr>
+<tr><td>6</td><td>24.88B <span class="g g-Stars">Stars</span></td><td>x1.97</td></tr>
+<tr><td>7</td><td>29.86B <span class="g g-Stars">Stars</span></td><td>x2.21</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Rune Luck 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>45M <span class="g g-Stars">Stars</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>54M <span class="g g-Stars">Stars</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>64.8M <span class="g g-Stars">Stars</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>77.76M <span class="g g-Stars">Stars</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>93.31M <span class="g g-Stars">Stars</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>112M <span class="g g-Stars">Stars</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>134.4M <span class="g g-Stars">Stars</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>161.2M <span class="g g-Stars">Stars</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>193.5M <span class="g g-Stars">Stars</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>232.2M <span class="g g-Stars">Stars</span></td><td>x9.31</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Rune Bulk 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>55M <span class="g g-Stars">Stars</span></td><td>x1.2</td></tr>
+<tr><td>2</td><td>58.3M <span class="g g-Stars">Stars</span></td><td>x1.44</td></tr>
+<tr><td>3</td><td>61.8M <span class="g g-Stars">Stars</span></td><td>x1.73</td></tr>
+<tr><td>4</td><td>65.51M <span class="g g-Stars">Stars</span></td><td>x2.07</td></tr>
+<tr><td>5</td><td>69.44M <span class="g g-Stars">Stars</span></td><td>x2.49</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Rune Speed 2</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>125M <span class="g g-Stars">Stars</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>137.5M <span class="g g-Stars">Stars</span></td><td>x1.21</td></tr>
+<tr><td>3</td><td>151.3M <span class="g g-Stars">Stars</span></td><td>x1.33</td></tr>
+</table>
+</details>
+<details data-pagefind-ignore><summary>Pickaxe Enchant Luck</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>350M <span class="g g-Stars">Stars</span></td><td>+5%</td></tr>
+<tr><td>2</td><td>420M <span class="g g-Stars">Stars</span></td><td>+10%</td></tr>
+<tr><td>3</td><td>504M <span class="g g-Stars">Stars</span></td><td>+15%</td></tr>
+<tr><td>4</td><td>604.8M <span class="g g-Stars">Stars</span></td><td>+20%</td></tr>
+<tr><td>5</td><td>725.8M <span class="g g-Stars">Stars</span></td><td>+25%</td></tr>
+</table>
+</details>
+</section>
+<section data-pagefind-ignore class="see-also">
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="./tiers.html">Tiers</a></li>
+<li><a href="./tickets.html">Tickets &amp; Ticket Tree</a></li>
+</ul>
+</section>
+    </main>
+
+    <footer>
+        <nav class="footer-links" aria-label="Community links">
+            <a href="https://discord.gg/XBvBhQdjx7" target="_blank" rel="noopener noreferrer" title="Join the Discord">
+                <img src="../assets/discord.png" alt="" width="24" height="18">Discord
+            </a>
+            <a href="https://www.roblox.com/communities/142244669/OG-Incrementals" target="_blank" rel="noopener noreferrer" title="Join the Roblox group">
+                <img src="../assets/og.png" alt="" width="18" height="18">Roblox group
+            </a>
+            <a href="https://www.roblox.com/games/94712605292020/TNT-Incremental-2" target="_blank" rel="noopener noreferrer" title="Play TNT Incremental 2 on Roblox">
+                <img src="../assets/roblox.svg" alt="" width="18" height="18">Play TNT Incremental 2
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

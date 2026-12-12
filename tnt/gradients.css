@@ -1,0 +1,142 @@
+/* Colour gradients of currencies and stats. */
+.g{background-clip:text;-webkit-background-clip:text;color:transparent;font-weight:bold}
+.g-Amber{background-image:linear-gradient(180deg, #FFC86E 0%, #E66E14 100%)}
+.g-Bismuth{background-image:linear-gradient(180deg, #B3F0EB 0%, #31B0A8 100%)}
+.g-Cash{background-image:linear-gradient(180deg, #5EEB59 0%, #5EEB59 31%, #1F9939 77%, #1F9939 100%)}
+.g-Circles{background-image:linear-gradient(180deg, #A03CFF 0%, #E8BEFF 52%, #BE60FF 54%, #CD6EFF 100%)}
+.g-Coal{background-image:linear-gradient(180deg, #787882 0%, #1E1E24 100%)}
+.g-CoalOre{background-image:linear-gradient(180deg, #A0A0AE 0%, #545462 100%)}
+.g-Cobalt{background-image:linear-gradient(180deg, #78A0FF 0%, #1E46C8 100%)}
+.g-Coins{background-image:linear-gradient(180deg, #FFE16E 0%, #D69614 100%)}
+.g-Copper{background-image:linear-gradient(180deg, #FFAA78 0%, #BE5028 100%)}
+.g-Diamond{background-image:linear-gradient(180deg, #FFFFFF 0%, #9FE4FF 100%)}
+.g-Emerald{background-image:linear-gradient(180deg, #8CFFAA 0%, #149646 100%)}
+.g-EnchantingGems{background-image:linear-gradient(180deg, #FFA6F2 0%, #D915B5 100%)}
+.g-Energy{background-image:linear-gradient(180deg, #FFE666 0%, #F2B31A 50%, #FFE666 100%)}
+.g-Explosions{background-image:linear-gradient(180deg, #FFA486 0%, #FF7D5D 31.5%, #FF3C0B 87.1%, #FF3C0B 100%)}
+.g-Fluorite{background-image:linear-gradient(180deg, #E6A0FF 0%, #7828B4 100%)}
+.g-Gold{background-image:linear-gradient(180deg, #FFE178 0%, #D29614 100%)}
+.g-GoldNuggets{background-image:linear-gradient(180deg, #FFF07A 0%, #F5B014 100%)}
+.g-Hexagons{background-image:linear-gradient(180deg, #EB283C 0%, #FFC4C4 52%, #FF5660 54%, #FF7878 100%)}
+.g-Iron{background-image:linear-gradient(180deg, #D2D7E1 0%, #6E7887 100%)}
+.g-LevelPoints{background-image:linear-gradient(180deg, #DDFF00 0%, #DDFF00 32%, #99FF00 77%, #99FF00 100%)}
+.g-Lightning{background-image:linear-gradient(180deg, #8CBFFF 0%, #5973F2 50%, #8CBFFF 100%)}
+.g-Logs{background-image:linear-gradient(180deg, #FF9673 0%, #FF9673 31.7%, #8D5D3D 77%, #8D5D3D 100%)}
+.g-Material{background-image:linear-gradient(180deg, #FFFFFF 0%, #E6E6E8 45%, #96969B 100%)}
+.g-Meshes{background-image:linear-gradient(180deg, #5EB4FF 0%, #2D96FF 31%, #0054BB 87%, #0054BB 100%)}
+.g-Opal{background-image:linear-gradient(180deg, #FFE6FA 0%, #AA8CDC 100%)}
+.g-Orbs{background-image:linear-gradient(180deg, #5C88FF 0%, #5C88FF 31.7%, #0073FF 77%, #0073FF 100%)}
+.g-Platinum{background-image:linear-gradient(180deg, #F5FAFF 0%, #AABECD 100%)}
+.g-Points{background-image:linear-gradient(180deg, #FFFFFF 0%, #C7D9FF 67.5%, #C7D9FF 100%)}
+.g-Quartz{background-image:linear-gradient(180deg, #FAFAFF 0%, #AABED7 100%)}
+.g-RebirthPoints{background-image:linear-gradient(180deg, #FF5C72 0%, #FF5C72 31.7%, #FF0051 77%, #FF0051 100%)}
+.g-Rebirths{background-image:linear-gradient(180deg, #FF8CA5 0%, #FF1352 100%)}
+.g-Ruby{background-image:linear-gradient(180deg, #FF8C96 0%, #B41E32 100%)}
+.g-Sand{background-image:linear-gradient(180deg, #F7E2AE 0%, #D9A441 100%)}
+.g-Sapphire{background-image:linear-gradient(180deg, #8CAAFF 0%, #1432BE 100%)}
+.g-Shards{background-image:linear-gradient(180deg, #FFF782 0%, #FFF782 31.5%, #FFB73A 87.1%, #FFB73A 100%)}
+.g-Silver{background-image:linear-gradient(180deg, #F0F5FF 0%, #96A0B4 100%)}
+.g-SilverCoins{background-image:linear-gradient(180deg, #F0FAFF 0%, #B6D6F5 55%, #6E84C8 100%)}
+.g-Squares{background-image:linear-gradient(180deg, #FFC800 0%, #FFE38A 52%, #FF9D00 54%, #FFC24D 100%)}
+.g-Stars{background-image:linear-gradient(180deg, #FFBB0F 0%, #FFEDD0 51.8%, #FFD294 53.9%, #FFA60C 100%)}
+.g-Stone{background-image:linear-gradient(180deg, #C8C8CD 0%, #6E6E78 100%)}
+.g-Taps{background-image:linear-gradient(180deg, #B3F1FF 0%, #B3F1FF 31.5%, #00B2FF 87.1%, #00B2FF 100%)}
+.g-Tickets{background-image:linear-gradient(180deg, #FFD75A 0%, #FF9F2E 100%)}
+.g-Titanium{background-image:linear-gradient(180deg, #E3ECF4 0%, #6F8397 100%)}
+.g-Topaz{background-image:linear-gradient(180deg, #FFF096 0%, #DCAA1E 100%)}
+.g-TraitKeys{background-image:linear-gradient(180deg, #FFD75A 0%, #FFF5C8 100%)}
+.g-Uranium{background-image:linear-gradient(180deg, #E4FFB0 0%, #86CC1C 100%)}
+.g-AutoTapSpeed{background-image:linear-gradient(180deg, #C9A9FF 0%, #C9A9FF 31.5%, #873CFF 87.1%, #873CFF 100%)}
+.g-CarryCapacity{background-image:linear-gradient(180deg, #FFF5C8 0%, #D2A046 100%)}
+.g-CoalConversionRate{background-image:linear-gradient(180deg, #787882 0%, #1E1E24 100%)}
+.g-CookSpeed{background-image:linear-gradient(180deg, #FFD678 0%, #FF7828 100%)}
+.g-Cooks{background-image:linear-gradient(180deg, #FFFFFF 0%, #AAB4C8 100%)}
+.g-CustomerSpeed{background-image:linear-gradient(180deg, #96E6FF 0%, #2878E6 100%)}
+.g-EatSpeed{background-image:linear-gradient(180deg, #A0FFA0 0%, #28AA50 100%)}
+.g-KitchenRuneBulk{background-image:linear-gradient(180deg, #FFBB00 0%, #FFECC8 52%, #F0A028 54%, #C55C00 100%)}
+.g-KitchenRuneLuck{background-image:linear-gradient(180deg, #B2FF00 0%, #E8FFC8 52%, #8CDC32 54%, #3EB200 100%)}
+.g-KitchenRuneSpeed{background-image:linear-gradient(180deg, #FFFF00 0%, #FFFFD7 52%, #F5EB3C 54%, #E5DE00 100%)}
+.g-MaxWalkspeed{background-image:linear-gradient(180deg, #8CD1FF 0%, #8CD1FF 31%, #2E7FE0 87%, #2E7FE0 100%)}
+.g-MeshPlotLimit{background-image:linear-gradient(180deg, #DDFF00 0%, #DDFF00 32%, #99FF00 77%, #99FF00 100%)}
+.g-MeshPlotRadius{background-image:linear-gradient(180deg, #DDFF00 0%, #DDFF00 32%, #99FF00 77%, #99FF00 100%)}
+.g-MeshPlotSpeed{background-image:linear-gradient(180deg, #DDFF00 0%, #DDFF00 32%, #99FF00 77%, #99FF00 100%)}
+.g-MeshPlotXp{background-image:linear-gradient(180deg, #DDFF00 0%, #DDFF00 32%, #99FF00 77%, #99FF00 100%)}
+.g-MiningCoinReward{background-image:linear-gradient(180deg, #FFE16E 0%, #D69614 100%)}
+.g-MiningDamage{background-image:linear-gradient(180deg, #FFAF82 0%, #D74628 100%)}
+.g-MiningOreReward{background-image:linear-gradient(180deg, #D7C8B9 0%, #87735F 100%)}
+.g-MiningRespawnSpeed{background-image:linear-gradient(180deg, #96FFBE 0%, #23A564 100%)}
+.g-MiningSwingSpeed{background-image:linear-gradient(180deg, #8CDCFF 0%, #1E78D2 100%)}
+.g-RarityBulk{background-image:linear-gradient(180deg, #96F5E6 0%, #96F5E6 31.5%, #14A096 87.1%, #14A096 100%)}
+.g-RarityLuck{background-image:linear-gradient(180deg, #FFAAEB 0%, #FFAAEB 31.5%, #C42896 87.1%, #C42896 100%)}
+.g-RaritySpeed{background-image:linear-gradient(180deg, #D7B9FF 0%, #D7B9FF 31%, #7D3CDC 87%, #7D3CDC 100%)}
+.g-RuneBulk{background-image:linear-gradient(180deg, #FFBB00 0%, #FFBB00 31.5%, #C55C00 87.1%, #C55C00 100%)}
+.g-RuneClone{background-image:linear-gradient(180deg, #B2FF00 0%, #B2FF00 31.5%, #3EB200 87.1%, #3EB200 100%)}
+.g-RuneLuck{background-image:linear-gradient(180deg, #B2FF00 0%, #B2FF00 31.5%, #3EB200 87.1%, #3EB200 100%)}
+.g-RuneSpeed{background-image:linear-gradient(180deg, #FFFF00 0%, #FFFF00 31.5%, #E5DE00 87.1%, #E5DE00 100%)}
+.g-SandDigAmount{background-image:linear-gradient(180deg, #FAE6B4 0%, #CDA055 100%)}
+.g-ShardGain{background-image:linear-gradient(180deg, #FFF782 0%, #FFF782 31.5%, #FFB73A 87.1%, #FFB73A 100%)}
+.g-SieveAmount{background-image:linear-gradient(180deg, #BEFAF0 0%, #3CB4AA 100%)}
+.g-SieveSpeed{background-image:linear-gradient(180deg, #BEFAF0 0%, #3CB4AA 100%)}
+.g-Sieves{background-image:linear-gradient(180deg, #BEFAF0 0%, #3CB4AA 100%)}
+.g-StarGain{background-image:linear-gradient(180deg, #FFBB0F 0%, #FFEDD0 51.8%, #FFD294 53.9%, #FFA60C 100%)}
+.g-StarSpeed{background-image:linear-gradient(180deg, #FFBB0F 0%, #FFEDD0 51.8%, #FFD294 53.9%, #FFA60C 100%)}
+.g-TapXp{background-image:linear-gradient(180deg, #C9A9FF 0%, #C9A9FF 31.5%, #873CFF 87.1%, #873CFF 100%)}
+.g-TicketGain{background-image:linear-gradient(180deg, #FFD75A 0%, #FF9F2E 100%)}
+.g-TreeLogReward{background-image:linear-gradient(180deg, #FF9673 0%, #FF9673 31.7%, #8D5D3D 77%, #8D5D3D 100%)}
+.g-TycoonBlockValue{background-image:linear-gradient(180deg, #FFCD78 0%, #FF7828 100%)}
+.g-TycoonDropRate{background-image:linear-gradient(180deg, #96F5FF 0%, #3CAAFF 100%)}
+.g-TycoonGateBoost{background-image:linear-gradient(180deg, #FF96F0 0%, #C828C8 100%)}
+.g-WaiterSpeed{background-image:linear-gradient(180deg, #FFBEF0 0%, #BE46C8 100%)}
+.g-Waiters{background-image:linear-gradient(180deg, #FFBEF0 0%, #BE46C8 100%)}
+.t-AUTOMATES{background-image:linear-gradient(180deg, #2FBF3A 0%, #2FBF3A 31%, #12801C 77%, #12801C 100%)}
+.t-KEEPS{background-image:linear-gradient(180deg, #6EEB78 0%, #6EEB78 31%, #28BE50 77%, #28BE50 100%)}
+.t-UNLOCKS{background-image:linear-gradient(180deg, #FFB31A 0%, #FFB31A 31%, #FF7A00 77%, #FF7A00 100%)}
+.nt text,.st text{font-family:"Gotham SSm","Montserrat",Arial,sans-serif;font-weight:800;font-style:italic;text-anchor:middle;dominant-baseline:central;paint-order:stroke;stroke:#121212;stroke-width:1.4px}
+.st text{font-style:normal;font-weight:700}
+.st text.sm{font-weight:800}
+/* Trait names and item rarities, left to right. */
+.g-trait-Ascended{background-image:linear-gradient(90deg, #FFF7D9 0%, #FFD166 25%, #FFFFFF 50%, #8CE6FF 75%, #FFF7D9 100%)}
+.g-trait-Celestial{background-image:linear-gradient(90deg, #7380FF 0%, #B366FF 25%, #FF8CE6 50%, #73F2FF 75%, #7380FF 100%)}
+.g-trait-Divine{background-image:linear-gradient(90deg, #FF5A5A 0%, #FFDC50 25%, #5AFF8C 50%, #5AC8FF 75%, #DC78FF 100%)}
+.g-trait-Explosive{background-image:linear-gradient(90deg, #FFBE5A 0%, #FF5028 50%, #FFE678 100%)}
+.g-trait-Hasty{background-image:linear-gradient(90deg, #BEF0BE 0%, #5ABE6E 50%, #D2FAD2 100%)}
+.g-trait-Lucky{background-image:linear-gradient(90deg, #78FF8C 0%, #1EAA46 50%, #B4FF78 100%)}
+.g-trait-Prosperous{background-image:linear-gradient(90deg, #FFF0A0 0%, #E6AA1E 50%, #FFFAC8 100%)}
+.g-trait-Sturdy{background-image:linear-gradient(90deg, #C8CDD7 0%, #788296 50%, #DCE1EB 100%)}
+.g-trait-Swift{background-image:linear-gradient(90deg, #78D2FF 0%, #286EFF 50%, #A0F0FF 100%)}
+.g-trait-Titan{background-image:linear-gradient(90deg, #FF78FF 0%, #9628DC 50%, #FFB4FF 100%)}
+.g-rar-Uncommon{background-image:linear-gradient(90deg, #C4FF8A 0%, #4FD45F 50%, #1D8A43 100%)}
+.g-rar-Common{background-image:linear-gradient(90deg, #DFE3EA 0%, #9AA3B2 50%, #5F6878 100%)}
+.g-rar-Grand{background-image:linear-gradient(90deg, #9CFFF0 0%, #1FD2B8 50%, #0B7F8F 100%)}
+.g-rar-Rare{background-image:linear-gradient(90deg, #8FDCFF 0%, #2F8DFF 50%, #1D47D1 100%)}
+.g-rar-Epic{background-image:linear-gradient(90deg, #EEB0FF 0%, #A552FF 50%, #6418CC 100%)}
+.g-rar-Legendary{background-image:linear-gradient(90deg, #FFF08A 0%, #FFB81E 50%, #FF7A14 100%)}
+.g-rar-Ultimate{background-image:linear-gradient(90deg, #FF9A7A 0%, #FF3B4E 50%, #A8123E 100%)}
+.g-rar-Mythic{background-image:linear-gradient(90deg, #FF9A9A 0%, #FF2B3D 50%, #A80D24 100%)}
+.g-rar-Exotic{background-image:linear-gradient(90deg, #FFB0EE 0%, #FF3CBC 50%, #9C1AA8 100%)}
+.g-rar-Secret{background-image:linear-gradient(90deg, #FF5A5A 0%, #FFDC50 25%, #5AFF8C 50%, #5AC8FF 75%, #DC78FF 100%)}
+.g-rar-Divine{background-image:linear-gradient(90deg, #E8FDFF 0%, #5AF0FF 50%, #1E8FD8 100%)}
+/* Titles: dark at the bottom, bright at the top, lightened a little so they read well on the dark background. */
+.g-title-Reborn{background-image:linear-gradient(0deg, #1AB2B9 0%, #63DEE5 100%)}
+.g-title-Developer{background-image:linear-gradient(0deg, #1277DE 0%, #6AD4FF 100%)}
+.g-title-Moderator{background-image:linear-gradient(0deg, #592FD0 0%, #9C90FF 100%)}
+.g-title-CommunityManager{background-image:linear-gradient(0deg, #FF9BC8 0%, #FFDE90 25%, #9CFFC4 50%, #9CD6FF 75%, #D5B4FF 100%)}
+.g-title-Tester{background-image:linear-gradient(0deg, #19C019 0%, #6DFF6D 100%)}
+.g-title-DayOneBlaster{background-image:linear-gradient(0deg, #4ABA2C 0%, #A9F483 100%)}
+.g-title-LitFuse{background-image:linear-gradient(0deg, #D73707 0%, #FF8F60 100%)}
+.g-title-Supporter{background-image:linear-gradient(0deg, #2068BD 0%, #6FB8FF 100%)}
+.g-title-Owner{background-image:linear-gradient(0deg, #E79700 0%, #FFD66D 100%)}
+.g-title-HeadTester{background-image:linear-gradient(0deg, #DA5C19 0%, #FFA779 100%)}
+.g-title-EternalFuse{background-image:linear-gradient(0deg, #777777 0%, #F4F4F4 100%)}
+.g-title-MonthOfMayhem{background-image:linear-gradient(0deg, #801FC2 0%, #C479FF 100%)}
+.g-title-ContentCreator{background-image:linear-gradient(0deg, #D111A1 0%, #FF7BDD 100%)}
+.g-title-Admin{background-image:linear-gradient(0deg, #D11111 0%, #FF6C6C 100%)}
+.g-title-Contributor{background-image:linear-gradient(0deg, #DBBE00 0%, #FFEE6D 100%)}
+.g-title-WeekOfBooms{background-image:linear-gradient(0deg, #C52A5D 0%, #FF87A7 100%)}
+.g-title-Fan{background-image:linear-gradient(0deg, #34B2B2 0%, #9FECEC 100%)}
+.g-title-TopTier{background-image:linear-gradient(0deg, #D02F87 0%, #FF8FBE 100%)}
+.g-title-SeasonedDemolisher{background-image:linear-gradient(0deg, #CF9100 0%, #FFC458 100%)}
+.g-title-OG{background-image:linear-gradient(0deg, #E73400 0%, #FF9B40 50%, #FFE88C 100%)}
+.g-title-EarlySupporter{background-image:linear-gradient(0deg, #1676DB 0%, #9CFFE2 100%)}
+.g-title-Friend{background-image:linear-gradient(0deg, #BA4082 0%, #FFBADD 100%)}
+.g-title-KitchenPsychopath{background-image:linear-gradient(0deg, #E90000 0%, #FF7465 100%)}

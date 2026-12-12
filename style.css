@@ -1,0 +1,801 @@
+:root {
+    --color: #EFEFEF;
+    --hint-color: #9F9F9F;
+    --background: #1F1F1F;
+    --menu-background: #222222;
+    --border: #2F2F2F;
+    --mono-font: monospace;
+    --font: sans-serif;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    color: var(--color);
+    font-family: var(--mono-font);
+}
+
+body {
+    background-color: var(--background);
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background-color: var(--menu-background);
+    border-bottom: 1px solid var(--border);
+    min-height: 60px;
+}
+
+header>a {
+    display: inline-flex;
+    justify-content: left;
+    padding: 10px;
+}
+
+header>a>h2 {
+    display: flex;
+    align-items: center;
+    padding-left: 8px;
+}
+
+main {
+    min-height: calc(100vh - 122px);
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: 61px;
+    padding: 12px 20px;
+    background-color: var(--menu-background);
+    border-top: 1px solid var(--border);
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.footer-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 14px;
+    border: 1px solid #383838;
+    border-radius: 6px;
+    background-color: #2A2A2A;
+    color: var(--color);
+    font-size: 0.9em;
+    transition: background-color 0.15s, border-color 0.15s, transform 0.15s;
+}
+
+.footer-links img {
+    height: 18px;
+    width: auto;
+    border-radius: 3px;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    background-color: #323232;
+    border-color: var(--accent, #555);
+    transform: translateY(-1px);
+}
+
+.footer-links a:focus-visible {
+    outline: 2px solid #8AB4F8;
+    outline-offset: 2px;
+}
+
+/* each link picks up its brand colour on hover */
+.footer-links a[href*="discord"] { --accent: #5865F2; }
+.footer-links a[href*="communities"] { --accent: #4A90E2; }
+.footer-links a[href*="/games/"] { --accent: #335FFF; }
+
+.center-children {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vertical-list {
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ---------- Wiki articles ---------- */
+main.article {
+    max-width: 1100px;
+    margin: 0px auto;
+    padding: 20px 20px 40px 20px;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+main.article h1 {
+    margin: 10px 0px 16px 0px;
+}
+
+main.article h2 {
+    margin: 28px 0px 10px 0px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--border);
+    /* own formatting context: next to the floating infobox the heading (and
+       its underline) ends at the box instead of running underneath it */
+    display: flow-root;
+}
+
+/* wide blocks start below the infobox instead of being squeezed beside it */
+main.article .tree-wrap,
+main.article .card-grid,
+main.article .hub {
+    clear: both;
+}
+
+main.article h3 {
+    margin: 18px 0px 6px 0px;
+}
+
+main.article p,
+main.article ul,
+main.article ol,
+main.article table,
+main.article details,
+main.article pre {
+    margin-bottom: 10px;
+}
+
+main.article ul,
+main.article ol {
+    padding-left: 24px;
+}
+
+main.article a {
+    color: #8AB4F8;
+}
+
+main.article a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb {
+    color: var(--hint-color);
+    font-size: 0.9em;
+}
+
+.breadcrumb span {
+    color: var(--hint-color);
+}
+
+.lead {
+    font-size: 1.05em;
+}
+
+.hint,
+.note {
+    color: var(--hint-color);
+}
+
+.note {
+    font-size: 0.9em;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: var(--menu-background);
+}
+
+th,
+td {
+    border: 1px solid var(--border);
+    padding: 4px 8px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #2A2A2A;
+}
+
+tr:hover>td {
+    background-color: #262626;
+}
+
+details {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 10px;
+    background-color: var(--menu-background);
+}
+
+details>summary {
+    cursor: pointer;
+    color: var(--hint-color);
+}
+
+details[open]>summary {
+    margin-bottom: 6px;
+}
+
+pre {
+    overflow-x: auto;
+    padding: 8px;
+    background-color: #181818;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.toc {
+    display: inline-block;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin-bottom: 10px;
+    background-color: var(--menu-background);
+}
+
+.toc ol {
+    margin: 0px;
+}
+
+.infobox {
+    float: right;
+    max-width: 340px;
+    margin: 0px 0px 12px 16px;
+}
+
+.infobox h3 {
+    margin-top: 0px !important;
+    text-align: center;
+}
+
+.infobox table {
+    width: 100%;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px;
+    background-color: var(--menu-background);
+}
+
+.card h3 {
+    margin-top: 0px !important;
+}
+
+.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.scroll {
+    overflow-x: auto;
+}
+
+.hexmap {
+    max-width: 100%;
+    height: auto;
+    background-color: var(--menu-background);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.hexmap a:hover polygon {
+    stroke: var(--color);
+    stroke-width: 3;
+}
+
+.hub {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.hub section {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    background-color: var(--menu-background);
+}
+
+.hub h2 {
+    margin-top: 0px !important;
+}
+
+.hub ul {
+    list-style: none;
+    padding-left: 0px !important;
+}
+
+.hub li {
+    font-size: 1.2em;
+    margin: 4px 0px;
+}
+
+@media (max-width: 700px) {
+    .infobox {
+        float: none;
+        max-width: none;
+        margin-left: 0px;
+    }
+}
+
+.hub a {
+    color: var(--color);
+}
+
+.hub a:hover {
+    color: #8AB4F8;
+}
+
+@media (min-width: 701px) {
+    table.stages td:nth-child(3) {
+        min-width: 260px;
+    }
+}
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card > p {
+    margin: 4px 0 0;
+}
+
+.card-unlock {
+    margin-top: auto !important;
+    padding-top: 10px;
+    color: var(--hint-color);
+    font-size: 0.85em;
+}
+
+/* ---------- Upgrade trees (SVG) ---------- */
+.tree-wrap {
+    margin: 12px 0 20px;
+}
+
+svg.tree {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+svg.tree text {
+    font-family: "Gotham SSm", "Montserrat", "Arial", sans-serif;
+    font-style: italic;
+    text-anchor: middle;
+    dominant-baseline: central;
+    paint-order: stroke;
+    stroke: #12111B;
+    stroke-linejoin: round;
+}
+
+svg.tree .tt {
+    font-weight: 700;
+    stroke-width: 1.6px;
+}
+
+svg.tree .td {
+    font-weight: 900;
+    stroke-width: 2.4px;
+}
+
+svg.tree .tc {
+    font-weight: 800;
+    stroke-width: 2px;
+}
+
+svg.tree a {
+    cursor: pointer;
+    outline: none;
+}
+
+svg.tree a .ring {
+    transition: filter 0.15s;
+}
+
+svg.tree a:hover .ring,
+svg.tree a:focus-visible .ring {
+    filter: brightness(1.35);
+}
+
+/* a short pulse so the jumped-to node is easy to spot, then back to normal */
+svg.tree a.is-target .ring {
+    animation: ring-pulse 0.9s ease-in-out 3;
+}
+
+@keyframes ring-pulse {
+    50% {
+        fill: #FFFFFF;
+    }
+}
+
+svg.star a polygon {
+    transition: filter 0.15s;
+}
+
+svg.star a:hover polygon {
+    filter: brightness(1.2);
+}
+
+svg.star a.is-target polygon {
+    animation: star-pulse 0.9s ease-in-out 3;
+}
+
+@keyframes star-pulse {
+    50% {
+        stroke: #FFFFFF;
+        stroke-width: 5px;
+        stroke-opacity: 1;
+    }
+}
+
+svg.hexmap.star {
+    border: none;
+    background: none;
+}
+
+.tree-hint {
+    display: none;
+    margin: 0 0 6px;
+    color: var(--hint-color);
+    font-size: 0.85em;
+}
+
+/* Phones: keep trees at a readable size and let them scroll sideways */
+@media (max-width: 700px) {
+    .tree-hint {
+        display: block;
+    }
+
+    .tree-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 6px 0;
+    }
+
+    svg.tree {
+        max-width: none;
+        width: calc(var(--tree-w) * 1.05);
+    }
+
+    .star-wrap svg.hexmap.star {
+        max-width: none;
+    }
+}
+
+/* ---------- Calculators ---------- */
+.calc {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    margin: 8px 0 12px;
+}
+
+.calc select,
+.calc input[type="number"] {
+    width: 7em;
+    margin-left: 6px;
+    padding: 4px 6px;
+    color: var(--color);
+    background-color: var(--menu-background);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font: inherit;
+}
+
+/* ---------- Jump highlights ---------- */
+tr.is-target > td {
+    background-color: rgba(138, 180, 248, 0.14);
+    animation: target-flash 1.6s ease-out;
+}
+
+tr.is-target > td:first-child {
+    box-shadow: inset 3px 0 0 #8AB4F8;
+}
+
+.target-text.is-target {
+    padding: 0.05em 0.3em;
+    margin: 0 -0.3em;
+    border-radius: 4px;
+    background-color: rgba(138, 180, 248, 0.2);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    animation: target-flash 1.6s ease-out;
+}
+
+@keyframes target-flash {
+    0% {
+        background-color: rgba(138, 180, 248, 0.45);
+    }
+}
+
+mark.search-hit {
+    background: rgba(255, 204, 77, 0.28);
+    color: inherit;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(255, 204, 77, 0.45);
+}
+
+mark.search-hit.is-current {
+    background: rgba(255, 204, 77, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .is-target,
+    .is-target > td,
+    svg.tree a.is-target .ring {
+        animation: none;
+    }
+}
+
+/* ---------- Search (Pagefind) ---------- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+#search {
+    position: relative;
+    width: min(420px, 100%);
+    margin-right: 14px;
+}
+
+.search-field {
+    position: relative;
+}
+
+#search input {
+    width: 100%;
+    box-sizing: border-box;
+    height: 38px;
+    padding: 0 40px 0 12px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--color);
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+}
+
+#search input::placeholder {
+    color: var(--hint-color);
+}
+
+#search input:focus {
+    border-color: #8AB4F8;
+}
+
+#search input::-webkit-search-cancel-button {
+    filter: invert(0.7);
+    cursor: pointer;
+}
+
+.search-key {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    padding: 1px 6px;
+    font: inherit;
+    font-size: 12px;
+    color: var(--hint-color);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    pointer-events: none;
+}
+
+#search input:focus + .search-key,
+#search input:not(:placeholder-shown) + .search-key {
+    display: none;
+}
+
+.search-panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 30;
+    box-sizing: border-box;
+    width: min(640px, calc(100vw - 20px));
+    max-height: min(70vh, 640px);
+    overflow-y: auto;    overscroll-behavior: contain;
+    background: var(--menu-background);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.search-panel[hidden] {
+    display: none;
+}
+
+.search-areas {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 12px;
+    background: var(--menu-background);
+    border-bottom: 1px solid var(--border);
+}
+
+.search-area {
+    padding: 3px 9px;
+    font: inherit;
+    font-size: 12px;
+    color: var(--color);
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.search-area span {
+    color: var(--hint-color);
+}
+
+.search-area:hover:not(:disabled) {
+    border-color: var(--hint-color);
+}
+
+.search-area[aria-pressed="true"] {
+    color: #1F1F1F;
+    background: #8AB4F8;
+    border-color: #8AB4F8;
+}
+
+.search-area[aria-pressed="true"] span {
+    color: #1F1F1F;
+}
+
+.search-area:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.search-area:focus-visible {
+    outline: 2px solid #8AB4F8;
+    outline-offset: 2px;
+}
+
+.search-status {
+    margin: 0;
+    padding: 10px 14px 6px;
+    color: var(--hint-color);
+}
+
+.search-status b {
+    color: var(--color);
+}
+
+.search-results {
+    list-style: none;
+    margin: 0;
+    padding: 0 6px 6px;
+}
+
+.search-result + .search-result {
+    border-top: 1px solid var(--border);
+}
+
+.search-result a {
+    display: block;
+    padding: 8px 8px;
+    border-radius: 6px;
+    color: var(--color);
+    text-decoration: none;
+}
+
+.search-result a:hover,
+.search-result a.is-active {
+    background: var(--background);
+}
+
+.search-result a:focus-visible {
+    outline: 2px solid #8AB4F8;
+    outline-offset: -2px;
+}
+
+.search-page {
+    display: grid !important;
+    grid-template-columns: 1fr auto;
+    column-gap: 12px;
+    row-gap: 2px;
+}
+
+.search-title {
+    color: #8AB4F8;
+    font-weight: bold;
+}
+
+.search-where {
+    color: var(--hint-color);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.search-excerpt {
+    grid-column: 1 / -1;
+    display: block;
+    color: var(--hint-color);
+    overflow-wrap: anywhere;
+}
+
+.search-excerpt mark {
+    background: rgba(138, 180, 248, 0.18);
+    color: var(--color);
+    border-radius: 2px;
+}
+
+.search-subs {
+    list-style: none;
+    margin: 0 0 6px 16px;
+    padding: 0 0 0 8px;
+    border-left: 1px solid var(--border);
+}
+
+.search-subs a {
+    padding: 4px 8px;
+}
+
+.search-subs .search-title {
+    font-weight: normal;
+}
+
+.search-subs .search-excerpt {
+    font-size: 12px;
+}
+
+.search-more {
+    padding: 0 14px;
+    color: var(--hint-color);
+}
+
+.search-more:not(:empty) {
+    padding: 8px 14px 12px;
+}
+
+@media (max-width: 700px) {
+    #search {
+        width: calc(100% - 20px);
+        margin: 0 10px 10px;
+    }
+
+    .search-panel {
+        left: 0;
+        right: auto;
+        width: 100%;
+    }
+}
