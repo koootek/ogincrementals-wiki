@@ -810,3 +810,36 @@ header {
         width: 100%;
     }
 }
+
+
+/* Sneak peek screenshots and release box (Dimension 3) */
+.shot {
+    margin: 16px 0;
+}
+
+.shot img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.shot figcaption {
+    margin-top: 6px;
+    color: var(--hint-color);
+    font-size: 0.9em;
+}
+
+.release {
+    border: 1px solid #23BDB3;
+    border-left-width: 4px;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 12px 0;
+    background-color: var(--menu-background);
+}
+
+.release p {
+    margin: 2px 0;
+}

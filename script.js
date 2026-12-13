@@ -5,7 +5,7 @@
     const header = document.querySelector('header');
     if (!header || location.protocol === 'file:') return;
 
-    const AREAS = ['Dimension 1', 'Dimension 2', 'Restaurant', 'Runes', 'General'];
+    const AREAS = ['Dimension 1', 'Dimension 2', 'Dimension 3', 'Restaurant', 'Runes', 'General'];
     const BATCH = 8;
 
     const box = document.createElement('div');
