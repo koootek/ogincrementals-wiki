@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "OG Incrementals Wiki (static site)",
   "scripts": {
+    "build": "node scripts/stamp-updated.mjs && pagefind --site .",
+    "stamp": "node scripts/stamp-updated.mjs",
     "build:search": "pagefind --site .",
     "serve": "pagefind --site . --serve"
   },

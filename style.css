@@ -178,6 +178,17 @@ main.article a:hover {
     font-size: 1.05em;
 }
 
+/* page metadata: dimmer than any article text so it doesn't read as content */
+main.article .updated {
+    color: #808080;
+    font-size: 0.85em;
+    margin-top: -0.5em;
+}
+
+main.article .updated time {
+    color: inherit;
+}
+
 .hint,
 .note {
     color: var(--hint-color);
