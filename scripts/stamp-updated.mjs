@@ -34,7 +34,7 @@ for (const path of files) {
     if (committed === null || strip(committed) !== strip(html)) {
         date = today;
     } else {
-        date = html.match(/<p class="updated"[^>]*><time datetime="([\d-]+)"/)?.[1]
+        date = html.match(/<p class="updated"[^>]*>[^<]*<time datetime="([\d-]+)"/)?.[1]
             ?? git('log', '-1', '--format=%as', '--', path)?.trim()
             ?? today;
     }
