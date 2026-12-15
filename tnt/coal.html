@@ -23,7 +23,7 @@
     <main class="article" data-pagefind-body data-pagefind-filter="Area:Dimension 1">
 <nav class="breadcrumb" data-pagefind-ignore><a href="../tnt.html">TNT Incremental 2</a> / <a href="./dimension-1.html">Dimension 1</a> / <span>Coal</span></nav>
 <h1>Coal</h1>
-<p class="updated" data-pagefind-ignore>Last updated: <time datetime="2026-12-12">12 Dec 2026</time></p>
+<p class="updated" data-pagefind-ignore>Last updated: <time datetime="2026-12-15">15 Dec 2026</time></p>
 <aside class="infobox" data-pagefind-ignore>
 <h3>Coal</h3>
 <table>
@@ -40,8 +40,8 @@
 <tr><td>Logs per deposit</td><td>Deposit Amount</td><td>5</td></tr>
 <tr><td>Deposit time</td><td>Deposit Speed and Wood Deposit Speed</td><td>1.5 s</td></tr>
 <tr><td>Load size (logs per convert)</td><td>Deposit Limit</td><td>35</td></tr>
-<tr><td>Coal per convert</td><td>Deposit Limit, Coal Conversion Rate and Coal multipliers</td><td>140</td></tr>
-<tr><td>Convert time</td><td>Convert Tickspeed and Coal Conversion Speed</td><td>10.5 s</td></tr>
+<tr><td>Coal per convert</td><td>Deposit Limit and Coal boosts</td><td>140</td></tr>
+<tr><td>Convert time</td><td>Convert Speed and Coal Conversion Speed</td><td>10.5 s</td></tr>
 </table>
 </section><section>
 <h2 id="coal-upgrades">Coal Upgrades</h2>
@@ -54,15 +54,15 @@
 <tr><th>Upgrade</th><th>Boosts</th><th>Max level</th><th>First cost</th><th>Boost at max</th></tr>
 <tr><td><a href="#coalupgrades-coalconversionrate">More Coal</a></td><td><span class="g g-CoalConversionRate">Coal</span></td><td>20</td><td>50 <span class="g g-Coal">Coal</span></td><td>x9.65</td></tr>
 <tr><td><a href="#coalupgrades-coallogs">More Wood</a></td><td><span class="g g-TreeLogReward">Logs</span></td><td>10</td><td>100 <span class="g g-Coal">Coal</span></td><td>x4.05</td></tr>
-<tr><td><a href="#coalupgrades-coalconvertspeed">Convert Speed</a></td><td><b>Coal Convert Tickspeed</b></td><td>20</td><td>500 <span class="g g-Coal">Coal</span></td><td>+200%</td></tr>
-<tr><td><a href="#coalupgrades-coaldepositspeed">Deposit Speed</a></td><td><b>Coal Deposit Tickspeed</b></td><td>10</td><td>1k <span class="g g-Coal">Coal</span></td><td>+150%</td></tr>
+<tr><td><a href="#coalupgrades-coalconvertspeed">Convert Speed</a></td><td><b>Convert Speed</b></td><td>20</td><td>500 <span class="g g-Coal">Coal</span></td><td>+200%</td></tr>
+<tr><td><a href="#coalupgrades-coaldepositspeed">Deposit Speed</a></td><td><b>Deposit Speed</b></td><td>10</td><td>1k <span class="g g-Coal">Coal</span></td><td>+150%</td></tr>
 <tr><td><a href="#coalupgrades-coaldepositamount">Deposit Amount</a></td><td><b>Coal Deposit Amount</b></td><td>15</td><td>2k <span class="g g-Coal">Coal</span></td><td>x8.14</td></tr>
 <tr><td><a href="#coalupgrades-coaldepositlimit">Deposit Limit</a></td><td><b>Coal Deposit Limit</b></td><td>15</td><td>5k <span class="g g-Coal">Coal</span></td><td>x8.14</td></tr>
 <tr><td><a href="#coalupgrades-coalrunebulk">Rune Bulk</a></td><td><span class="g g-RuneBulk">Rune Bulk</span></td><td>10</td><td>100k <span class="g g-Coal">Coal</span></td><td>x2.59</td></tr>
 <tr><td><a href="#coalupgrades-coalraritybulk">Rarity Bulk</a></td><td><span class="g g-RarityBulk">Rarity Bulk</span></td><td>25</td><td>500k <span class="g g-Coal">Coal</span></td><td>x25.25k</td></tr>
 </table>
 <h3 id="coalupgrades-coalconversionrate">More Coal</h3>
-<p>Boosts <span class="g g-CoalConversionRate">Coal</span> (multiplier) · 20 levels · x1 → x9.65 · Total cost: 2.19M <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<p>Boosts <span class="g g-CoalConversionRate">Coal</span> · 20 levels · x1 → x9.65 · Total cost: 2.19M <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>50 <span class="g g-Coal">Coal</span></td><td>x1.12</td></tr>
@@ -88,7 +88,7 @@
 </table>
 </details>
 <h3 id="coalupgrades-coallogs">More Wood</h3>
-<p>Boosts <span class="g g-TreeLogReward">Logs</span> (multiplier) · 10 levels · x1 → x4.05 · Total cost: 3.44M <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (10)</summary>
+<p>Boosts <span class="g g-TreeLogReward">Logs</span> · 10 levels · x1 → x4.05 · Total cost: 3.44M <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (10)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>100 <span class="g g-Coal">Coal</span></td><td>x1.15</td></tr>
@@ -104,7 +104,7 @@
 </table>
 </details>
 <h3 id="coalupgrades-coalconvertspeed">Convert Speed</h3>
-<p>Boosts <b>Coal Convert Tickspeed</b> (additive) · 20 levels · +0% → +200% · Total cost: 868.8Qd <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<p>Boosts <b>Convert Speed</b> · 20 levels · +0% → +200% · Total cost: 868.8Qd <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>500 <span class="g g-Coal">Coal</span></td><td>+10%</td></tr>
@@ -130,7 +130,7 @@
 </table>
 </details>
 <h3 id="coalupgrades-coaldepositspeed">Deposit Speed</h3>
-<p>Boosts <b>Coal Deposit Tickspeed</b> (additive) · 10 levels · +0% → +150% · Total cost: 241.7M <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (10)</summary>
+<p>Boosts <b>Deposit Speed</b> · 10 levels · +0% → +150% · Total cost: 241.7M <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (10)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>1k <span class="g g-Coal">Coal</span></td><td>+15%</td></tr>
@@ -146,7 +146,7 @@
 </table>
 </details>
 <h3 id="coalupgrades-coaldepositamount">Deposit Amount</h3>
-<p>Boosts <b>Coal Deposit Amount</b> (multiplier) · 15 levels · x1 → x8.14 · Total cost: 11.89T <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (15)</summary>
+<p>Boosts <b>Coal Deposit Amount</b> · 15 levels · x1 → x8.14 · Total cost: 11.89T <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (15)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>2k <span class="g g-Coal">Coal</span></td><td>x1.15</td></tr>
@@ -167,7 +167,7 @@
 </table>
 </details>
 <h3 id="coalupgrades-coaldepositlimit">Deposit Limit</h3>
-<p>Boosts <b>Coal Deposit Limit</b> (multiplier) · 15 levels · x1 → x8.14 · Total cost: 29.72T <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (15)</summary>
+<p>Boosts <b>Coal Deposit Limit</b> · 15 levels · x1 → x8.14 · Total cost: 29.72T <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (15)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>5k <span class="g g-Coal">Coal</span></td><td>x1.15</td></tr>
@@ -188,7 +188,7 @@
 </table>
 </details>
 <h3 id="coalupgrades-coalrunebulk">Rune Bulk</h3>
-<p>Boosts <span class="g g-RuneBulk">Rune Bulk</span> (multiplier) · 10 levels · x1 → x2.59 · Total cost: 24.17B <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (10)</summary>
+<p>Boosts <span class="g g-RuneBulk">Rune Bulk</span> · 10 levels · x1 → x2.59 · Total cost: 24.17B <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (10)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>100k <span class="g g-Coal">Coal</span></td><td>x1.1</td></tr>
@@ -204,7 +204,7 @@
 </table>
 </details>
 <h3 id="coalupgrades-coalraritybulk">Rarity Bulk</h3>
-<p>Boosts <span class="g g-RarityBulk">Rarity Bulk</span> (multiplier) · 25 levels · x1 → x25.25k · Total cost: 2.97Oc <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (25)</summary>
+<p>Boosts <span class="g g-RarityBulk">Rarity Bulk</span> · 25 levels · x1 → x25.25k · Total cost: 2.97Oc <span class="g g-Coal">Coal</span></p><details data-pagefind-ignore><summary>Levels (25)</summary>
 <table class="levels">
 <tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
 <tr><td>1</td><td>500k <span class="g g-Coal">Coal</span></td><td>x1.5</td></tr>

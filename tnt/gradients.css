@@ -141,3 +141,61 @@
 .g-title-EarlySupporter{background-image:linear-gradient(0deg, #1676DB 0%, #9CFFE2 100%)}
 .g-title-Friend{background-image:linear-gradient(0deg, #BA4082 0%, #FFBADD 100%)}
 .g-title-KitchenPsychopath{background-image:linear-gradient(0deg, #E90000 0%, #FF7465 100%)}
+.g-Water{background-image:linear-gradient(180deg, #BED6FF 0%, #6EA5FF 50%, #1E5FFA 100%)}
+.g-PumpStrength{background-image:linear-gradient(180deg, #C8F5FF 0%, #1EAADC 100%)}
+.g-Coral{background-image:linear-gradient(180deg, #FFD2C6 0%, #FF6F5A 100%)}
+.g-Bubbles{background-image:linear-gradient(180deg, #D6F3FF 0%, #5FC8FF 100%)}
+.g-Pearls{background-image:linear-gradient(180deg, #FFF6FB 0%, #C9A8FF 100%)}
+.g-Seashells{background-image:linear-gradient(180deg, #FFDDCA 0%, #FFB38A 100%)}
+.g-Seaweed{background-image:linear-gradient(180deg, #D2FFDF 0%, #37C978 100%)}
+.g-SeaweedChance{background-image:linear-gradient(180deg, #D2FFDF 0%, #37C978 100%)}
+.g-FishingBulk{background-image:linear-gradient(180deg, #FFBB00 0%, #FFBB00 31.5%, #C55C00 87.1%, #C55C00 100%)}
+.g-FishingLuck{background-image:linear-gradient(0deg, #00FF3C 0%, #00FF3C 16.3%, #2CE39D 71.8%, #2CE39D 100%)}
+.g-FishBones{background-image:linear-gradient(180deg, #FFF8E4 0%, #ECD6A8 50%, #C4A670 100%)}
+.g-FishingSpeed{background-image:linear-gradient(0deg, #FFD900 0%, #FFD900 16.3%, #D2E33A 71.8%, #D2E33A 100%)}
+.g-Minnow{background-image:linear-gradient(180deg, #D4DEE5 0%, #9FB6C6 100%)}
+.g-Sardine{background-image:linear-gradient(180deg, #C5DCF3 0%, #7FB2E5 100%)}
+.g-Perch{background-image:linear-gradient(180deg, #DEEAAE 0%, #B5D14A 100%)}
+.g-Trout{background-image:linear-gradient(180deg, #F5CDC3 0%, #E8907A 100%)}
+.g-Salmon{background-image:linear-gradient(180deg, #FFCAB6 0%, #FF8A5C 100%)}
+.g-Bass{background-image:linear-gradient(180deg, #B7D3B0 0%, #5F9E4F 100%)}
+.g-Clownfish{background-image:linear-gradient(180deg, #FFCA9A 0%, #FF8A1F 100%)}
+.g-BlueTang{background-image:linear-gradient(180deg, #A1C4FF 0%, #2F7BFF 100%)}
+.g-Pufferfish{background-image:linear-gradient(180deg, #F9EAAE 0%, #F2D04A 100%)}
+.g-Catfish{background-image:linear-gradient(180deg, #D2C3B5 0%, #9A7A5A 100%)}
+.g-Tuna{background-image:linear-gradient(180deg, #A9BEDE 0%, #3F6FB5 100%)}
+.g-Angelfish{background-image:linear-gradient(180deg, #E6BCFF 0%, #C86BFF 100%)}
+.g-Koi{background-image:linear-gradient(180deg, #FFB5A7 0%, #FF5A3C 100%)}
+.g-Barracuda{background-image:linear-gradient(180deg, #C4CDD6 0%, #7D8FA3 100%)}
+.g-Swordfish{background-image:linear-gradient(180deg, #A4D8F1 0%, #35A8E0 100%)}
+.g-Lionfish{background-image:linear-gradient(180deg, #F5ACA7 0%, #E8473B 100%)}
+.g-Hammerhead{background-image:linear-gradient(180deg, #BEC8D0 0%, #6F8496 100%)}
+.g-MantaRay{background-image:linear-gradient(180deg, #A0A8BA 0%, #2C3E66 100%)}
+.g-Whale{background-image:linear-gradient(180deg, #A8BEEA 0%, #3D6FD1 100%)}
+.g-Megalodon{background-image:linear-gradient(180deg, #B5BCC3 0%, #5A6B7A 100%)}
+.g-Anglerfish{background-image:linear-gradient(180deg, #8B7FD6 0%, #3A2F7A 100%)}
+.g-Sunfish{background-image:linear-gradient(180deg, #A7B6CC 0%, #62789A 100%)}
+.g-Oarfish{background-image:linear-gradient(180deg, #FF8A7A 0%, #D62D2D 100%)}
+.g-Coelacanth{background-image:linear-gradient(180deg, #8FB3D9 0%, #2F5A8C 100%)}
+.g-GiantSquid{background-image:linear-gradient(180deg, #FFB27A 0%, #E0502A 100%)}
+.g-Kraken{background-image:linear-gradient(180deg, #7FE0D4 0%, #6A3FA0 100%)}
+.g-SeaSerpent{background-image:linear-gradient(180deg, #9CF0A8 0%, #1F9E5A 100%)}
+.g-GhostShark{background-image:linear-gradient(180deg, #C8F7FF 0%, #3FD0EA 100%)}
+.g-AbyssalEel{background-image:linear-gradient(180deg, #FF8FE6 0%, #7A1FA0 100%)}
+.g-Leviathan{background-image:linear-gradient(180deg, #FFD75A 0%, #2F55C8 100%)}
+.g-Crystals{background-image:linear-gradient(180deg, #B778FF 0%, #B778FF 31%, #78E2FF 77%, #78E2FF 100%)}
+.g-EnchantCrystals{background-image:linear-gradient(180deg, #35E0FF 0%, #35E0FF 31%, #FFB8EF 77%, #FFB8EF 100%)}
+.g-WaveStart{background-image:linear-gradient(180deg, #FFF078 0%, #FFFFDC 100%)}
+.g-CrystalChance{background-image:linear-gradient(180deg, #8CE6FF 0%, #DCA0FF 100%)}
+.g-TowerDamage{background-image:linear-gradient(180deg, #FF785A 0%, #FFC850 100%)}
+.g-TowerAttackSpeed{background-image:linear-gradient(180deg, #FFF078 0%, #FFFFDC 100%)}
+.g-TowerEnchantLuck{background-image:linear-gradient(180deg, #E1B4FF 0%, #8C46E6 100%)}
+.g-SummonLuck{background-image:linear-gradient(180deg, #E1B4FF 0%, #8C46E6 100%)}
+.g-EnchantBulk{background-image:linear-gradient(180deg, #E1B4FF 0%, #8C46E6 100%)}
+.g-TowerMaxLevel{background-image:linear-gradient(180deg, #FF785A 0%, #FFC850 100%)}
+.g-SacredCoins{background-image:linear-gradient(180deg, #FFF5C8 0%, #DCAA3C 100%)}
+.g-MineRuneCopies{background-image:linear-gradient(180deg, #64E9EE 0%, #FFD764 100%)}
+.g-SeaRuneLuck{background-image:linear-gradient(180deg, #2586FF 0%, #83FFDF 100%)}
+.g-MiningDropChance{background-image:linear-gradient(180deg, #FF75DC 0%, #FFDF69 100%)}
+.g-rar-Celestial{background-image:linear-gradient(90deg, #FFFFFF 0%, #C9D4FF 50%, #8FA4F2 100%)}
+.g-TicketSpeed{background-image:linear-gradient(180deg, #FFD75A 0%, #FF9F2E 100%)}
