@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yeti Cave - TNT Incremental 2">
+    <title>Yeti Cave - TNT Incremental 2</title>
+    <link rel="icon" href="../assets/og.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./gradients.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html">
+            <img src="../assets/og.png" alt="" width="40" height="40">
+            <h2>OG Incrementals Wiki</h2>
+        </a>
+    </header>
+
+    <main class="article" data-pagefind-body data-pagefind-filter="Area:Dimension 4">
+<nav class="breadcrumb" data-pagefind-ignore><a href="../tnt.html">TNT Incremental 2</a> / <a href="./dimension-4.html">Dimension 4</a> / <span>Yeti Cave</span></nav>
+<h1>Yeti Cave</h1>
+<p class="updated" data-pagefind-ignore>Last updated: <time datetime="2026-12-23">23 Dec 2026</time></p>
+<aside class="infobox" data-pagefind-ignore>
+<h3>Yeti Cave</h3>
+<table>
+<tr><td><b>Type</b></td><td>Feature</td></tr>
+<tr><td><b>Unlocked at</b></td><td><a href="./tiers.html">Tier 24</a></td></tr>
+<tr><td><b>Currency</b></td><td><span class="g g-Fur">Fur</span></td></tr>
+<tr><td><b>Milestones</b></td><td>24</td></tr>
+<tr><td><b>Upgrades</b></td><td>9</td></tr>
+<tr><td><b>Reset by</b></td><td><a href="./tiers.html">Tier 25</a></td></tr>
+</table>
+</aside><p class="lead">Throw snowballs at yetis in the Yeti Cave to earn <span class="g g-Fur">Fur</span>. Every yeti you beat brings a tougher one. The cave unlocks at <a href="./tiers.html">Tier 24</a>.</p>
+<nav class="toc" data-pagefind-ignore>
+<h3>Contents</h3>
+<ol>
+<li><a href="#how">How it works</a></li>
+<li><a href="#yetis">Yetis</a></li>
+<li><a href="#milestones">Milestones</a></li>
+<li><a href="#upgrades">Fur Upgrades</a></li>
+</ol>
+</nav>
+<section>
+<h2 id="how">How it works</h2>
+<ul>
+<li>Stand in front of the yeti and throw snowballs at it. You throw every 0.8 seconds; <span class="g g-ThrowSpeed">Throw Speed</span> shortens that, down to 0.15 seconds.</li>
+<li>Every hit pays <span class="g g-Fur">Fur</span>, and beating the newest yeti pays as much as 25 more hits.</li>
+<li>A throw has a 5% chance to be critical and deal 3 times the damage. <span class="g g-ThrowCritChance">Crit Chance</span> raises the chance, up to 75%, and <span class="g g-ThrowCritDamage">Crit Damage</span> the damage.</li>
+<li>Every 10th yeti is a boss with 4 times the health and 3 times the <span class="g g-Fur">Fur</span>.</li>
+<li>You can go back to any yeti you have already beaten on the selection board. Beating an older yeti pays 3 hits instead of 25.</li>
+<li>The <a href="./fur-tree.html#node-FurAutoOG">Auto Throw</a> node of the <a href="./fur-tree.html">Fur Tree</a> throws for you while you stand in front of the yeti.</li>
+</ul><table>
+<tr><th>Yeti</th><th><span class="g g-Dice">Dice</span> chance</th></tr>
+<tr><td>Newest yeti</td><td>10%</td></tr>
+<tr><td>Newest yeti, boss</td><td>50%</td></tr>
+<tr><td>Older yeti</td><td>1%</td></tr>
+</table>
+</section><section>
+<h2 id="yetis">Yetis</h2>
+<p>A sample of yetis. <span class="g g-Fur">Fur</span> is before boosts.</p><table>
+<tr><th>Yeti</th><th>Health</th><th><span class="g g-Fur">Fur</span> per hit</th><th><span class="g g-Fur">Fur</span> for beating it</th></tr>
+<tr><td>1</td><td>5</td><td>1</td><td>25</td></tr>
+<tr><td>2</td><td>8</td><td>1.03</td><td>25.75</td></tr>
+<tr><td>3</td><td>13</td><td>1.06</td><td>26.52</td></tr>
+<tr><td>5</td><td>35</td><td>1.13</td><td>28.14</td></tr>
+<tr><td>7</td><td>96</td><td>1.19</td><td>29.85</td></tr>
+<tr><td>10 <b>boss</b></td><td>1.68k</td><td>3.91</td><td>97.86</td></tr>
+<tr><td>11</td><td>689</td><td>1.34</td><td>33.6</td></tr>
+<tr><td>15</td><td>1.19k</td><td>1.51</td><td>37.81</td></tr>
+<tr><td>20 <b>boss</b></td><td>9.33k</td><td>5.26</td><td>131.5</td></tr>
+<tr><td>25</td><td>3.91k</td><td>2.03</td><td>50.82</td></tr>
+<tr><td>30 <b>boss</b></td><td>25.21k</td><td>7.07</td><td>176.7</td></tr>
+<tr><td>40 <b>boss</b></td><td>65.46k</td><td>9.5</td><td>237.5</td></tr>
+<tr><td>50 <b>boss</b></td><td>169.9k</td><td>12.77</td><td>319.2</td></tr>
+<tr><td>75</td><td>895.1k</td><td>8.91</td><td>222.8</td></tr>
+<tr><td>100 <b>boss</b></td><td>77.54M</td><td>55.98</td><td>1.4k</td></tr>
+<tr><td>150 <b>boss</b></td><td>20.91B</td><td>245.4</td><td>6.13k</td></tr>
+<tr><td>200 <b>boss</b></td><td>5.58T</td><td>1.08k</td><td>26.89k</td></tr>
+<tr><td>250 <b>boss</b></td><td>639.3T</td><td>4.72k</td><td>117.9k</td></tr>
+<tr><td>300 <b>boss</b></td><td>72.04Qd</td><td>20.68k</td><td>516.9k</td></tr>
+<tr><td>400 <b>boss</b></td><td>1.62Oc</td><td>397.4k</td><td>9.93M</td></tr>
+<tr><td>500 <b>boss</b></td><td>168.8Dc</td><td>7.64M</td><td>190.9M</td></tr>
+<tr><td>600 <b>boss</b></td><td>1.16DDc</td><td>146.8M</td><td>3.67B</td></tr>
+<tr><td>700 <b>boss</b></td><td>9.81TDc</td><td>2.82B</td><td>70.51B</td></tr>
+<tr><td>800 <b>boss</b></td><td>14.74QdDc</td><td>54.21B</td><td>1.36T</td></tr>
+<tr><td>900 <b>boss</b></td><td>2.19SxDc</td><td>1.04T</td><td>26.05T</td></tr>
+<tr><td>910 <b>boss</b></td><td>940SpDc</td><td>1.4T</td><td>35T</td></tr>
+<tr><td>950 <b>boss</b></td><td>107.4OcDc</td><td>4.57T</td><td>114.2T</td></tr>
+<tr><td>1,000 <b>boss</b></td><td>24.95NoDc</td><td>20.02T</td><td>500.6T</td></tr>
+</table>
+</section><section>
+<h2 id="milestones">Milestones</h2>
+<p>Each milestone gives a boost once you have beaten that many yetis. <a href="./tiers.html">Tier 25</a> starts the cave over.</p><table>
+<tr><th>Yetis beaten</th><th>Boosts</th></tr>
+<tr><td>5</td><td>x2 <span class="g g-Fur">Fur</span></td></tr>
+<tr><td>10</td><td>x2 <span class="g g-ThrowDamage">Throw Damage</span><br>x1k <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>25</td><td>x2 <span class="g g-Fur">Fur</span><br>x10k <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>50</td><td>x2 <span class="g g-ThrowDamage">Throw Damage</span><br>x100k <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>75</td><td>x3 <span class="g g-Fur">Fur</span><br>x1M <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>100</td><td>x3 <span class="g g-ThrowDamage">Throw Damage</span><br>x1.25 <span class="g g-ThrowSpeed">Throw Speed</span><br>x10M <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>150</td><td>x3 <span class="g g-Fur">Fur</span><br>x100M <span class="g g-Explosions">Explosions</span><br>x5 <span class="g g-Snow">Snow</span></td></tr>
+<tr><td>200</td><td>x3 <span class="g g-ThrowDamage">Throw Damage</span><br>x1B <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>250</td><td>x5 <span class="g g-Fur">Fur</span><br>x10B <span class="g g-Explosions">Explosions</span><br>x10 <span class="g g-Ice">Ice</span></td></tr>
+<tr><td>300</td><td>x5 <span class="g g-ThrowDamage">Throw Damage</span><br>x100B <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>350</td><td>x3 <span class="g g-Fur">Fur</span><br>x5 <span class="g g-Snow">Snow</span></td></tr>
+<tr><td>400</td><td>x5 <span class="g g-Fur">Fur</span><br>x1T <span class="g g-Explosions">Explosions</span><br>x10 <span class="g g-Blocks">Blocks</span></td></tr>
+<tr><td>450</td><td>x3 <span class="g g-ThrowDamage">Throw Damage</span><br>x1.25 <span class="g g-RuneLuck">Rune Luck</span></td></tr>
+<tr><td>500</td><td>x5 <span class="g g-ThrowDamage">Throw Damage</span><br>x10T <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>550</td><td>x3 <span class="g g-Fur">Fur</span><br>x1.25 <span class="g g-RuneBulk">Rune Bulk</span></td></tr>
+<tr><td>600</td><td>x10 <span class="g g-Fur">Fur</span><br>x100T <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>650</td><td>x3 <span class="g g-ThrowDamage">Throw Damage</span><br>x1.1 <span class="g g-StarGain">Star Gain</span></td></tr>
+<tr><td>700</td><td>x10 <span class="g g-ThrowDamage">Throw Damage</span><br>x1Qd <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>750</td><td>x3 <span class="g g-Fur">Fur</span><br>x10 <span class="g g-Snow">Snow</span></td></tr>
+<tr><td>800</td><td>x10 <span class="g g-Fur">Fur</span><br>x100Qd <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>850</td><td>x3 <span class="g g-ThrowDamage">Throw Damage</span><br>x10 <span class="g g-Ice">Ice</span></td></tr>
+<tr><td>900</td><td>x10 <span class="g g-ThrowDamage">Throw Damage</span><br>x100Qn <span class="g g-Explosions">Explosions</span></td></tr>
+<tr><td>950</td><td>x5 <span class="g g-Fur">Fur</span><br>x10 <span class="g g-Blocks">Blocks</span></td></tr>
+<tr><td>1,000</td><td>x25 <span class="g g-Fur">Fur</span><br>x25 <span class="g g-ThrowDamage">Throw Damage</span><br>x10Sp <span class="g g-Explosions">Explosions</span></td></tr>
+</table>
+</section><section>
+<h2 id="upgrades">Fur Upgrades</h2>
+<ul>
+<li>Currency: <span class="g g-Fur">Fur</span></li>
+<li>Unlocked at: <a href="./tiers.html">Tier 24</a></li>
+<li>Caps rise every time you beat a boss for the first time.</li>
+</ul>
+<table>
+<tr><th>Upgrade</th><th>Boosts</th><th>Max level</th><th>First cost</th><th>Boost at max</th></tr>
+<tr><td><a href="#furupgrades-furmulti">Fur Multi</a></td><td><span class="g g-Fur">Fur</span></td><td>8 → 100</td><td>10 <span class="g g-Fur">Fur</span></td><td>x406.6Qd</td></tr>
+<tr><td><a href="#furupgrades-throwdamage">Throw Damage</a></td><td><span class="g g-ThrowDamage">Throw Damage</span></td><td>8 → 100</td><td>15 <span class="g g-Fur">Fur</span></td><td>x406.6Qd</td></tr>
+<tr><td><a href="#furupgrades-throwspeed">Throw Speed</a></td><td><span class="g g-ThrowSpeed">Throw Speed</span></td><td>4 → 20</td><td>60 <span class="g g-Fur">Fur</span></td><td>x2</td></tr>
+<tr><td><a href="#furupgrades-throwcritchance">Crit Chance</a></td><td><span class="g g-ThrowCritChance">Crit Chance</span></td><td>2 → 30</td><td>50k <span class="g g-Fur">Fur</span></td><td>+30%</td></tr>
+<tr><td><a href="#furupgrades-throwcritdamage">Crit Damage</a></td><td><span class="g g-ThrowCritDamage">Crit Damage</span></td><td>1 → 100</td><td>1.5k <span class="g g-Fur">Fur</span></td><td>x11</td></tr>
+<tr><td><a href="#furupgrades-fursnow">Snow Multi</a></td><td><span class="g g-Snow">Snow</span></td><td>1 → 25</td><td>57B <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+<tr><td><a href="#furupgrades-furdamage2">Throw Damage II</a></td><td><span class="g g-ThrowDamage">Throw Damage</span></td><td>2 → 160</td><td>190Qd <span class="g g-Fur">Fur</span></td><td>x14.95Oc</td></tr>
+<tr><td><a href="#furupgrades-furmulti2">Fur Multi II</a></td><td><span class="g g-Fur">Fur</span></td><td>2 → 130</td><td>21Oc <span class="g g-Fur">Fur</span></td><td>x77.96Sx</td></tr>
+<tr><td><a href="#furupgrades-furice">Ice Multi</a></td><td><span class="g g-Ice">Ice</span></td><td>1 → 25</td><td>16DDc <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+</table>
+<h3 id="furupgrades-furmulti">Fur Multi</h3>
+<p>Boosts <span class="g g-Fur">Fur</span> · 8 levels, up to 100 at <a href="./yeti-cave.html">Yeti 460</a> · x1 → x406.6Qd · [+2 Levels every Boss] · Total cost: 17.54UDc <span class="g g-Fur">Fur</span></p><details data-pagefind-ignore><summary>Levels (100)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>10 <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>23 <span class="g g-Fur">Fur</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>53 <span class="g g-Fur">Fur</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>123 <span class="g g-Fur">Fur</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>284 <span class="g g-Fur">Fur</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>657 <span class="g g-Fur">Fur</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>1.52k <span class="g g-Fur">Fur</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>3.51k <span class="g g-Fur">Fur</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>8.11k <span class="g g-Fur">Fur</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>18.73k <span class="g g-Fur">Fur</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>43.26k <span class="g g-Fur">Fur</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>99.94k <span class="g g-Fur">Fur</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>230.9k <span class="g g-Fur">Fur</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>533.3k <span class="g g-Fur">Fur</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>1.23M <span class="g g-Fur">Fur</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>2.85M <span class="g g-Fur">Fur</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>6.57M <span class="g g-Fur">Fur</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>15.18M <span class="g g-Fur">Fur</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>35.08M <span class="g g-Fur">Fur</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>81.03M <span class="g g-Fur">Fur</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>187.2M <span class="g g-Fur">Fur</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>432.4M <span class="g g-Fur">Fur</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>998.8M <span class="g g-Fur">Fur</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>2.31B <span class="g g-Fur">Fur</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>5.33B <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>12.31B <span class="g g-Fur">Fur</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>28.44B <span class="g g-Fur">Fur</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>65.69B <span class="g g-Fur">Fur</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>151.8B <span class="g g-Fur">Fur</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>350.5B <span class="g g-Fur">Fur</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>809.8B <span class="g g-Fur">Fur</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>1.87T <span class="g g-Fur">Fur</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>4.32T <span class="g g-Fur">Fur</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>9.98T <span class="g g-Fur">Fur</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>23.06T <span class="g g-Fur">Fur</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>53.26T <span class="g g-Fur">Fur</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>123T <span class="g g-Fur">Fur</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>284.2T <span class="g g-Fur">Fur</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>656.5T <span class="g g-Fur">Fur</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>1.52Qd <span class="g g-Fur">Fur</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>3.5Qd <span class="g g-Fur">Fur</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>8.09Qd <span class="g g-Fur">Fur</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>18.69Qd <span class="g g-Fur">Fur</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>43.18Qd <span class="g g-Fur">Fur</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>99.75Qd <span class="g g-Fur">Fur</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>230.4Qd <span class="g g-Fur">Fur</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>532.3Qd <span class="g g-Fur">Fur</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>1.23Qn <span class="g g-Fur">Fur</span></td><td>x283.4M</td></tr>
+<tr><td>49</td><td>2.84Qn <span class="g g-Fur">Fur</span></td><td>x425.1M</td></tr>
+<tr><td>50</td><td>6.56Qn <span class="g g-Fur">Fur</span></td><td>x637.6M</td></tr>
+<tr><td>51</td><td>15.16Qn <span class="g g-Fur">Fur</span></td><td>x956.4M</td></tr>
+<tr><td>52</td><td>35.01Qn <span class="g g-Fur">Fur</span></td><td>x1.43B</td></tr>
+<tr><td>53</td><td>80.88Qn <span class="g g-Fur">Fur</span></td><td>x2.15B</td></tr>
+<tr><td>54</td><td>186.8Qn <span class="g g-Fur">Fur</span></td><td>x3.23B</td></tr>
+<tr><td>55</td><td>431.6Qn <span class="g g-Fur">Fur</span></td><td>x4.84B</td></tr>
+<tr><td>56</td><td>996.9Qn <span class="g g-Fur">Fur</span></td><td>x7.26B</td></tr>
+<tr><td>57</td><td>2.3Sx <span class="g g-Fur">Fur</span></td><td>x10.89B</td></tr>
+<tr><td>58</td><td>5.32Sx <span class="g g-Fur">Fur</span></td><td>x16.34B</td></tr>
+<tr><td>59</td><td>12.29Sx <span class="g g-Fur">Fur</span></td><td>x24.51B</td></tr>
+<tr><td>60</td><td>28.39Sx <span class="g g-Fur">Fur</span></td><td>x36.77B</td></tr>
+<tr><td>61</td><td>65.57Sx <span class="g g-Fur">Fur</span></td><td>x55.15B</td></tr>
+<tr><td>62</td><td>151.5Sx <span class="g g-Fur">Fur</span></td><td>x82.73B</td></tr>
+<tr><td>63</td><td>349.9Sx <span class="g g-Fur">Fur</span></td><td>x124.1B</td></tr>
+<tr><td>64</td><td>808.3Sx <span class="g g-Fur">Fur</span></td><td>x186.1B</td></tr>
+<tr><td>65</td><td>1.87Sp <span class="g g-Fur">Fur</span></td><td>x279.2B</td></tr>
+<tr><td>66</td><td>4.31Sp <span class="g g-Fur">Fur</span></td><td>x418.8B</td></tr>
+<tr><td>67</td><td>9.96Sp <span class="g g-Fur">Fur</span></td><td>x628.2B</td></tr>
+<tr><td>68</td><td>23.01Sp <span class="g g-Fur">Fur</span></td><td>x942.3B</td></tr>
+<tr><td>69</td><td>53.16Sp <span class="g g-Fur">Fur</span></td><td>x1.41T</td></tr>
+<tr><td>70</td><td>122.8Sp <span class="g g-Fur">Fur</span></td><td>x2.12T</td></tr>
+<tr><td>71</td><td>283.7Sp <span class="g g-Fur">Fur</span></td><td>x3.18T</td></tr>
+<tr><td>72</td><td>655.3Sp <span class="g g-Fur">Fur</span></td><td>x4.77T</td></tr>
+<tr><td>73</td><td>1.51Oc <span class="g g-Fur">Fur</span></td><td>x7.16T</td></tr>
+<tr><td>74</td><td>3.5Oc <span class="g g-Fur">Fur</span></td><td>x10.73T</td></tr>
+<tr><td>75</td><td>8.08Oc <span class="g g-Fur">Fur</span></td><td>x16.1T</td></tr>
+<tr><td>76</td><td>18.66Oc <span class="g g-Fur">Fur</span></td><td>x24.15T</td></tr>
+<tr><td>77</td><td>43.1Oc <span class="g g-Fur">Fur</span></td><td>x36.23T</td></tr>
+<tr><td>78</td><td>99.57Oc <span class="g g-Fur">Fur</span></td><td>x54.34T</td></tr>
+<tr><td>79</td><td>230Oc <span class="g g-Fur">Fur</span></td><td>x81.51T</td></tr>
+<tr><td>80</td><td>531.3Oc <span class="g g-Fur">Fur</span></td><td>x122.3T</td></tr>
+<tr><td>81</td><td>1.23No <span class="g g-Fur">Fur</span></td><td>x183.4T</td></tr>
+<tr><td>82</td><td>2.84No <span class="g g-Fur">Fur</span></td><td>x275.1T</td></tr>
+<tr><td>83</td><td>6.55No <span class="g g-Fur">Fur</span></td><td>x412.6T</td></tr>
+<tr><td>84</td><td>15.13No <span class="g g-Fur">Fur</span></td><td>x619T</td></tr>
+<tr><td>85</td><td>34.95No <span class="g g-Fur">Fur</span></td><td>x928.4T</td></tr>
+<tr><td>86</td><td>80.73No <span class="g g-Fur">Fur</span></td><td>x1.39Qd</td></tr>
+<tr><td>87</td><td>186.5No <span class="g g-Fur">Fur</span></td><td>x2.09Qd</td></tr>
+<tr><td>88</td><td>430.8No <span class="g g-Fur">Fur</span></td><td>x3.13Qd</td></tr>
+<tr><td>89</td><td>995.1No <span class="g g-Fur">Fur</span></td><td>x4.7Qd</td></tr>
+<tr><td>90</td><td>2.3Dc <span class="g g-Fur">Fur</span></td><td>x7.05Qd</td></tr>
+<tr><td>91</td><td>5.31Dc <span class="g g-Fur">Fur</span></td><td>x10.58Qd</td></tr>
+<tr><td>92</td><td>12.27Dc <span class="g g-Fur">Fur</span></td><td>x15.86Qd</td></tr>
+<tr><td>93</td><td>28.33Dc <span class="g g-Fur">Fur</span></td><td>x23.8Qd</td></tr>
+<tr><td>94</td><td>65.45Dc <span class="g g-Fur">Fur</span></td><td>x35.69Qd</td></tr>
+<tr><td>95</td><td>151.2Dc <span class="g g-Fur">Fur</span></td><td>x53.54Qd</td></tr>
+<tr><td>96</td><td>349.3Dc <span class="g g-Fur">Fur</span></td><td>x80.31Qd</td></tr>
+<tr><td>97</td><td>806.8Dc <span class="g g-Fur">Fur</span></td><td>x120.5Qd</td></tr>
+<tr><td>98</td><td>1.86UDc <span class="g g-Fur">Fur</span></td><td>x180.7Qd</td></tr>
+<tr><td>99</td><td>4.31UDc <span class="g g-Fur">Fur</span></td><td>x271Qd</td></tr>
+<tr><td>100</td><td>9.94UDc <span class="g g-Fur">Fur</span></td><td>x406.6Qd</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-throwdamage">Throw Damage</h3>
+<p>Boosts <span class="g g-ThrowDamage">Throw Damage</span> · 8 levels, up to 100 at <a href="./yeti-cave.html">Yeti 460</a> · x1 → x406.6Qd · [+2 Levels every Boss] · Total cost: 17.18UDc <span class="g g-Fur">Fur</span></p><details data-pagefind-ignore><summary>Levels (100)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15 <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>34 <span class="g g-Fur">Fur</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>79 <span class="g g-Fur">Fur</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>182 <span class="g g-Fur">Fur</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>419 <span class="g g-Fur">Fur</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>965 <span class="g g-Fur">Fur</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>2.22k <span class="g g-Fur">Fur</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>5.11k <span class="g g-Fur">Fur</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>11.75k <span class="g g-Fur">Fur</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>27.02k <span class="g g-Fur">Fur</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>62.14k <span class="g g-Fur">Fur</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>142.9k <span class="g g-Fur">Fur</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>328.7k <span class="g g-Fur">Fur</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>756.1k <span class="g g-Fur">Fur</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>1.74M <span class="g g-Fur">Fur</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>4M <span class="g g-Fur">Fur</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>9.2M <span class="g g-Fur">Fur</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>21.16M <span class="g g-Fur">Fur</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>48.66M <span class="g g-Fur">Fur</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>111.9M <span class="g g-Fur">Fur</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>257.4M <span class="g g-Fur">Fur</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>592.1M <span class="g g-Fur">Fur</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>1.36B <span class="g g-Fur">Fur</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>3.13B <span class="g g-Fur">Fur</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>7.2B <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>16.57B <span class="g g-Fur">Fur</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>38.11B <span class="g g-Fur">Fur</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>87.65B <span class="g g-Fur">Fur</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>201.6B <span class="g g-Fur">Fur</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>463.7B <span class="g g-Fur">Fur</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>1.07T <span class="g g-Fur">Fur</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>2.45T <span class="g g-Fur">Fur</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>5.64T <span class="g g-Fur">Fur</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>12.98T <span class="g g-Fur">Fur</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>29.84T <span class="g g-Fur">Fur</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>68.64T <span class="g g-Fur">Fur</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>157.9T <span class="g g-Fur">Fur</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>363.1T <span class="g g-Fur">Fur</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>835.1T <span class="g g-Fur">Fur</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>1.92Qd <span class="g g-Fur">Fur</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>4.42Qd <span class="g g-Fur">Fur</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>10.16Qd <span class="g g-Fur">Fur</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>23.37Qd <span class="g g-Fur">Fur</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>53.75Qd <span class="g g-Fur">Fur</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>123.6Qd <span class="g g-Fur">Fur</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>284.3Qd <span class="g g-Fur">Fur</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>654Qd <span class="g g-Fur">Fur</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>1.5Qn <span class="g g-Fur">Fur</span></td><td>x283.4M</td></tr>
+<tr><td>49</td><td>3.46Qn <span class="g g-Fur">Fur</span></td><td>x425.1M</td></tr>
+<tr><td>50</td><td>7.96Qn <span class="g g-Fur">Fur</span></td><td>x637.6M</td></tr>
+<tr><td>51</td><td>18.3Qn <span class="g g-Fur">Fur</span></td><td>x956.4M</td></tr>
+<tr><td>52</td><td>42.09Qn <span class="g g-Fur">Fur</span></td><td>x1.43B</td></tr>
+<tr><td>53</td><td>96.81Qn <span class="g g-Fur">Fur</span></td><td>x2.15B</td></tr>
+<tr><td>54</td><td>222.7Qn <span class="g g-Fur">Fur</span></td><td>x3.23B</td></tr>
+<tr><td>55</td><td>512.1Qn <span class="g g-Fur">Fur</span></td><td>x4.84B</td></tr>
+<tr><td>56</td><td>1.18Sx <span class="g g-Fur">Fur</span></td><td>x7.26B</td></tr>
+<tr><td>57</td><td>2.71Sx <span class="g g-Fur">Fur</span></td><td>x10.89B</td></tr>
+<tr><td>58</td><td>6.23Sx <span class="g g-Fur">Fur</span></td><td>x16.34B</td></tr>
+<tr><td>59</td><td>14.33Sx <span class="g g-Fur">Fur</span></td><td>x24.51B</td></tr>
+<tr><td>60</td><td>32.96Sx <span class="g g-Fur">Fur</span></td><td>x36.77B</td></tr>
+<tr><td>61</td><td>75.82Sx <span class="g g-Fur">Fur</span></td><td>x55.15B</td></tr>
+<tr><td>62</td><td>174.4Sx <span class="g g-Fur">Fur</span></td><td>x82.73B</td></tr>
+<tr><td>63</td><td>401.1Sx <span class="g g-Fur">Fur</span></td><td>x124.1B</td></tr>
+<tr><td>64</td><td>922.5Sx <span class="g g-Fur">Fur</span></td><td>x186.1B</td></tr>
+<tr><td>65</td><td>2.12Sp <span class="g g-Fur">Fur</span></td><td>x279.2B</td></tr>
+<tr><td>66</td><td>4.88Sp <span class="g g-Fur">Fur</span></td><td>x418.8B</td></tr>
+<tr><td>67</td><td>11.22Sp <span class="g g-Fur">Fur</span></td><td>x628.2B</td></tr>
+<tr><td>68</td><td>25.81Sp <span class="g g-Fur">Fur</span></td><td>x942.3B</td></tr>
+<tr><td>69</td><td>59.37Sp <span class="g g-Fur">Fur</span></td><td>x1.41T</td></tr>
+<tr><td>70</td><td>136.6Sp <span class="g g-Fur">Fur</span></td><td>x2.12T</td></tr>
+<tr><td>71</td><td>314.1Sp <span class="g g-Fur">Fur</span></td><td>x3.18T</td></tr>
+<tr><td>72</td><td>722.4Sp <span class="g g-Fur">Fur</span></td><td>x4.77T</td></tr>
+<tr><td>73</td><td>1.66Oc <span class="g g-Fur">Fur</span></td><td>x7.16T</td></tr>
+<tr><td>74</td><td>3.82Oc <span class="g g-Fur">Fur</span></td><td>x10.73T</td></tr>
+<tr><td>75</td><td>8.79Oc <span class="g g-Fur">Fur</span></td><td>x16.1T</td></tr>
+<tr><td>76</td><td>20.22Oc <span class="g g-Fur">Fur</span></td><td>x24.15T</td></tr>
+<tr><td>77</td><td>46.5Oc <span class="g g-Fur">Fur</span></td><td>x36.23T</td></tr>
+<tr><td>78</td><td>106.9Oc <span class="g g-Fur">Fur</span></td><td>x54.34T</td></tr>
+<tr><td>79</td><td>246Oc <span class="g g-Fur">Fur</span></td><td>x81.51T</td></tr>
+<tr><td>80</td><td>565.7Oc <span class="g g-Fur">Fur</span></td><td>x122.3T</td></tr>
+<tr><td>81</td><td>1.3No <span class="g g-Fur">Fur</span></td><td>x183.4T</td></tr>
+<tr><td>82</td><td>2.99No <span class="g g-Fur">Fur</span></td><td>x275.1T</td></tr>
+<tr><td>83</td><td>6.88No <span class="g g-Fur">Fur</span></td><td>x412.6T</td></tr>
+<tr><td>84</td><td>15.83No <span class="g g-Fur">Fur</span></td><td>x619T</td></tr>
+<tr><td>85</td><td>36.41No <span class="g g-Fur">Fur</span></td><td>x928.4T</td></tr>
+<tr><td>86</td><td>83.74No <span class="g g-Fur">Fur</span></td><td>x1.39Qd</td></tr>
+<tr><td>87</td><td>192.6No <span class="g g-Fur">Fur</span></td><td>x2.09Qd</td></tr>
+<tr><td>88</td><td>443No <span class="g g-Fur">Fur</span></td><td>x3.13Qd</td></tr>
+<tr><td>89</td><td>1.02Dc <span class="g g-Fur">Fur</span></td><td>x4.7Qd</td></tr>
+<tr><td>90</td><td>2.34Dc <span class="g g-Fur">Fur</span></td><td>x7.05Qd</td></tr>
+<tr><td>91</td><td>5.39Dc <span class="g g-Fur">Fur</span></td><td>x10.58Qd</td></tr>
+<tr><td>92</td><td>12.4Dc <span class="g g-Fur">Fur</span></td><td>x15.86Qd</td></tr>
+<tr><td>93</td><td>28.51Dc <span class="g g-Fur">Fur</span></td><td>x23.8Qd</td></tr>
+<tr><td>94</td><td>65.58Dc <span class="g g-Fur">Fur</span></td><td>x35.69Qd</td></tr>
+<tr><td>95</td><td>150.8Dc <span class="g g-Fur">Fur</span></td><td>x53.54Qd</td></tr>
+<tr><td>96</td><td>346.9Dc <span class="g g-Fur">Fur</span></td><td>x80.31Qd</td></tr>
+<tr><td>97</td><td>797.9Dc <span class="g g-Fur">Fur</span></td><td>x120.5Qd</td></tr>
+<tr><td>98</td><td>1.84UDc <span class="g g-Fur">Fur</span></td><td>x180.7Qd</td></tr>
+<tr><td>99</td><td>4.22UDc <span class="g g-Fur">Fur</span></td><td>x271Qd</td></tr>
+<tr><td>100</td><td>9.71UDc <span class="g g-Fur">Fur</span></td><td>x406.6Qd</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-throwspeed">Throw Speed</h3>
+<p>Boosts <span class="g g-ThrowSpeed">Throw Speed</span> · 4 levels, up to 20 at <a href="./yeti-cave.html">Yeti 160</a> · x1 → x2 · [+1 Level every Boss] · Total cost: 547T <span class="g g-Fur">Fur</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>60 <span class="g g-Fur">Fur</span></td><td>x1.05</td></tr>
+<tr><td>2</td><td>285 <span class="g g-Fur">Fur</span></td><td>x1.1</td></tr>
+<tr><td>3</td><td>1.35k <span class="g g-Fur">Fur</span></td><td>x1.15</td></tr>
+<tr><td>4</td><td>6.43k <span class="g g-Fur">Fur</span></td><td>x1.2</td></tr>
+<tr><td>5</td><td>30.54k <span class="g g-Fur">Fur</span></td><td>x1.25</td></tr>
+<tr><td>6</td><td>145.1k <span class="g g-Fur">Fur</span></td><td>x1.3</td></tr>
+<tr><td>7</td><td>689.1k <span class="g g-Fur">Fur</span></td><td>x1.35</td></tr>
+<tr><td>8</td><td>3.27M <span class="g g-Fur">Fur</span></td><td>x1.4</td></tr>
+<tr><td>9</td><td>15.55M <span class="g g-Fur">Fur</span></td><td>x1.45</td></tr>
+<tr><td>10</td><td>73.86M <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>11</td><td>350.8M <span class="g g-Fur">Fur</span></td><td>x1.55</td></tr>
+<tr><td>12</td><td>1.67B <span class="g g-Fur">Fur</span></td><td>x1.6</td></tr>
+<tr><td>13</td><td>7.92B <span class="g g-Fur">Fur</span></td><td>x1.65</td></tr>
+<tr><td>14</td><td>37.6B <span class="g g-Fur">Fur</span></td><td>x1.7</td></tr>
+<tr><td>15</td><td>178.6B <span class="g g-Fur">Fur</span></td><td>x1.75</td></tr>
+<tr><td>16</td><td>848.3B <span class="g g-Fur">Fur</span></td><td>x1.8</td></tr>
+<tr><td>17</td><td>4.03T <span class="g g-Fur">Fur</span></td><td>x1.85</td></tr>
+<tr><td>18</td><td>19.14T <span class="g g-Fur">Fur</span></td><td>x1.9</td></tr>
+<tr><td>19</td><td>90.92T <span class="g g-Fur">Fur</span></td><td>x1.95</td></tr>
+<tr><td>20</td><td>431.8T <span class="g g-Fur">Fur</span></td><td>x2</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-throwcritchance">Crit Chance</h3>
+<p>Boosts <span class="g g-ThrowCritChance">Crit Chance</span> · 2 levels, up to 30 at <a href="./yeti-cave.html">Yeti 160</a> · +0% → +30% · [+2 Levels every Boss] · Total cost: 603.6T <span class="g g-Fur">Fur</span> · Unlocked at: <a href="./yeti-cave.html">Yeti 20</a></p><details data-pagefind-ignore><summary>Levels (30)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>50k <span class="g g-Fur">Fur</span></td><td>+1%</td></tr>
+<tr><td>2</td><td>109k <span class="g g-Fur">Fur</span></td><td>+2%</td></tr>
+<tr><td>3</td><td>237.6k <span class="g g-Fur">Fur</span></td><td>+3%</td></tr>
+<tr><td>4</td><td>518k <span class="g g-Fur">Fur</span></td><td>+4%</td></tr>
+<tr><td>5</td><td>1.13M <span class="g g-Fur">Fur</span></td><td>+5%</td></tr>
+<tr><td>6</td><td>2.46M <span class="g g-Fur">Fur</span></td><td>+6%</td></tr>
+<tr><td>7</td><td>5.37M <span class="g g-Fur">Fur</span></td><td>+7%</td></tr>
+<tr><td>8</td><td>11.7M <span class="g g-Fur">Fur</span></td><td>+8%</td></tr>
+<tr><td>9</td><td>25.5M <span class="g g-Fur">Fur</span></td><td>+9%</td></tr>
+<tr><td>10</td><td>55.6M <span class="g g-Fur">Fur</span></td><td>+10%</td></tr>
+<tr><td>11</td><td>121.2M <span class="g g-Fur">Fur</span></td><td>+11%</td></tr>
+<tr><td>12</td><td>264.2M <span class="g g-Fur">Fur</span></td><td>+12%</td></tr>
+<tr><td>13</td><td>576M <span class="g g-Fur">Fur</span></td><td>+13%</td></tr>
+<tr><td>14</td><td>1.26B <span class="g g-Fur">Fur</span></td><td>+14%</td></tr>
+<tr><td>15</td><td>2.74B <span class="g g-Fur">Fur</span></td><td>+15%</td></tr>
+<tr><td>16</td><td>5.97B <span class="g g-Fur">Fur</span></td><td>+16%</td></tr>
+<tr><td>17</td><td>13.01B <span class="g g-Fur">Fur</span></td><td>+17%</td></tr>
+<tr><td>18</td><td>28.36B <span class="g g-Fur">Fur</span></td><td>+18%</td></tr>
+<tr><td>19</td><td>61.83B <span class="g g-Fur">Fur</span></td><td>+19%</td></tr>
+<tr><td>20</td><td>134.8B <span class="g g-Fur">Fur</span></td><td>+20%</td></tr>
+<tr><td>21</td><td>293.8B <span class="g g-Fur">Fur</span></td><td>+21%</td></tr>
+<tr><td>22</td><td>640.6B <span class="g g-Fur">Fur</span></td><td>+22%</td></tr>
+<tr><td>23</td><td>1.4T <span class="g g-Fur">Fur</span></td><td>+23%</td></tr>
+<tr><td>24</td><td>3.04T <span class="g g-Fur">Fur</span></td><td>+24%</td></tr>
+<tr><td>25</td><td>6.64T <span class="g g-Fur">Fur</span></td><td>+25%</td></tr>
+<tr><td>26</td><td>14.47T <span class="g g-Fur">Fur</span></td><td>+26%</td></tr>
+<tr><td>27</td><td>31.54T <span class="g g-Fur">Fur</span></td><td>+27%</td></tr>
+<tr><td>28</td><td>68.75T <span class="g g-Fur">Fur</span></td><td>+28%</td></tr>
+<tr><td>29</td><td>149.9T <span class="g g-Fur">Fur</span></td><td>+29%</td></tr>
+<tr><td>30</td><td>326.7T <span class="g g-Fur">Fur</span></td><td>+30%</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-throwcritdamage">Crit Damage</h3>
+<p>Boosts <span class="g g-ThrowCritDamage">Crit Damage</span> · 1 level, up to 100 at <a href="./yeti-cave.html">Yeti 1040</a> · x1 → x11 · [+1 Level every Boss] · Total cost: 3.64SxVt <span class="g g-Fur">Fur</span> · Unlocked at: <a href="./yeti-cave.html">Yeti 50</a></p><details data-pagefind-ignore><summary>Levels (100)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1.5k <span class="g g-Fur">Fur</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>9.27k <span class="g g-Fur">Fur</span></td><td>x1.2</td></tr>
+<tr><td>3</td><td>57.29k <span class="g g-Fur">Fur</span></td><td>x1.3</td></tr>
+<tr><td>4</td><td>354k <span class="g g-Fur">Fur</span></td><td>x1.4</td></tr>
+<tr><td>5</td><td>2.19M <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>6</td><td>13.52M <span class="g g-Fur">Fur</span></td><td>x1.6</td></tr>
+<tr><td>7</td><td>83.56M <span class="g g-Fur">Fur</span></td><td>x1.7</td></tr>
+<tr><td>8</td><td>516.4M <span class="g g-Fur">Fur</span></td><td>x1.8</td></tr>
+<tr><td>9</td><td>3.19B <span class="g g-Fur">Fur</span></td><td>x1.9</td></tr>
+<tr><td>10</td><td>19.72B <span class="g g-Fur">Fur</span></td><td>x2</td></tr>
+<tr><td>11</td><td>121.9B <span class="g g-Fur">Fur</span></td><td>x2.1</td></tr>
+<tr><td>12</td><td>753.3B <span class="g g-Fur">Fur</span></td><td>x2.2</td></tr>
+<tr><td>13</td><td>4.66T <span class="g g-Fur">Fur</span></td><td>x2.3</td></tr>
+<tr><td>14</td><td>28.77T <span class="g g-Fur">Fur</span></td><td>x2.4</td></tr>
+<tr><td>15</td><td>177.8T <span class="g g-Fur">Fur</span></td><td>x2.5</td></tr>
+<tr><td>16</td><td>1.1Qd <span class="g g-Fur">Fur</span></td><td>x2.6</td></tr>
+<tr><td>17</td><td>6.79Qd <span class="g g-Fur">Fur</span></td><td>x2.7</td></tr>
+<tr><td>18</td><td>41.97Qd <span class="g g-Fur">Fur</span></td><td>x2.8</td></tr>
+<tr><td>19</td><td>259.3Qd <span class="g g-Fur">Fur</span></td><td>x2.9</td></tr>
+<tr><td>20</td><td>1.6Qn <span class="g g-Fur">Fur</span></td><td>x3</td></tr>
+<tr><td>21</td><td>9.91Qn <span class="g g-Fur">Fur</span></td><td>x3.1</td></tr>
+<tr><td>22</td><td>61.21Qn <span class="g g-Fur">Fur</span></td><td>x3.2</td></tr>
+<tr><td>23</td><td>378.3Qn <span class="g g-Fur">Fur</span></td><td>x3.3</td></tr>
+<tr><td>24</td><td>2.34Sx <span class="g g-Fur">Fur</span></td><td>x3.4</td></tr>
+<tr><td>25</td><td>14.45Sx <span class="g g-Fur">Fur</span></td><td>x3.5</td></tr>
+<tr><td>26</td><td>89.29Sx <span class="g g-Fur">Fur</span></td><td>x3.6</td></tr>
+<tr><td>27</td><td>551.8Sx <span class="g g-Fur">Fur</span></td><td>x3.7</td></tr>
+<tr><td>28</td><td>3.41Sp <span class="g g-Fur">Fur</span></td><td>x3.8</td></tr>
+<tr><td>29</td><td>21.08Sp <span class="g g-Fur">Fur</span></td><td>x3.9</td></tr>
+<tr><td>30</td><td>130.2Sp <span class="g g-Fur">Fur</span></td><td>x4</td></tr>
+<tr><td>31</td><td>804.9Sp <span class="g g-Fur">Fur</span></td><td>x4.1</td></tr>
+<tr><td>32</td><td>4.97Oc <span class="g g-Fur">Fur</span></td><td>x4.2</td></tr>
+<tr><td>33</td><td>30.74Oc <span class="g g-Fur">Fur</span></td><td>x4.3</td></tr>
+<tr><td>34</td><td>190Oc <span class="g g-Fur">Fur</span></td><td>x4.4</td></tr>
+<tr><td>35</td><td>1.17No <span class="g g-Fur">Fur</span></td><td>x4.5</td></tr>
+<tr><td>36</td><td>7.26No <span class="g g-Fur">Fur</span></td><td>x4.6</td></tr>
+<tr><td>37</td><td>44.84No <span class="g g-Fur">Fur</span></td><td>x4.7</td></tr>
+<tr><td>38</td><td>277.1No <span class="g g-Fur">Fur</span></td><td>x4.8</td></tr>
+<tr><td>39</td><td>1.71Dc <span class="g g-Fur">Fur</span></td><td>x4.9</td></tr>
+<tr><td>40</td><td>10.58Dc <span class="g g-Fur">Fur</span></td><td>x5</td></tr>
+<tr><td>41</td><td>65.41Dc <span class="g g-Fur">Fur</span></td><td>x5.1</td></tr>
+<tr><td>42</td><td>404.2Dc <span class="g g-Fur">Fur</span></td><td>x5.2</td></tr>
+<tr><td>43</td><td>2.5UDc <span class="g g-Fur">Fur</span></td><td>x5.3</td></tr>
+<tr><td>44</td><td>15.44UDc <span class="g g-Fur">Fur</span></td><td>x5.4</td></tr>
+<tr><td>45</td><td>95.41UDc <span class="g g-Fur">Fur</span></td><td>x5.5</td></tr>
+<tr><td>46</td><td>589.6UDc <span class="g g-Fur">Fur</span></td><td>x5.6</td></tr>
+<tr><td>47</td><td>3.64DDc <span class="g g-Fur">Fur</span></td><td>x5.7</td></tr>
+<tr><td>48</td><td>22.52DDc <span class="g g-Fur">Fur</span></td><td>x5.8</td></tr>
+<tr><td>49</td><td>139.2DDc <span class="g g-Fur">Fur</span></td><td>x5.9</td></tr>
+<tr><td>50</td><td>860.1DDc <span class="g g-Fur">Fur</span></td><td>x6</td></tr>
+<tr><td>51</td><td>5.32TDc <span class="g g-Fur">Fur</span></td><td>x6.1</td></tr>
+<tr><td>52</td><td>32.85TDc <span class="g g-Fur">Fur</span></td><td>x6.2</td></tr>
+<tr><td>53</td><td>203TDc <span class="g g-Fur">Fur</span></td><td>x6.3</td></tr>
+<tr><td>54</td><td>1.25QdDc <span class="g g-Fur">Fur</span></td><td>x6.4</td></tr>
+<tr><td>55</td><td>7.75QdDc <span class="g g-Fur">Fur</span></td><td>x6.5</td></tr>
+<tr><td>56</td><td>47.91QdDc <span class="g g-Fur">Fur</span></td><td>x6.6</td></tr>
+<tr><td>57</td><td>296.1QdDc <span class="g g-Fur">Fur</span></td><td>x6.7</td></tr>
+<tr><td>58</td><td>1.83QnDc <span class="g g-Fur">Fur</span></td><td>x6.8</td></tr>
+<tr><td>59</td><td>11.31QnDc <span class="g g-Fur">Fur</span></td><td>x6.9</td></tr>
+<tr><td>60</td><td>69.89QnDc <span class="g g-Fur">Fur</span></td><td>x7</td></tr>
+<tr><td>61</td><td>431.9QnDc <span class="g g-Fur">Fur</span></td><td>x7.1</td></tr>
+<tr><td>62</td><td>2.67SxDc <span class="g g-Fur">Fur</span></td><td>x7.2</td></tr>
+<tr><td>63</td><td>16.5SxDc <span class="g g-Fur">Fur</span></td><td>x7.3</td></tr>
+<tr><td>64</td><td>101.9SxDc <span class="g g-Fur">Fur</span></td><td>x7.4</td></tr>
+<tr><td>65</td><td>630SxDc <span class="g g-Fur">Fur</span></td><td>x7.5</td></tr>
+<tr><td>66</td><td>3.89SpDc <span class="g g-Fur">Fur</span></td><td>x7.6</td></tr>
+<tr><td>67</td><td>24.06SpDc <span class="g g-Fur">Fur</span></td><td>x7.7</td></tr>
+<tr><td>68</td><td>148.7SpDc <span class="g g-Fur">Fur</span></td><td>x7.8</td></tr>
+<tr><td>69</td><td>919SpDc <span class="g g-Fur">Fur</span></td><td>x7.9</td></tr>
+<tr><td>70</td><td>5.68OcDc <span class="g g-Fur">Fur</span></td><td>x8</td></tr>
+<tr><td>71</td><td>35.1OcDc <span class="g g-Fur">Fur</span></td><td>x8.1</td></tr>
+<tr><td>72</td><td>216.9OcDc <span class="g g-Fur">Fur</span></td><td>x8.2</td></tr>
+<tr><td>73</td><td>1.34NoDc <span class="g g-Fur">Fur</span></td><td>x8.3</td></tr>
+<tr><td>74</td><td>8.28NoDc <span class="g g-Fur">Fur</span></td><td>x8.4</td></tr>
+<tr><td>75</td><td>51.2NoDc <span class="g g-Fur">Fur</span></td><td>x8.5</td></tr>
+<tr><td>76</td><td>316.4NoDc <span class="g g-Fur">Fur</span></td><td>x8.6</td></tr>
+<tr><td>77</td><td>1.96Vt <span class="g g-Fur">Fur</span></td><td>x8.7</td></tr>
+<tr><td>78</td><td>12.08Vt <span class="g g-Fur">Fur</span></td><td>x8.8</td></tr>
+<tr><td>79</td><td>74.68Vt <span class="g g-Fur">Fur</span></td><td>x8.9</td></tr>
+<tr><td>80</td><td>461.5Vt <span class="g g-Fur">Fur</span></td><td>x9</td></tr>
+<tr><td>81</td><td>2.85UVt <span class="g g-Fur">Fur</span></td><td>x9.1</td></tr>
+<tr><td>82</td><td>17.63UVt <span class="g g-Fur">Fur</span></td><td>x9.2</td></tr>
+<tr><td>83</td><td>108.9UVt <span class="g g-Fur">Fur</span></td><td>x9.3</td></tr>
+<tr><td>84</td><td>673.2UVt <span class="g g-Fur">Fur</span></td><td>x9.4</td></tr>
+<tr><td>85</td><td>4.16DVt <span class="g g-Fur">Fur</span></td><td>x9.5</td></tr>
+<tr><td>86</td><td>25.71DVt <span class="g g-Fur">Fur</span></td><td>x9.6</td></tr>
+<tr><td>87</td><td>158.9DVt <span class="g g-Fur">Fur</span></td><td>x9.7</td></tr>
+<tr><td>88</td><td>981.9DVt <span class="g g-Fur">Fur</span></td><td>x9.8</td></tr>
+<tr><td>89</td><td>6.07TVt <span class="g g-Fur">Fur</span></td><td>x9.9</td></tr>
+<tr><td>90</td><td>37.5TVt <span class="g g-Fur">Fur</span></td><td>x10</td></tr>
+<tr><td>91</td><td>231.8TVt <span class="g g-Fur">Fur</span></td><td>x10.1</td></tr>
+<tr><td>92</td><td>1.43QdVt <span class="g g-Fur">Fur</span></td><td>x10.2</td></tr>
+<tr><td>93</td><td>8.85QdVt <span class="g g-Fur">Fur</span></td><td>x10.3</td></tr>
+<tr><td>94</td><td>54.7QdVt <span class="g g-Fur">Fur</span></td><td>x10.4</td></tr>
+<tr><td>95</td><td>338.1QdVt <span class="g g-Fur">Fur</span></td><td>x10.5</td></tr>
+<tr><td>96</td><td>2.09QnVt <span class="g g-Fur">Fur</span></td><td>x10.6</td></tr>
+<tr><td>97</td><td>12.91QnVt <span class="g g-Fur">Fur</span></td><td>x10.7</td></tr>
+<tr><td>98</td><td>79.79QnVt <span class="g g-Fur">Fur</span></td><td>x10.8</td></tr>
+<tr><td>99</td><td>493.1QnVt <span class="g g-Fur">Fur</span></td><td>x10.9</td></tr>
+<tr><td>100</td><td>3.05SxVt <span class="g g-Fur">Fur</span></td><td>x11</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-fursnow">Snow Multi</h3>
+<p>Boosts <span class="g g-Snow">Snow</span> · 1 level, up to 25 at <a href="./yeti-cave.html">Yeti 340</a> · x1 → x25.25k · [+1 Level every Boss] · Total cost: 106.2Sp <span class="g g-Fur">Fur</span> · Unlocked at: <a href="./yeti-cave.html">Yeti 100</a></p><details data-pagefind-ignore><summary>Levels (25)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>57B <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>244B <span class="g g-Fur">Fur</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>1.04T <span class="g g-Fur">Fur</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>4.47T <span class="g g-Fur">Fur</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>19.13T <span class="g g-Fur">Fur</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>81.86T <span class="g g-Fur">Fur</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>350.4T <span class="g g-Fur">Fur</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>1.5Qd <span class="g g-Fur">Fur</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>6.42Qd <span class="g g-Fur">Fur</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>27.47Qd <span class="g g-Fur">Fur</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>117.6Qd <span class="g g-Fur">Fur</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>503.2Qd <span class="g g-Fur">Fur</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>2.15Qn <span class="g g-Fur">Fur</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>9.22Qn <span class="g g-Fur">Fur</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>39.45Qn <span class="g g-Fur">Fur</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>168.9Qn <span class="g g-Fur">Fur</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>722.7Qn <span class="g g-Fur">Fur</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>3.09Sx <span class="g g-Fur">Fur</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>13.24Sx <span class="g g-Fur">Fur</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>56.66Sx <span class="g g-Fur">Fur</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>242.5Sx <span class="g g-Fur">Fur</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>1.04Sp <span class="g g-Fur">Fur</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>4.44Sp <span class="g g-Fur">Fur</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>19.01Sp <span class="g g-Fur">Fur</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>81.38Sp <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-furdamage2">Throw Damage II</h3>
+<p>Boosts <span class="g g-ThrowDamage">Throw Damage</span> · 2 levels, up to 160 at <a href="./yeti-cave.html">Yeti 1040</a> · x1 → x14.95Oc · [+2 Levels every Boss] · Total cost: 25.35SxVt <span class="g g-Fur">Fur</span> · Unlocked at: <a href="./yeti-cave.html">Yeti 250</a></p><details data-pagefind-ignore><summary>Levels (160)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>190Qd <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>486.4Qd <span class="g g-Fur">Fur</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>1.25Qn <span class="g g-Fur">Fur</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>3.19Qn <span class="g g-Fur">Fur</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>8.16Qn <span class="g g-Fur">Fur</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>20.89Qn <span class="g g-Fur">Fur</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>53.48Qn <span class="g g-Fur">Fur</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>136.9Qn <span class="g g-Fur">Fur</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>350.5Qn <span class="g g-Fur">Fur</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>897.2Qn <span class="g g-Fur">Fur</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>2.3Sx <span class="g g-Fur">Fur</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>5.88Sx <span class="g g-Fur">Fur</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>15.05Sx <span class="g g-Fur">Fur</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>38.54Sx <span class="g g-Fur">Fur</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>98.65Sx <span class="g g-Fur">Fur</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>252.6Sx <span class="g g-Fur">Fur</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>646.5Sx <span class="g g-Fur">Fur</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>1.66Sp <span class="g g-Fur">Fur</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>4.24Sp <span class="g g-Fur">Fur</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>10.85Sp <span class="g g-Fur">Fur</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>27.77Sp <span class="g g-Fur">Fur</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>71.09Sp <span class="g g-Fur">Fur</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>182Sp <span class="g g-Fur">Fur</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>465.9Sp <span class="g g-Fur">Fur</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>1.19Oc <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>3.05Oc <span class="g g-Fur">Fur</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>7.82Oc <span class="g g-Fur">Fur</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>20.01Oc <span class="g g-Fur">Fur</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>51.22Oc <span class="g g-Fur">Fur</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>131.1Oc <span class="g g-Fur">Fur</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>335.7Oc <span class="g g-Fur">Fur</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>859.4Oc <span class="g g-Fur">Fur</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>2.2No <span class="g g-Fur">Fur</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>5.63No <span class="g g-Fur">Fur</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>14.42No <span class="g g-Fur">Fur</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>36.91No <span class="g g-Fur">Fur</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>94.49No <span class="g g-Fur">Fur</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>241.9No <span class="g g-Fur">Fur</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>619.3No <span class="g g-Fur">Fur</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>1.59Dc <span class="g g-Fur">Fur</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>4.06Dc <span class="g g-Fur">Fur</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>10.39Dc <span class="g g-Fur">Fur</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>26.6Dc <span class="g g-Fur">Fur</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>68.09Dc <span class="g g-Fur">Fur</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>174.3Dc <span class="g g-Fur">Fur</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>446.2Dc <span class="g g-Fur">Fur</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>1.14UDc <span class="g g-Fur">Fur</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>2.92UDc <span class="g g-Fur">Fur</span></td><td>x283.4M</td></tr>
+<tr><td>49</td><td>7.49UDc <span class="g g-Fur">Fur</span></td><td>x425.1M</td></tr>
+<tr><td>50</td><td>19.17UDc <span class="g g-Fur">Fur</span></td><td>x637.6M</td></tr>
+<tr><td>51</td><td>49.06UDc <span class="g g-Fur">Fur</span></td><td>x956.4M</td></tr>
+<tr><td>52</td><td>125.6UDc <span class="g g-Fur">Fur</span></td><td>x1.43B</td></tr>
+<tr><td>53</td><td>321.5UDc <span class="g g-Fur">Fur</span></td><td>x2.15B</td></tr>
+<tr><td>54</td><td>823.1UDc <span class="g g-Fur">Fur</span></td><td>x3.23B</td></tr>
+<tr><td>55</td><td>2.11DDc <span class="g g-Fur">Fur</span></td><td>x4.84B</td></tr>
+<tr><td>56</td><td>5.39DDc <span class="g g-Fur">Fur</span></td><td>x7.26B</td></tr>
+<tr><td>57</td><td>13.81DDc <span class="g g-Fur">Fur</span></td><td>x10.89B</td></tr>
+<tr><td>58</td><td>35.35DDc <span class="g g-Fur">Fur</span></td><td>x16.34B</td></tr>
+<tr><td>59</td><td>90.5DDc <span class="g g-Fur">Fur</span></td><td>x24.51B</td></tr>
+<tr><td>60</td><td>231.7DDc <span class="g g-Fur">Fur</span></td><td>x36.77B</td></tr>
+<tr><td>61</td><td>593.1DDc <span class="g g-Fur">Fur</span></td><td>x55.15B</td></tr>
+<tr><td>62</td><td>1.52TDc <span class="g g-Fur">Fur</span></td><td>x82.73B</td></tr>
+<tr><td>63</td><td>3.89TDc <span class="g g-Fur">Fur</span></td><td>x124.1B</td></tr>
+<tr><td>64</td><td>9.95TDc <span class="g g-Fur">Fur</span></td><td>x186.1B</td></tr>
+<tr><td>65</td><td>25.47TDc <span class="g g-Fur">Fur</span></td><td>x279.2B</td></tr>
+<tr><td>66</td><td>65.22TDc <span class="g g-Fur">Fur</span></td><td>x418.8B</td></tr>
+<tr><td>67</td><td>167TDc <span class="g g-Fur">Fur</span></td><td>x628.2B</td></tr>
+<tr><td>68</td><td>427.4TDc <span class="g g-Fur">Fur</span></td><td>x942.3B</td></tr>
+<tr><td>69</td><td>1.09QdDc <span class="g g-Fur">Fur</span></td><td>x1.41T</td></tr>
+<tr><td>70</td><td>2.8QdDc <span class="g g-Fur">Fur</span></td><td>x2.12T</td></tr>
+<tr><td>71</td><td>7.17QdDc <span class="g g-Fur">Fur</span></td><td>x3.18T</td></tr>
+<tr><td>72</td><td>18.36QdDc <span class="g g-Fur">Fur</span></td><td>x4.77T</td></tr>
+<tr><td>73</td><td>46.99QdDc <span class="g g-Fur">Fur</span></td><td>x7.16T</td></tr>
+<tr><td>74</td><td>120.3QdDc <span class="g g-Fur">Fur</span></td><td>x10.73T</td></tr>
+<tr><td>75</td><td>308QdDc <span class="g g-Fur">Fur</span></td><td>x16.1T</td></tr>
+<tr><td>76</td><td>788.4QdDc <span class="g g-Fur">Fur</span></td><td>x24.15T</td></tr>
+<tr><td>77</td><td>2.02QnDc <span class="g g-Fur">Fur</span></td><td>x36.23T</td></tr>
+<tr><td>78</td><td>5.17QnDc <span class="g g-Fur">Fur</span></td><td>x54.34T</td></tr>
+<tr><td>79</td><td>13.23QnDc <span class="g g-Fur">Fur</span></td><td>x81.51T</td></tr>
+<tr><td>80</td><td>33.86QnDc <span class="g g-Fur">Fur</span></td><td>x122.3T</td></tr>
+<tr><td>81</td><td>86.69QnDc <span class="g g-Fur">Fur</span></td><td>x183.4T</td></tr>
+<tr><td>82</td><td>221.9QnDc <span class="g g-Fur">Fur</span></td><td>x275.1T</td></tr>
+<tr><td>83</td><td>568.1QnDc <span class="g g-Fur">Fur</span></td><td>x412.6T</td></tr>
+<tr><td>84</td><td>1.45SxDc <span class="g g-Fur">Fur</span></td><td>x619T</td></tr>
+<tr><td>85</td><td>3.72SxDc <span class="g g-Fur">Fur</span></td><td>x928.4T</td></tr>
+<tr><td>86</td><td>9.53SxDc <span class="g g-Fur">Fur</span></td><td>x1.39Qd</td></tr>
+<tr><td>87</td><td>24.4SxDc <span class="g g-Fur">Fur</span></td><td>x2.09Qd</td></tr>
+<tr><td>88</td><td>62.46SxDc <span class="g g-Fur">Fur</span></td><td>x3.13Qd</td></tr>
+<tr><td>89</td><td>159.9SxDc <span class="g g-Fur">Fur</span></td><td>x4.7Qd</td></tr>
+<tr><td>90</td><td>409.4SxDc <span class="g g-Fur">Fur</span></td><td>x7.05Qd</td></tr>
+<tr><td>91</td><td>1.05SpDc <span class="g g-Fur">Fur</span></td><td>x10.58Qd</td></tr>
+<tr><td>92</td><td>2.68SpDc <span class="g g-Fur">Fur</span></td><td>x15.86Qd</td></tr>
+<tr><td>93</td><td>6.87SpDc <span class="g g-Fur">Fur</span></td><td>x23.8Qd</td></tr>
+<tr><td>94</td><td>17.58SpDc <span class="g g-Fur">Fur</span></td><td>x35.69Qd</td></tr>
+<tr><td>95</td><td>45.01SpDc <span class="g g-Fur">Fur</span></td><td>x53.54Qd</td></tr>
+<tr><td>96</td><td>115.2SpDc <span class="g g-Fur">Fur</span></td><td>x80.31Qd</td></tr>
+<tr><td>97</td><td>295SpDc <span class="g g-Fur">Fur</span></td><td>x120.5Qd</td></tr>
+<tr><td>98</td><td>755.1SpDc <span class="g g-Fur">Fur</span></td><td>x180.7Qd</td></tr>
+<tr><td>99</td><td>1.93OcDc <span class="g g-Fur">Fur</span></td><td>x271Qd</td></tr>
+<tr><td>100</td><td>4.95OcDc <span class="g g-Fur">Fur</span></td><td>x406.6Qd</td></tr>
+<tr><td>101</td><td>12.67OcDc <span class="g g-Fur">Fur</span></td><td>x609.8Qd</td></tr>
+<tr><td>102</td><td>32.43OcDc <span class="g g-Fur">Fur</span></td><td>x914.8Qd</td></tr>
+<tr><td>103</td><td>83.03OcDc <span class="g g-Fur">Fur</span></td><td>x1.37Qn</td></tr>
+<tr><td>104</td><td>212.6OcDc <span class="g g-Fur">Fur</span></td><td>x2.06Qn</td></tr>
+<tr><td>105</td><td>544.1OcDc <span class="g g-Fur">Fur</span></td><td>x3.09Qn</td></tr>
+<tr><td>106</td><td>1.39NoDc <span class="g g-Fur">Fur</span></td><td>x4.63Qn</td></tr>
+<tr><td>107</td><td>3.57NoDc <span class="g g-Fur">Fur</span></td><td>x6.95Qn</td></tr>
+<tr><td>108</td><td>9.13NoDc <span class="g g-Fur">Fur</span></td><td>x10.42Qn</td></tr>
+<tr><td>109</td><td>23.37NoDc <span class="g g-Fur">Fur</span></td><td>x15.63Qn</td></tr>
+<tr><td>110</td><td>59.83NoDc <span class="g g-Fur">Fur</span></td><td>x23.44Qn</td></tr>
+<tr><td>111</td><td>153.2NoDc <span class="g g-Fur">Fur</span></td><td>x35.17Qn</td></tr>
+<tr><td>112</td><td>392.1NoDc <span class="g g-Fur">Fur</span></td><td>x52.75Qn</td></tr>
+<tr><td>113</td><td>1Vt <span class="g g-Fur">Fur</span></td><td>x79.12Qn</td></tr>
+<tr><td>114</td><td>2.57Vt <span class="g g-Fur">Fur</span></td><td>x118.7Qn</td></tr>
+<tr><td>115</td><td>6.58Vt <span class="g g-Fur">Fur</span></td><td>x178Qn</td></tr>
+<tr><td>116</td><td>16.84Vt <span class="g g-Fur">Fur</span></td><td>x267Qn</td></tr>
+<tr><td>117</td><td>43.11Vt <span class="g g-Fur">Fur</span></td><td>x400.6Qn</td></tr>
+<tr><td>118</td><td>110.4Vt <span class="g g-Fur">Fur</span></td><td>x600.9Qn</td></tr>
+<tr><td>119</td><td>282.5Vt <span class="g g-Fur">Fur</span></td><td>x901.3Qn</td></tr>
+<tr><td>120</td><td>723.3Vt <span class="g g-Fur">Fur</span></td><td>x1.35Sx</td></tr>
+<tr><td>121</td><td>1.85UVt <span class="g g-Fur">Fur</span></td><td>x2.03Sx</td></tr>
+<tr><td>122</td><td>4.74UVt <span class="g g-Fur">Fur</span></td><td>x3.04Sx</td></tr>
+<tr><td>123</td><td>12.13UVt <span class="g g-Fur">Fur</span></td><td>x4.56Sx</td></tr>
+<tr><td>124</td><td>31.06UVt <span class="g g-Fur">Fur</span></td><td>x6.84Sx</td></tr>
+<tr><td>125</td><td>79.53UVt <span class="g g-Fur">Fur</span></td><td>x10.27Sx</td></tr>
+<tr><td>126</td><td>203.6UVt <span class="g g-Fur">Fur</span></td><td>x15.4Sx</td></tr>
+<tr><td>127</td><td>521.2UVt <span class="g g-Fur">Fur</span></td><td>x23.1Sx</td></tr>
+<tr><td>128</td><td>1.33DVt <span class="g g-Fur">Fur</span></td><td>x34.65Sx</td></tr>
+<tr><td>129</td><td>3.42DVt <span class="g g-Fur">Fur</span></td><td>x51.97Sx</td></tr>
+<tr><td>130</td><td>8.74DVt <span class="g g-Fur">Fur</span></td><td>x77.96Sx</td></tr>
+<tr><td>131</td><td>22.38DVt <span class="g g-Fur">Fur</span></td><td>x116.9Sx</td></tr>
+<tr><td>132</td><td>57.3DVt <span class="g g-Fur">Fur</span></td><td>x175.4Sx</td></tr>
+<tr><td>133</td><td>146.7DVt <span class="g g-Fur">Fur</span></td><td>x263.1Sx</td></tr>
+<tr><td>134</td><td>375.6DVt <span class="g g-Fur">Fur</span></td><td>x394.7Sx</td></tr>
+<tr><td>135</td><td>961.4DVt <span class="g g-Fur">Fur</span></td><td>x592Sx</td></tr>
+<tr><td>136</td><td>2.46TVt <span class="g g-Fur">Fur</span></td><td>x888Sx</td></tr>
+<tr><td>137</td><td>6.3TVt <span class="g g-Fur">Fur</span></td><td>x1.33Sp</td></tr>
+<tr><td>138</td><td>16.13TVt <span class="g g-Fur">Fur</span></td><td>x2Sp</td></tr>
+<tr><td>139</td><td>41.29TVt <span class="g g-Fur">Fur</span></td><td>x3Sp</td></tr>
+<tr><td>140</td><td>105.7TVt <span class="g g-Fur">Fur</span></td><td>x4.5Sp</td></tr>
+<tr><td>141</td><td>270.6TVt <span class="g g-Fur">Fur</span></td><td>x6.74Sp</td></tr>
+<tr><td>142</td><td>692.8TVt <span class="g g-Fur">Fur</span></td><td>x10.11Sp</td></tr>
+<tr><td>143</td><td>1.77QdVt <span class="g g-Fur">Fur</span></td><td>x15.17Sp</td></tr>
+<tr><td>144</td><td>4.54QdVt <span class="g g-Fur">Fur</span></td><td>x22.76Sp</td></tr>
+<tr><td>145</td><td>11.62QdVt <span class="g g-Fur">Fur</span></td><td>x34.14Sp</td></tr>
+<tr><td>146</td><td>29.75QdVt <span class="g g-Fur">Fur</span></td><td>x51.21Sp</td></tr>
+<tr><td>147</td><td>76.17QdVt <span class="g g-Fur">Fur</span></td><td>x76.81Sp</td></tr>
+<tr><td>148</td><td>195QdVt <span class="g g-Fur">Fur</span></td><td>x115.2Sp</td></tr>
+<tr><td>149</td><td>499.2QdVt <span class="g g-Fur">Fur</span></td><td>x172.8Sp</td></tr>
+<tr><td>150</td><td>1.28QnVt <span class="g g-Fur">Fur</span></td><td>x259.2Sp</td></tr>
+<tr><td>151</td><td>3.27QnVt <span class="g g-Fur">Fur</span></td><td>x388.8Sp</td></tr>
+<tr><td>152</td><td>8.38QnVt <span class="g g-Fur">Fur</span></td><td>x583.3Sp</td></tr>
+<tr><td>153</td><td>21.44QnVt <span class="g g-Fur">Fur</span></td><td>x874.9Sp</td></tr>
+<tr><td>154</td><td>54.89QnVt <span class="g g-Fur">Fur</span></td><td>x1.31Oc</td></tr>
+<tr><td>155</td><td>140.5QnVt <span class="g g-Fur">Fur</span></td><td>x1.97Oc</td></tr>
+<tr><td>156</td><td>359.7QnVt <span class="g g-Fur">Fur</span></td><td>x2.95Oc</td></tr>
+<tr><td>157</td><td>920.8QnVt <span class="g g-Fur">Fur</span></td><td>x4.43Oc</td></tr>
+<tr><td>158</td><td>2.36SxVt <span class="g g-Fur">Fur</span></td><td>x6.64Oc</td></tr>
+<tr><td>159</td><td>6.03SxVt <span class="g g-Fur">Fur</span></td><td>x9.97Oc</td></tr>
+<tr><td>160</td><td>15.45SxVt <span class="g g-Fur">Fur</span></td><td>x14.95Oc</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-furmulti2">Fur Multi II</h3>
+<p>Boosts <span class="g g-Fur">Fur</span> · 2 levels, up to 130 at <a href="./yeti-cave.html">Yeti 1040</a> · x1 → x77.96Sx · [+2 Levels every Boss] · Total cost: 82.39SxVt <span class="g g-Fur">Fur</span> · Unlocked at: <a href="./yeti-cave.html">Yeti 400</a></p><details data-pagefind-ignore><summary>Levels (130)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>21Oc <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>55.44Oc <span class="g g-Fur">Fur</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>146.4Oc <span class="g g-Fur">Fur</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>386.4Oc <span class="g g-Fur">Fur</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>1.02No <span class="g g-Fur">Fur</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>2.69No <span class="g g-Fur">Fur</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>7.11No <span class="g g-Fur">Fur</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>18.77No <span class="g g-Fur">Fur</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>49.55No <span class="g g-Fur">Fur</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>130.8No <span class="g g-Fur">Fur</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>345.3No <span class="g g-Fur">Fur</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>911.7No <span class="g g-Fur">Fur</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>2.41Dc <span class="g g-Fur">Fur</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>6.35Dc <span class="g g-Fur">Fur</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>16.78Dc <span class="g g-Fur">Fur</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>44.29Dc <span class="g g-Fur">Fur</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>116.9Dc <span class="g g-Fur">Fur</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>308.7Dc <span class="g g-Fur">Fur</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>814.9Dc <span class="g g-Fur">Fur</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>2.15UDc <span class="g g-Fur">Fur</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>5.68UDc <span class="g g-Fur">Fur</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>14.99UDc <span class="g g-Fur">Fur</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>39.58UDc <span class="g g-Fur">Fur</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>104.5UDc <span class="g g-Fur">Fur</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>275.9UDc <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>728.3UDc <span class="g g-Fur">Fur</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>1.92DDc <span class="g g-Fur">Fur</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>5.08DDc <span class="g g-Fur">Fur</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>13.4DDc <span class="g g-Fur">Fur</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>35.38DDc <span class="g g-Fur">Fur</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>93.4DDc <span class="g g-Fur">Fur</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>246.6DDc <span class="g g-Fur">Fur</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>650.9DDc <span class="g g-Fur">Fur</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>1.72TDc <span class="g g-Fur">Fur</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>4.54TDc <span class="g g-Fur">Fur</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>11.98TDc <span class="g g-Fur">Fur</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>31.62TDc <span class="g g-Fur">Fur</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>83.48TDc <span class="g g-Fur">Fur</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>220.4TDc <span class="g g-Fur">Fur</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>581.8TDc <span class="g g-Fur">Fur</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>1.54QdDc <span class="g g-Fur">Fur</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>4.05QdDc <span class="g g-Fur">Fur</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>10.7QdDc <span class="g g-Fur">Fur</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>28.26QdDc <span class="g g-Fur">Fur</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>74.61QdDc <span class="g g-Fur">Fur</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>197QdDc <span class="g g-Fur">Fur</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>520QdDc <span class="g g-Fur">Fur</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>1.37QnDc <span class="g g-Fur">Fur</span></td><td>x283.4M</td></tr>
+<tr><td>49</td><td>3.62QnDc <span class="g g-Fur">Fur</span></td><td>x425.1M</td></tr>
+<tr><td>50</td><td>9.57QnDc <span class="g g-Fur">Fur</span></td><td>x637.6M</td></tr>
+<tr><td>51</td><td>25.26QnDc <span class="g g-Fur">Fur</span></td><td>x956.4M</td></tr>
+<tr><td>52</td><td>66.68QnDc <span class="g g-Fur">Fur</span></td><td>x1.43B</td></tr>
+<tr><td>53</td><td>176QnDc <span class="g g-Fur">Fur</span></td><td>x2.15B</td></tr>
+<tr><td>54</td><td>464.8QnDc <span class="g g-Fur">Fur</span></td><td>x3.23B</td></tr>
+<tr><td>55</td><td>1.23SxDc <span class="g g-Fur">Fur</span></td><td>x4.84B</td></tr>
+<tr><td>56</td><td>3.24SxDc <span class="g g-Fur">Fur</span></td><td>x7.26B</td></tr>
+<tr><td>57</td><td>8.55SxDc <span class="g g-Fur">Fur</span></td><td>x10.89B</td></tr>
+<tr><td>58</td><td>22.58SxDc <span class="g g-Fur">Fur</span></td><td>x16.34B</td></tr>
+<tr><td>59</td><td>59.6SxDc <span class="g g-Fur">Fur</span></td><td>x24.51B</td></tr>
+<tr><td>60</td><td>157.3SxDc <span class="g g-Fur">Fur</span></td><td>x36.77B</td></tr>
+<tr><td>61</td><td>415.4SxDc <span class="g g-Fur">Fur</span></td><td>x55.15B</td></tr>
+<tr><td>62</td><td>1.1SpDc <span class="g g-Fur">Fur</span></td><td>x82.73B</td></tr>
+<tr><td>63</td><td>2.9SpDc <span class="g g-Fur">Fur</span></td><td>x124.1B</td></tr>
+<tr><td>64</td><td>7.64SpDc <span class="g g-Fur">Fur</span></td><td>x186.1B</td></tr>
+<tr><td>65</td><td>20.18SpDc <span class="g g-Fur">Fur</span></td><td>x279.2B</td></tr>
+<tr><td>66</td><td>53.27SpDc <span class="g g-Fur">Fur</span></td><td>x418.8B</td></tr>
+<tr><td>67</td><td>140.6SpDc <span class="g g-Fur">Fur</span></td><td>x628.2B</td></tr>
+<tr><td>68</td><td>371.3SpDc <span class="g g-Fur">Fur</span></td><td>x942.3B</td></tr>
+<tr><td>69</td><td>980.1SpDc <span class="g g-Fur">Fur</span></td><td>x1.41T</td></tr>
+<tr><td>70</td><td>2.59OcDc <span class="g g-Fur">Fur</span></td><td>x2.12T</td></tr>
+<tr><td>71</td><td>6.83OcDc <span class="g g-Fur">Fur</span></td><td>x3.18T</td></tr>
+<tr><td>72</td><td>18.03OcDc <span class="g g-Fur">Fur</span></td><td>x4.77T</td></tr>
+<tr><td>73</td><td>47.61OcDc <span class="g g-Fur">Fur</span></td><td>x7.16T</td></tr>
+<tr><td>74</td><td>125.7OcDc <span class="g g-Fur">Fur</span></td><td>x10.73T</td></tr>
+<tr><td>75</td><td>331.8OcDc <span class="g g-Fur">Fur</span></td><td>x16.1T</td></tr>
+<tr><td>76</td><td>876OcDc <span class="g g-Fur">Fur</span></td><td>x24.15T</td></tr>
+<tr><td>77</td><td>2.31NoDc <span class="g g-Fur">Fur</span></td><td>x36.23T</td></tr>
+<tr><td>78</td><td>6.11NoDc <span class="g g-Fur">Fur</span></td><td>x54.34T</td></tr>
+<tr><td>79</td><td>16.12NoDc <span class="g g-Fur">Fur</span></td><td>x81.51T</td></tr>
+<tr><td>80</td><td>42.55NoDc <span class="g g-Fur">Fur</span></td><td>x122.3T</td></tr>
+<tr><td>81</td><td>112.3NoDc <span class="g g-Fur">Fur</span></td><td>x183.4T</td></tr>
+<tr><td>82</td><td>296.6NoDc <span class="g g-Fur">Fur</span></td><td>x275.1T</td></tr>
+<tr><td>83</td><td>783NoDc <span class="g g-Fur">Fur</span></td><td>x412.6T</td></tr>
+<tr><td>84</td><td>2.07Vt <span class="g g-Fur">Fur</span></td><td>x619T</td></tr>
+<tr><td>85</td><td>5.46Vt <span class="g g-Fur">Fur</span></td><td>x928.4T</td></tr>
+<tr><td>86</td><td>14.41Vt <span class="g g-Fur">Fur</span></td><td>x1.39Qd</td></tr>
+<tr><td>87</td><td>38.03Vt <span class="g g-Fur">Fur</span></td><td>x2.09Qd</td></tr>
+<tr><td>88</td><td>100.4Vt <span class="g g-Fur">Fur</span></td><td>x3.13Qd</td></tr>
+<tr><td>89</td><td>265.1Vt <span class="g g-Fur">Fur</span></td><td>x4.7Qd</td></tr>
+<tr><td>90</td><td>699.8Vt <span class="g g-Fur">Fur</span></td><td>x7.05Qd</td></tr>
+<tr><td>91</td><td>1.85UVt <span class="g g-Fur">Fur</span></td><td>x10.58Qd</td></tr>
+<tr><td>92</td><td>4.88UVt <span class="g g-Fur">Fur</span></td><td>x15.86Qd</td></tr>
+<tr><td>93</td><td>12.88UVt <span class="g g-Fur">Fur</span></td><td>x23.8Qd</td></tr>
+<tr><td>94</td><td>33.99UVt <span class="g g-Fur">Fur</span></td><td>x35.69Qd</td></tr>
+<tr><td>95</td><td>89.74UVt <span class="g g-Fur">Fur</span></td><td>x53.54Qd</td></tr>
+<tr><td>96</td><td>236.9UVt <span class="g g-Fur">Fur</span></td><td>x80.31Qd</td></tr>
+<tr><td>97</td><td>625.5UVt <span class="g g-Fur">Fur</span></td><td>x120.5Qd</td></tr>
+<tr><td>98</td><td>1.65DVt <span class="g g-Fur">Fur</span></td><td>x180.7Qd</td></tr>
+<tr><td>99</td><td>4.36DVt <span class="g g-Fur">Fur</span></td><td>x271Qd</td></tr>
+<tr><td>100</td><td>11.51DVt <span class="g g-Fur">Fur</span></td><td>x406.6Qd</td></tr>
+<tr><td>101</td><td>30.38DVt <span class="g g-Fur">Fur</span></td><td>x609.8Qd</td></tr>
+<tr><td>102</td><td>80.21DVt <span class="g g-Fur">Fur</span></td><td>x914.8Qd</td></tr>
+<tr><td>103</td><td>211.7DVt <span class="g g-Fur">Fur</span></td><td>x1.37Qn</td></tr>
+<tr><td>104</td><td>559DVt <span class="g g-Fur">Fur</span></td><td>x2.06Qn</td></tr>
+<tr><td>105</td><td>1.48TVt <span class="g g-Fur">Fur</span></td><td>x3.09Qn</td></tr>
+<tr><td>106</td><td>3.9TVt <span class="g g-Fur">Fur</span></td><td>x4.63Qn</td></tr>
+<tr><td>107</td><td>10.29TVt <span class="g g-Fur">Fur</span></td><td>x6.95Qn</td></tr>
+<tr><td>108</td><td>27.15TVt <span class="g g-Fur">Fur</span></td><td>x10.42Qn</td></tr>
+<tr><td>109</td><td>71.69TVt <span class="g g-Fur">Fur</span></td><td>x15.63Qn</td></tr>
+<tr><td>110</td><td>189.3TVt <span class="g g-Fur">Fur</span></td><td>x23.44Qn</td></tr>
+<tr><td>111</td><td>499.6TVt <span class="g g-Fur">Fur</span></td><td>x35.17Qn</td></tr>
+<tr><td>112</td><td>1.32QdVt <span class="g g-Fur">Fur</span></td><td>x52.75Qn</td></tr>
+<tr><td>113</td><td>3.48QdVt <span class="g g-Fur">Fur</span></td><td>x79.12Qn</td></tr>
+<tr><td>114</td><td>9.19QdVt <span class="g g-Fur">Fur</span></td><td>x118.7Qn</td></tr>
+<tr><td>115</td><td>24.27QdVt <span class="g g-Fur">Fur</span></td><td>x178Qn</td></tr>
+<tr><td>116</td><td>64.07QdVt <span class="g g-Fur">Fur</span></td><td>x267Qn</td></tr>
+<tr><td>117</td><td>169.2QdVt <span class="g g-Fur">Fur</span></td><td>x400.6Qn</td></tr>
+<tr><td>118</td><td>446.6QdVt <span class="g g-Fur">Fur</span></td><td>x600.9Qn</td></tr>
+<tr><td>119</td><td>1.18QnVt <span class="g g-Fur">Fur</span></td><td>x901.3Qn</td></tr>
+<tr><td>120</td><td>3.11QnVt <span class="g g-Fur">Fur</span></td><td>x1.35Sx</td></tr>
+<tr><td>121</td><td>8.22QnVt <span class="g g-Fur">Fur</span></td><td>x2.03Sx</td></tr>
+<tr><td>122</td><td>21.69QnVt <span class="g g-Fur">Fur</span></td><td>x3.04Sx</td></tr>
+<tr><td>123</td><td>57.27QnVt <span class="g g-Fur">Fur</span></td><td>x4.56Sx</td></tr>
+<tr><td>124</td><td>151.2QnVt <span class="g g-Fur">Fur</span></td><td>x6.84Sx</td></tr>
+<tr><td>125</td><td>399.1QnVt <span class="g g-Fur">Fur</span></td><td>x10.27Sx</td></tr>
+<tr><td>126</td><td>1.05SxVt <span class="g g-Fur">Fur</span></td><td>x15.4Sx</td></tr>
+<tr><td>127</td><td>2.78SxVt <span class="g g-Fur">Fur</span></td><td>x23.1Sx</td></tr>
+<tr><td>128</td><td>7.34SxVt <span class="g g-Fur">Fur</span></td><td>x34.65Sx</td></tr>
+<tr><td>129</td><td>19.39SxVt <span class="g g-Fur">Fur</span></td><td>x51.97Sx</td></tr>
+<tr><td>130</td><td>51.18SxVt <span class="g g-Fur">Fur</span></td><td>x77.96Sx</td></tr>
+</table>
+</details>
+<h3 id="furupgrades-furice">Ice Multi</h3>
+<p>Boosts <span class="g g-Ice">Ice</span> · 1 level, up to 25 at <a href="./yeti-cave.html">Yeti 740</a> · x1 → x25.25k · [+1 Level every Boss] · Total cost: 3.1SpDc <span class="g g-Fur">Fur</span> · Unlocked at: <a href="./yeti-cave.html">Yeti 500</a></p><details data-pagefind-ignore><summary>Levels (25)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>16DDc <span class="g g-Fur">Fur</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>62.24DDc <span class="g g-Fur">Fur</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>242.1DDc <span class="g g-Fur">Fur</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>941.8DDc <span class="g g-Fur">Fur</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>3.66TDc <span class="g g-Fur">Fur</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>14.25TDc <span class="g g-Fur">Fur</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>55.44TDc <span class="g g-Fur">Fur</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>215.7TDc <span class="g g-Fur">Fur</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>838.9TDc <span class="g g-Fur">Fur</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>3.26QdDc <span class="g g-Fur">Fur</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>12.69QdDc <span class="g g-Fur">Fur</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>49.38QdDc <span class="g g-Fur">Fur</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>192.1QdDc <span class="g g-Fur">Fur</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>747.2QdDc <span class="g g-Fur">Fur</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>2.91QnDc <span class="g g-Fur">Fur</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>11.31QnDc <span class="g g-Fur">Fur</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>43.99QnDc <span class="g g-Fur">Fur</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>171.1QnDc <span class="g g-Fur">Fur</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>665.6QnDc <span class="g g-Fur">Fur</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>2.59SxDc <span class="g g-Fur">Fur</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>10.07SxDc <span class="g g-Fur">Fur</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>39.18SxDc <span class="g g-Fur">Fur</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>152.4SxDc <span class="g g-Fur">Fur</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>592.9SxDc <span class="g g-Fur">Fur</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>2.31SpDc <span class="g g-Fur">Fur</span></td><td>x25.25k</td></tr>
+</table>
+</details>
+</section>
+<section data-pagefind-ignore class="see-also">
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="./fur-tree.html">Fur Tree</a></li>
+<li><a href="./fur-rune.html">Fur Rune</a></li>
+<li><a href="./snow-rolling.html">Snowball Rolling</a></li>
+<li><a href="./auras.html">Auras</a></li>
+</ul>
+</section>
+    </main>
+
+    <footer>
+        <nav class="footer-links" aria-label="Community links">
+            <a href="https://discord.gg/XBvBhQdjx7" target="_blank" rel="noopener noreferrer" title="Join the Discord">
+                <img src="../assets/discord.png" alt="" width="24" height="18">Discord
+            </a>
+            <a href="https://www.roblox.com/communities/142244669/OG-Incrementals" target="_blank" rel="noopener noreferrer" title="Join the Roblox group">
+                <img src="../assets/og.png" alt="" width="18" height="18">Roblox group
+            </a>
+            <a href="https://www.roblox.com/games/94712605292020/TNT-Incremental-2" target="_blank" rel="noopener noreferrer" title="Play TNT Incremental 2 on Roblox">
+                <img src="../assets/roblox.svg" alt="" width="18" height="18">Play TNT Incremental 2
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

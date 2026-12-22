@@ -270,7 +270,12 @@
 (() => {
     const centre = () => document.querySelectorAll('.tree-wrap').forEach((el) => {
         if (el.scrollWidth > el.clientWidth && el.scrollLeft === 0) {
-            el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+            // The Star Tree is lopsided, so centre it on its first perk instead
+            const start = el.querySelector('#tree-StarMulti');
+            const box = start && start.getBoundingClientRect();
+            el.scrollLeft = box
+                ? box.left + box.width / 2 - el.getBoundingClientRect().left - el.clientWidth / 2
+                : (el.scrollWidth - el.clientWidth) / 2;
         }
     });
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', centre);

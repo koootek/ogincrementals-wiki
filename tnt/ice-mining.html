@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ice Mining - TNT Incremental 2">
+    <title>Ice Mining - TNT Incremental 2</title>
+    <link rel="icon" href="../assets/og.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./gradients.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html">
+            <img src="../assets/og.png" alt="" width="40" height="40">
+            <h2>OG Incrementals Wiki</h2>
+        </a>
+    </header>
+
+    <main class="article" data-pagefind-body data-pagefind-filter="Area:Dimension 4">
+<nav class="breadcrumb" data-pagefind-ignore><a href="../tnt.html">TNT Incremental 2</a> / <a href="./dimension-4.html">Dimension 4</a> / <span>Ice Mining</span></nav>
+<h1>Ice Mining</h1>
+<p class="updated" data-pagefind-ignore>Last updated: <time datetime="2026-12-23">23 Dec 2026</time></p>
+<aside class="infobox" data-pagefind-ignore>
+<h3>Ice Mining</h3>
+<table>
+<tr><td><b>Type</b></td><td>Feature</td></tr>
+<tr><td><b>Unlocked at</b></td><td><a href="./tiers.html">Tier 21</a></td></tr>
+<tr><td><b>Currency</b></td><td><span class="g g-Ice">Ice</span></td></tr>
+<tr><td><b>Ice Picks</b></td><td>5</td></tr>
+<tr><td><b>Upgrades</b></td><td>11</td></tr>
+<tr><td><b>Kept from</b></td><td><a href="./tiers.html">Tier 23</a></td></tr>
+</table>
+</aside><p class="lead">Ice Mining is the first feature of <a href="./dimension-4.html">Dimension 4</a>. Break ice crystals with your ice pick to earn <span class="g g-Ice">Ice</span>. It unlocks at <a href="./tiers.html">Tier 21</a>.</p>
+<nav class="toc" data-pagefind-ignore>
+<h3>Contents</h3>
+<ol>
+<li><a href="#how">How it works</a></li>
+<li><a href="#crystals">Crystals</a></li>
+<li><a href="#mutations">Mutations</a></li>
+<li><a href="#ice-picks">Ice Picks</a></li>
+<li><a href="#upgrades">Ice Upgrades</a></li>
+<li><a href="#gamepasses">Gamepasses</a></li>
+</ol>
+</nav>
+<section>
+<h2 id="how">How it works</h2>
+<ul>
+<li>Walk up to a crystal on the ice field and your ice pick swings at it.</li>
+<li>A new crystal appears every 2.5 seconds and up to 8 can stand on the field. <span class="g g-IceSpawnSpeed">Crystal Spawn Speed</span> makes them appear faster, down to every 0.2 seconds, and <span class="g g-IceCrystalLimit">Crystal Limit</span> raises how many fit.</li>
+<li>You swing every 0.6 seconds. <span class="g g-IceSwingSpeed">Ice Swing Speed</span> shortens that, down to 0.25 seconds.</li>
+<li><a href="./deep-freeze.html">Deep Freeze</a> makes crystals tougher, but never beyond your <span class="g g-IceDamage">Ice Damage</span>: a crystal never takes more swings than it takes a new player.</li>
+<li>Broken crystals can also drop <span class="g g-Dice">Dice</span> for <a href="./auras.html">Auras</a>.</li>
+</ul>
+</section><section>
+<h2 id="crystals">Crystals</h2>
+<p>Health and Ice are before boosts.</p><table>
+<tr><th>Crystal</th><th>Chance</th><th>Health</th><th><span class="g g-Ice">Ice</span></th><th><span class="g g-Dice">Dice</span> chance</th></tr>
+<tr><td>Small Crystal</td><td>65%</td><td>3</td><td>2</td><td>1.5%</td></tr>
+<tr><td>Medium Crystal</td><td>28%</td><td>12</td><td>10</td><td>4%</td></tr>
+<tr><td>Large Crystal</td><td>7%</td><td>45</td><td>50</td><td>10%</td></tr>
+</table>
+</section><section>
+<h2 id="mutations">Mutations</h2>
+<p>Every crystal has a chance to appear mutated, which multiplies its <span class="g g-Ice">Ice</span>. <span class="g g-IceMutationLuck">Mutation Luck</span> makes all mutations more likely.</p><table>
+<tr><th>Mutation</th><th>Base chance</th><th><span class="g g-Ice">Ice</span></th></tr>
+<tr><td><span class="g g-rar-Rare">Frosted</span></td><td>10.439%</td><td>x3</td></tr>
+<tr><td><span class="g g-rar-Epic">Glacial</span></td><td>2.175%</td><td>x10</td></tr>
+<tr><td><span class="g g-rar-Legendary">Aurora</span></td><td>0.348%</td><td>x40</td></tr>
+<tr><td><span class="g g-rar-Mythic">Prismatic</span></td><td>0.043%</td><td>x250</td></tr>
+</table>
+</section><section>
+<h2 id="ice-picks">Ice Picks</h2>
+<p>Ice Picks are bought in order with <span class="g g-Ice">Ice</span> at the ice pick shop. <a href="./deep-freeze.html">Deep Freeze</a> does not reset them.</p><table>
+<tr><th>Ice Pick</th><th>Price</th><th><span class="g g-IceDamage">Ice Damage</span></th><th><span class="g g-IceSwingSpeed">Ice Swing Speed</span></th></tr>
+<tr><td>Wooden Ice Pick</td><td>Free</td><td>x1</td><td>x1</td></tr>
+<tr><td>Iron Ice Pick</td><td>150 <span class="g g-Ice">Ice</span></td><td>x3</td><td>x1.05</td></tr>
+<tr><td>Frost Ice Pick</td><td>10M <span class="g g-Ice">Ice</span></td><td>x12</td><td>x1.1</td></tr>
+<tr><td>Glacier Ice Pick</td><td>6Qn <span class="g g-Ice">Ice</span></td><td>x60</td><td>x1.15</td></tr>
+<tr><td>Aurora Ice Pick</td><td>5UDc <span class="g g-Ice">Ice</span></td><td>x400</td><td>x1.2</td></tr>
+</table>
+</section><section>
+<h2 id="upgrades">Ice Upgrades</h2>
+<ul>
+<li>Currency: <span class="g g-Ice">Ice</span></li>
+<li>Unlocked at: <a href="./tiers.html">Tier 21</a></li>
+<li>Automated at: <a href="./tiers.html">Tier 23</a></li>
+<li>Reset by: <a href="./deep-freeze.html">Deep Freeze</a> (the Explosion Multi upgrade is kept)</li>
+</ul>
+<table>
+<tr><th>Upgrade</th><th>Boosts</th><th>Max level</th><th>First cost</th><th>Boost at max</th></tr>
+<tr><td><a href="#iceupgrades-icemulti">Ice Multi</a></td><td><span class="g g-Ice">Ice</span></td><td>8 → 48</td><td>10 <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+<tr><td><a href="#iceupgrades-icedamage">Ice Damage</a></td><td><span class="g g-IceDamage">Ice Damage</span></td><td>5 → 120</td><td>15 <span class="g g-Ice">Ice</span></td><td>x19.22M</td></tr>
+<tr><td><a href="#iceupgrades-iceswingspeed">Swing Speed</a></td><td><span class="g g-IceSwingSpeed">Ice Swing Speed</span></td><td>5 → 20</td><td>50 <span class="g g-Ice">Ice</span></td><td>x2</td></tr>
+<tr><td><a href="#iceupgrades-iceexplosions">Explosion Multi</a></td><td><span class="g g-Explosions">Explosions</span></td><td>2 → 48</td><td>100 <span class="g g-Ice">Ice</span></td><td>x281.5T</td></tr>
+<tr><td><a href="#iceupgrades-icespawnspeed">Crystal Spawn Speed</a></td><td><span class="g g-IceSpawnSpeed">Crystal Spawn Speed</span></td><td>6 → 30</td><td>1.8M <span class="g g-Ice">Ice</span></td><td>x4</td></tr>
+<tr><td><a href="#iceupgrades-icemutationluck">Mutation Luck</a></td><td><span class="g g-IceMutationLuck">Mutation Luck</span></td><td>5 → 25</td><td>1.1T <span class="g g-Ice">Ice</span></td><td>x3.5</td></tr>
+<tr><td><a href="#iceupgrades-icemulti2">Ice Multi 2</a></td><td><span class="g g-Ice">Ice</span></td><td>8 → 48</td><td>22Qn <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+<tr><td><a href="#iceupgrades-icecrystallimit">More Crystals</a></td><td><span class="g g-IceCrystalLimit">Crystal Limit</span></td><td>2 → 10</td><td>1.3Oc <span class="g g-Ice">Ice</span></td><td>+10</td></tr>
+<tr><td><a href="#iceupgrades-iceblocks">Block Multi</a></td><td><span class="g g-Blocks">Blocks</span></td><td>1 → 24</td><td>100k <span class="g g-Ice">Ice</span></td><td>x211.8</td></tr>
+<tr><td><a href="#iceupgrades-icemulti3">Ice Multi 3</a></td><td><span class="g g-Ice">Ice</span></td><td>8 → 48</td><td>26UDc <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+<tr><td><a href="#iceupgrades-icemulti4">Ice Multi 4</a></td><td><span class="g g-Ice">Ice</span></td><td>8 → 48</td><td>1.3SpDc <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+</table>
+<h3 id="iceupgrades-icemulti">Ice Multi</h3>
+<p>Boosts <span class="g g-Ice">Ice</span> · 8 levels, up to 48 at <a href="./deep-freeze.html#deep-freeze-5">Deep Freeze 5</a> · x1 → x283.4M · [+8 Levels every Deep Freeze] · Total cost: 4.8Qn <span class="g g-Ice">Ice</span></p><details data-pagefind-ignore><summary>Levels (48)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>10 <span class="g g-Ice">Ice</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>23 <span class="g g-Ice">Ice</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>55 <span class="g g-Ice">Ice</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>129 <span class="g g-Ice">Ice</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>304 <span class="g g-Ice">Ice</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>716 <span class="g g-Ice">Ice</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>1.68k <span class="g g-Ice">Ice</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>3.96k <span class="g g-Ice">Ice</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>9.3k <span class="g g-Ice">Ice</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>21.86k <span class="g g-Ice">Ice</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>51.37k <span class="g g-Ice">Ice</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>120.7k <span class="g g-Ice">Ice</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>283.7k <span class="g g-Ice">Ice</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>666.6k <span class="g g-Ice">Ice</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>1.57M <span class="g g-Ice">Ice</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>3.68M <span class="g g-Ice">Ice</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>8.65M <span class="g g-Ice">Ice</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>20.33M <span class="g g-Ice">Ice</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>47.78M <span class="g g-Ice">Ice</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>112.3M <span class="g g-Ice">Ice</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>263.9M <span class="g g-Ice">Ice</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>620M <span class="g g-Ice">Ice</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>1.46B <span class="g g-Ice">Ice</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>3.42B <span class="g g-Ice">Ice</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>8.05B <span class="g g-Ice">Ice</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>18.91B <span class="g g-Ice">Ice</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>44.44B <span class="g g-Ice">Ice</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>104.4B <span class="g g-Ice">Ice</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>245.4B <span class="g g-Ice">Ice</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>576.7B <span class="g g-Ice">Ice</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>1.36T <span class="g g-Ice">Ice</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>3.18T <span class="g g-Ice">Ice</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>7.48T <span class="g g-Ice">Ice</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>17.59T <span class="g g-Ice">Ice</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>41.33T <span class="g g-Ice">Ice</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>97.13T <span class="g g-Ice">Ice</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>228.3T <span class="g g-Ice">Ice</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>536.4T <span class="g g-Ice">Ice</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>1.26Qd <span class="g g-Ice">Ice</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>2.96Qd <span class="g g-Ice">Ice</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>6.96Qd <span class="g g-Ice">Ice</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>16.36Qd <span class="g g-Ice">Ice</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>38.45Qd <span class="g g-Ice">Ice</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>90.35Qd <span class="g g-Ice">Ice</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>212.3Qd <span class="g g-Ice">Ice</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>498.9Qd <span class="g g-Ice">Ice</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>1.17Qn <span class="g g-Ice">Ice</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>2.76Qn <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-icedamage">Ice Damage</h3>
+<p>Boosts <span class="g g-IceDamage">Ice Damage</span> · 5 levels, up to 120 at <a href="./deep-freeze.html#deep-freeze-23">Deep Freeze 23</a> · x1 → x19.22M · [+5 Levels every Deep Freeze] · Total cost: 2.12QnVt <span class="g g-Ice">Ice</span></p><details data-pagefind-ignore><summary>Levels (120)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15 <span class="g g-Ice">Ice</span></td><td>x1.15</td></tr>
+<tr><td>2</td><td>66 <span class="g g-Ice">Ice</span></td><td>x1.32</td></tr>
+<tr><td>3</td><td>295 <span class="g g-Ice">Ice</span></td><td>x1.52</td></tr>
+<tr><td>4</td><td>1.31k <span class="g g-Ice">Ice</span></td><td>x1.75</td></tr>
+<tr><td>5</td><td>5.83k <span class="g g-Ice">Ice</span></td><td>x2.01</td></tr>
+<tr><td>6</td><td>25.88k <span class="g g-Ice">Ice</span></td><td>x2.31</td></tr>
+<tr><td>7</td><td>114.9k <span class="g g-Ice">Ice</span></td><td>x2.66</td></tr>
+<tr><td>8</td><td>510.2k <span class="g g-Ice">Ice</span></td><td>x3.06</td></tr>
+<tr><td>9</td><td>2.27M <span class="g g-Ice">Ice</span></td><td>x3.52</td></tr>
+<tr><td>10</td><td>10.06M <span class="g g-Ice">Ice</span></td><td>x4.05</td></tr>
+<tr><td>11</td><td>44.66M <span class="g g-Ice">Ice</span></td><td>x4.65</td></tr>
+<tr><td>12</td><td>198.3M <span class="g g-Ice">Ice</span></td><td>x5.35</td></tr>
+<tr><td>13</td><td>880.4M <span class="g g-Ice">Ice</span></td><td>x6.15</td></tr>
+<tr><td>14</td><td>3.91B <span class="g g-Ice">Ice</span></td><td>x7.08</td></tr>
+<tr><td>15</td><td>17.36B <span class="g g-Ice">Ice</span></td><td>x8.14</td></tr>
+<tr><td>16</td><td>77.06B <span class="g g-Ice">Ice</span></td><td>x9.36</td></tr>
+<tr><td>17</td><td>342.2B <span class="g g-Ice">Ice</span></td><td>x10.76</td></tr>
+<tr><td>18</td><td>1.52T <span class="g g-Ice">Ice</span></td><td>x12.38</td></tr>
+<tr><td>19</td><td>6.75T <span class="g g-Ice">Ice</span></td><td>x14.23</td></tr>
+<tr><td>20</td><td>29.95T <span class="g g-Ice">Ice</span></td><td>x16.37</td></tr>
+<tr><td>21</td><td>133T <span class="g g-Ice">Ice</span></td><td>x18.82</td></tr>
+<tr><td>22</td><td>590.4T <span class="g g-Ice">Ice</span></td><td>x21.64</td></tr>
+<tr><td>23</td><td>2.62Qd <span class="g g-Ice">Ice</span></td><td>x24.89</td></tr>
+<tr><td>24</td><td>11.64Qd <span class="g g-Ice">Ice</span></td><td>x28.63</td></tr>
+<tr><td>25</td><td>51.68Qd <span class="g g-Ice">Ice</span></td><td>x32.92</td></tr>
+<tr><td>26</td><td>229.4Qd <span class="g g-Ice">Ice</span></td><td>x37.86</td></tr>
+<tr><td>27</td><td>1.02Qn <span class="g g-Ice">Ice</span></td><td>x43.54</td></tr>
+<tr><td>28</td><td>4.52Qn <span class="g g-Ice">Ice</span></td><td>x50.07</td></tr>
+<tr><td>29</td><td>20.08Qn <span class="g g-Ice">Ice</span></td><td>x57.58</td></tr>
+<tr><td>30</td><td>89.17Qn <span class="g g-Ice">Ice</span></td><td>x66.21</td></tr>
+<tr><td>31</td><td>395.9Qn <span class="g g-Ice">Ice</span></td><td>x76.14</td></tr>
+<tr><td>32</td><td>1.76Sx <span class="g g-Ice">Ice</span></td><td>x87.57</td></tr>
+<tr><td>33</td><td>7.8Sx <span class="g g-Ice">Ice</span></td><td>x100.7</td></tr>
+<tr><td>34</td><td>34.65Sx <span class="g g-Ice">Ice</span></td><td>x115.8</td></tr>
+<tr><td>35</td><td>153.9Sx <span class="g g-Ice">Ice</span></td><td>x133.2</td></tr>
+<tr><td>36</td><td>683.1Sx <span class="g g-Ice">Ice</span></td><td>x153.2</td></tr>
+<tr><td>37</td><td>3.03Sp <span class="g g-Ice">Ice</span></td><td>x176.1</td></tr>
+<tr><td>38</td><td>13.47Sp <span class="g g-Ice">Ice</span></td><td>x202.5</td></tr>
+<tr><td>39</td><td>59.79Sp <span class="g g-Ice">Ice</span></td><td>x232.9</td></tr>
+<tr><td>40</td><td>265.5Sp <span class="g g-Ice">Ice</span></td><td>x267.9</td></tr>
+<tr><td>41</td><td>1.18Oc <span class="g g-Ice">Ice</span></td><td>x308</td></tr>
+<tr><td>42</td><td>5.23Oc <span class="g g-Ice">Ice</span></td><td>x354.2</td></tr>
+<tr><td>43</td><td>23.24Oc <span class="g g-Ice">Ice</span></td><td>x407.4</td></tr>
+<tr><td>44</td><td>103.2Oc <span class="g g-Ice">Ice</span></td><td>x468.5</td></tr>
+<tr><td>45</td><td>458.1Oc <span class="g g-Ice">Ice</span></td><td>x538.8</td></tr>
+<tr><td>46</td><td>2.03No <span class="g g-Ice">Ice</span></td><td>x619.6</td></tr>
+<tr><td>47</td><td>9.03No <span class="g g-Ice">Ice</span></td><td>x712.5</td></tr>
+<tr><td>48</td><td>40.1No <span class="g g-Ice">Ice</span></td><td>x819.4</td></tr>
+<tr><td>49</td><td>178No <span class="g g-Ice">Ice</span></td><td>x942.3</td></tr>
+<tr><td>50</td><td>790.4No <span class="g g-Ice">Ice</span></td><td>x1.08k</td></tr>
+<tr><td>51</td><td>3.51Dc <span class="g g-Ice">Ice</span></td><td>x1.25k</td></tr>
+<tr><td>52</td><td>15.58Dc <span class="g g-Ice">Ice</span></td><td>x1.43k</td></tr>
+<tr><td>53</td><td>69.18Dc <span class="g g-Ice">Ice</span></td><td>x1.65k</td></tr>
+<tr><td>54</td><td>307.2Dc <span class="g g-Ice">Ice</span></td><td>x1.9k</td></tr>
+<tr><td>55</td><td>1.36UDc <span class="g g-Ice">Ice</span></td><td>x2.18k</td></tr>
+<tr><td>56</td><td>6.06UDc <span class="g g-Ice">Ice</span></td><td>x2.51k</td></tr>
+<tr><td>57</td><td>26.89UDc <span class="g g-Ice">Ice</span></td><td>x2.88k</td></tr>
+<tr><td>58</td><td>119.4UDc <span class="g g-Ice">Ice</span></td><td>x3.31k</td></tr>
+<tr><td>59</td><td>530UDc <span class="g g-Ice">Ice</span></td><td>x3.81k</td></tr>
+<tr><td>60</td><td>2.35DDc <span class="g g-Ice">Ice</span></td><td>x4.38k</td></tr>
+<tr><td>61</td><td>10.45DDc <span class="g g-Ice">Ice</span></td><td>x5.04k</td></tr>
+<tr><td>62</td><td>46.39DDc <span class="g g-Ice">Ice</span></td><td>x5.8k</td></tr>
+<tr><td>63</td><td>206DDc <span class="g g-Ice">Ice</span></td><td>x6.67k</td></tr>
+<tr><td>64</td><td>914.6DDc <span class="g g-Ice">Ice</span></td><td>x7.67k</td></tr>
+<tr><td>65</td><td>4.06TDc <span class="g g-Ice">Ice</span></td><td>x8.82k</td></tr>
+<tr><td>66</td><td>18.03TDc <span class="g g-Ice">Ice</span></td><td>x10.14k</td></tr>
+<tr><td>67</td><td>80.05TDc <span class="g g-Ice">Ice</span></td><td>x11.66k</td></tr>
+<tr><td>68</td><td>355.4TDc <span class="g g-Ice">Ice</span></td><td>x13.41k</td></tr>
+<tr><td>69</td><td>1.58QdDc <span class="g g-Ice">Ice</span></td><td>x15.42k</td></tr>
+<tr><td>70</td><td>7.01QdDc <span class="g g-Ice">Ice</span></td><td>x17.74k</td></tr>
+<tr><td>71</td><td>31.11QdDc <span class="g g-Ice">Ice</span></td><td>x20.4k</td></tr>
+<tr><td>72</td><td>138.1QdDc <span class="g g-Ice">Ice</span></td><td>x23.46k</td></tr>
+<tr><td>73</td><td>613.3QdDc <span class="g g-Ice">Ice</span></td><td>x26.97k</td></tr>
+<tr><td>74</td><td>2.72QnDc <span class="g g-Ice">Ice</span></td><td>x31.02k</td></tr>
+<tr><td>75</td><td>12.09QnDc <span class="g g-Ice">Ice</span></td><td>x35.67k</td></tr>
+<tr><td>76</td><td>53.68QnDc <span class="g g-Ice">Ice</span></td><td>x41.02k</td></tr>
+<tr><td>77</td><td>238.3QnDc <span class="g g-Ice">Ice</span></td><td>x47.18k</td></tr>
+<tr><td>78</td><td>1.06SxDc <span class="g g-Ice">Ice</span></td><td>x54.25k</td></tr>
+<tr><td>79</td><td>4.7SxDc <span class="g g-Ice">Ice</span></td><td>x62.39k</td></tr>
+<tr><td>80</td><td>20.86SxDc <span class="g g-Ice">Ice</span></td><td>x71.75k</td></tr>
+<tr><td>81</td><td>92.63SxDc <span class="g g-Ice">Ice</span></td><td>x82.51k</td></tr>
+<tr><td>82</td><td>411.3SxDc <span class="g g-Ice">Ice</span></td><td>x94.89k</td></tr>
+<tr><td>83</td><td>1.83SpDc <span class="g g-Ice">Ice</span></td><td>x109.1k</td></tr>
+<tr><td>84</td><td>8.11SpDc <span class="g g-Ice">Ice</span></td><td>x125.5k</td></tr>
+<tr><td>85</td><td>36SpDc <span class="g g-Ice">Ice</span></td><td>x144.3k</td></tr>
+<tr><td>86</td><td>159.8SpDc <span class="g g-Ice">Ice</span></td><td>x166k</td></tr>
+<tr><td>87</td><td>709.6SpDc <span class="g g-Ice">Ice</span></td><td>x190.9k</td></tr>
+<tr><td>88</td><td>3.15OcDc <span class="g g-Ice">Ice</span></td><td>x219.5k</td></tr>
+<tr><td>89</td><td>13.99OcDc <span class="g g-Ice">Ice</span></td><td>x252.4k</td></tr>
+<tr><td>90</td><td>62.11OcDc <span class="g g-Ice">Ice</span></td><td>x290.3k</td></tr>
+<tr><td>91</td><td>275.8OcDc <span class="g g-Ice">Ice</span></td><td>x333.8k</td></tr>
+<tr><td>92</td><td>1.22NoDc <span class="g g-Ice">Ice</span></td><td>x383.9k</td></tr>
+<tr><td>93</td><td>5.44NoDc <span class="g g-Ice">Ice</span></td><td>x441.5k</td></tr>
+<tr><td>94</td><td>24.14NoDc <span class="g g-Ice">Ice</span></td><td>x507.7k</td></tr>
+<tr><td>95</td><td>107.2NoDc <span class="g g-Ice">Ice</span></td><td>x583.8k</td></tr>
+<tr><td>96</td><td>475.9NoDc <span class="g g-Ice">Ice</span></td><td>x671.4k</td></tr>
+<tr><td>97</td><td>2.11Vt <span class="g g-Ice">Ice</span></td><td>x772.1k</td></tr>
+<tr><td>98</td><td>9.38Vt <span class="g g-Ice">Ice</span></td><td>x887.9k</td></tr>
+<tr><td>99</td><td>41.65Vt <span class="g g-Ice">Ice</span></td><td>x1.02M</td></tr>
+<tr><td>100</td><td>184.9Vt <span class="g g-Ice">Ice</span></td><td>x1.17M</td></tr>
+<tr><td>101</td><td>821.1Vt <span class="g g-Ice">Ice</span></td><td>x1.35M</td></tr>
+<tr><td>102</td><td>3.65UVt <span class="g g-Ice">Ice</span></td><td>x1.55M</td></tr>
+<tr><td>103</td><td>16.19UVt <span class="g g-Ice">Ice</span></td><td>x1.79M</td></tr>
+<tr><td>104</td><td>71.87UVt <span class="g g-Ice">Ice</span></td><td>x2.05M</td></tr>
+<tr><td>105</td><td>319.1UVt <span class="g g-Ice">Ice</span></td><td>x2.36M</td></tr>
+<tr><td>106</td><td>1.42DVt <span class="g g-Ice">Ice</span></td><td>x2.72M</td></tr>
+<tr><td>107</td><td>6.29DVt <span class="g g-Ice">Ice</span></td><td>x3.12M</td></tr>
+<tr><td>108</td><td>27.93DVt <span class="g g-Ice">Ice</span></td><td>x3.59M</td></tr>
+<tr><td>109</td><td>124DVt <span class="g g-Ice">Ice</span></td><td>x4.13M</td></tr>
+<tr><td>110</td><td>550.6DVt <span class="g g-Ice">Ice</span></td><td>x4.75M</td></tr>
+<tr><td>111</td><td>2.44TVt <span class="g g-Ice">Ice</span></td><td>x5.46M</td></tr>
+<tr><td>112</td><td>10.85TVt <span class="g g-Ice">Ice</span></td><td>x6.28M</td></tr>
+<tr><td>113</td><td>48.19TVt <span class="g g-Ice">Ice</span></td><td>x7.23M</td></tr>
+<tr><td>114</td><td>214TVt <span class="g g-Ice">Ice</span></td><td>x8.31M</td></tr>
+<tr><td>115</td><td>950.1TVt <span class="g g-Ice">Ice</span></td><td>x9.56M</td></tr>
+<tr><td>116</td><td>4.22QdVt <span class="g g-Ice">Ice</span></td><td>x10.99M</td></tr>
+<tr><td>117</td><td>18.73QdVt <span class="g g-Ice">Ice</span></td><td>x12.64M</td></tr>
+<tr><td>118</td><td>83.16QdVt <span class="g g-Ice">Ice</span></td><td>x14.53M</td></tr>
+<tr><td>119</td><td>369.2QdVt <span class="g g-Ice">Ice</span></td><td>x16.71M</td></tr>
+<tr><td>120</td><td>1.64QnVt <span class="g g-Ice">Ice</span></td><td>x19.22M</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-iceswingspeed">Swing Speed</h3>
+<p>Boosts <span class="g g-IceSwingSpeed">Ice Swing Speed</span> · 5 levels, up to 20 at <a href="./deep-freeze.html#deep-freeze-3">Deep Freeze 3</a> · x1 → x2 · [+5 Levels every Deep Freeze] · Total cost: 1.37T <span class="g g-Ice">Ice</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>50 <span class="g g-Ice">Ice</span></td><td>x1.05</td></tr>
+<tr><td>2</td><td>174 <span class="g g-Ice">Ice</span></td><td>x1.1</td></tr>
+<tr><td>3</td><td>605 <span class="g g-Ice">Ice</span></td><td>x1.15</td></tr>
+<tr><td>4</td><td>2.11k <span class="g g-Ice">Ice</span></td><td>x1.2</td></tr>
+<tr><td>5</td><td>7.33k <span class="g g-Ice">Ice</span></td><td>x1.25</td></tr>
+<tr><td>6</td><td>25.52k <span class="g g-Ice">Ice</span></td><td>x1.3</td></tr>
+<tr><td>7</td><td>88.81k <span class="g g-Ice">Ice</span></td><td>x1.35</td></tr>
+<tr><td>8</td><td>309k <span class="g g-Ice">Ice</span></td><td>x1.4</td></tr>
+<tr><td>9</td><td>1.08M <span class="g g-Ice">Ice</span></td><td>x1.45</td></tr>
+<tr><td>10</td><td>3.74M <span class="g g-Ice">Ice</span></td><td>x1.5</td></tr>
+<tr><td>11</td><td>13.02M <span class="g g-Ice">Ice</span></td><td>x1.55</td></tr>
+<tr><td>12</td><td>45.33M <span class="g g-Ice">Ice</span></td><td>x1.6</td></tr>
+<tr><td>13</td><td>157.7M <span class="g g-Ice">Ice</span></td><td>x1.65</td></tr>
+<tr><td>14</td><td>548.9M <span class="g g-Ice">Ice</span></td><td>x1.7</td></tr>
+<tr><td>15</td><td>1.91B <span class="g g-Ice">Ice</span></td><td>x1.75</td></tr>
+<tr><td>16</td><td>6.65B <span class="g g-Ice">Ice</span></td><td>x1.8</td></tr>
+<tr><td>17</td><td>23.13B <span class="g g-Ice">Ice</span></td><td>x1.85</td></tr>
+<tr><td>18</td><td>80.5B <span class="g g-Ice">Ice</span></td><td>x1.9</td></tr>
+<tr><td>19</td><td>280.2B <span class="g g-Ice">Ice</span></td><td>x1.95</td></tr>
+<tr><td>20</td><td>974.9B <span class="g g-Ice">Ice</span></td><td>x2</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-iceexplosions">Explosion Multi</h3>
+<p>Boosts <span class="g g-Explosions">Explosions</span> · 2 levels, up to 48 at <a href="./deep-freeze.html#deep-freeze-24">Deep Freeze 24</a> · x1 → x281.5T · [+2 Levels every Deep Freeze, kept through it] · Total cost: 11.11QnDc <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-1">Deep Freeze 1</a></p><details data-pagefind-ignore><summary>Levels (48)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>100 <span class="g g-Ice">Ice</span></td><td>x2</td></tr>
+<tr><td>2</td><td>1k <span class="g g-Ice">Ice</span></td><td>x4</td></tr>
+<tr><td>3</td><td>10k <span class="g g-Ice">Ice</span></td><td>x8</td></tr>
+<tr><td>4</td><td>100k <span class="g g-Ice">Ice</span></td><td>x16</td></tr>
+<tr><td>5</td><td>1M <span class="g g-Ice">Ice</span></td><td>x32</td></tr>
+<tr><td>6</td><td>10M <span class="g g-Ice">Ice</span></td><td>x64</td></tr>
+<tr><td>7</td><td>100M <span class="g g-Ice">Ice</span></td><td>x128</td></tr>
+<tr><td>8</td><td>1B <span class="g g-Ice">Ice</span></td><td>x256</td></tr>
+<tr><td>9</td><td>10B <span class="g g-Ice">Ice</span></td><td>x512</td></tr>
+<tr><td>10</td><td>100B <span class="g g-Ice">Ice</span></td><td>x1.02k</td></tr>
+<tr><td>11</td><td>1T <span class="g g-Ice">Ice</span></td><td>x2.05k</td></tr>
+<tr><td>12</td><td>10T <span class="g g-Ice">Ice</span></td><td>x4.1k</td></tr>
+<tr><td>13</td><td>100T <span class="g g-Ice">Ice</span></td><td>x8.19k</td></tr>
+<tr><td>14</td><td>1Qd <span class="g g-Ice">Ice</span></td><td>x16.38k</td></tr>
+<tr><td>15</td><td>10Qd <span class="g g-Ice">Ice</span></td><td>x32.77k</td></tr>
+<tr><td>16</td><td>100Qd <span class="g g-Ice">Ice</span></td><td>x65.54k</td></tr>
+<tr><td>17</td><td>1Qn <span class="g g-Ice">Ice</span></td><td>x131.1k</td></tr>
+<tr><td>18</td><td>10Qn <span class="g g-Ice">Ice</span></td><td>x262.1k</td></tr>
+<tr><td>19</td><td>100Qn <span class="g g-Ice">Ice</span></td><td>x524.3k</td></tr>
+<tr><td>20</td><td>1Sx <span class="g g-Ice">Ice</span></td><td>x1.05M</td></tr>
+<tr><td>21</td><td>10Sx <span class="g g-Ice">Ice</span></td><td>x2.1M</td></tr>
+<tr><td>22</td><td>100Sx <span class="g g-Ice">Ice</span></td><td>x4.19M</td></tr>
+<tr><td>23</td><td>1Sp <span class="g g-Ice">Ice</span></td><td>x8.39M</td></tr>
+<tr><td>24</td><td>10Sp <span class="g g-Ice">Ice</span></td><td>x16.78M</td></tr>
+<tr><td>25</td><td>100Sp <span class="g g-Ice">Ice</span></td><td>x33.55M</td></tr>
+<tr><td>26</td><td>1Oc <span class="g g-Ice">Ice</span></td><td>x67.11M</td></tr>
+<tr><td>27</td><td>10Oc <span class="g g-Ice">Ice</span></td><td>x134.2M</td></tr>
+<tr><td>28</td><td>100Oc <span class="g g-Ice">Ice</span></td><td>x268.4M</td></tr>
+<tr><td>29</td><td>1No <span class="g g-Ice">Ice</span></td><td>x536.9M</td></tr>
+<tr><td>30</td><td>10No <span class="g g-Ice">Ice</span></td><td>x1.07B</td></tr>
+<tr><td>31</td><td>100No <span class="g g-Ice">Ice</span></td><td>x2.15B</td></tr>
+<tr><td>32</td><td>1Dc <span class="g g-Ice">Ice</span></td><td>x4.29B</td></tr>
+<tr><td>33</td><td>10Dc <span class="g g-Ice">Ice</span></td><td>x8.59B</td></tr>
+<tr><td>34</td><td>100Dc <span class="g g-Ice">Ice</span></td><td>x17.18B</td></tr>
+<tr><td>35</td><td>1UDc <span class="g g-Ice">Ice</span></td><td>x34.36B</td></tr>
+<tr><td>36</td><td>10UDc <span class="g g-Ice">Ice</span></td><td>x68.72B</td></tr>
+<tr><td>37</td><td>100UDc <span class="g g-Ice">Ice</span></td><td>x137.4B</td></tr>
+<tr><td>38</td><td>1DDc <span class="g g-Ice">Ice</span></td><td>x274.9B</td></tr>
+<tr><td>39</td><td>10DDc <span class="g g-Ice">Ice</span></td><td>x549.8B</td></tr>
+<tr><td>40</td><td>100DDc <span class="g g-Ice">Ice</span></td><td>x1.1T</td></tr>
+<tr><td>41</td><td>1TDc <span class="g g-Ice">Ice</span></td><td>x2.2T</td></tr>
+<tr><td>42</td><td>10TDc <span class="g g-Ice">Ice</span></td><td>x4.4T</td></tr>
+<tr><td>43</td><td>100TDc <span class="g g-Ice">Ice</span></td><td>x8.8T</td></tr>
+<tr><td>44</td><td>1QdDc <span class="g g-Ice">Ice</span></td><td>x17.59T</td></tr>
+<tr><td>45</td><td>10QdDc <span class="g g-Ice">Ice</span></td><td>x35.18T</td></tr>
+<tr><td>46</td><td>100QdDc <span class="g g-Ice">Ice</span></td><td>x70.37T</td></tr>
+<tr><td>47</td><td>1QnDc <span class="g g-Ice">Ice</span></td><td>x140.7T</td></tr>
+<tr><td>48</td><td>10QnDc <span class="g g-Ice">Ice</span></td><td>x281.5T</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-icespawnspeed">Crystal Spawn Speed</h3>
+<p>Boosts <span class="g g-IceSpawnSpeed">Crystal Spawn Speed</span> · 6 levels, up to 30 at <a href="./deep-freeze.html#deep-freeze-6">Deep Freeze 6</a> · x1 → x4 · [+6 Levels every Deep Freeze] · Total cost: 1.66Sx <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-2">Deep Freeze 2</a></p><details data-pagefind-ignore><summary>Levels (30)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1.8M <span class="g g-Ice">Ice</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>5.83M <span class="g g-Ice">Ice</span></td><td>x1.2</td></tr>
+<tr><td>3</td><td>18.9M <span class="g g-Ice">Ice</span></td><td>x1.3</td></tr>
+<tr><td>4</td><td>61.22M <span class="g g-Ice">Ice</span></td><td>x1.4</td></tr>
+<tr><td>5</td><td>198.4M <span class="g g-Ice">Ice</span></td><td>x1.5</td></tr>
+<tr><td>6</td><td>642.7M <span class="g g-Ice">Ice</span></td><td>x1.6</td></tr>
+<tr><td>7</td><td>2.08B <span class="g g-Ice">Ice</span></td><td>x1.7</td></tr>
+<tr><td>8</td><td>6.75B <span class="g g-Ice">Ice</span></td><td>x1.8</td></tr>
+<tr><td>9</td><td>21.86B <span class="g g-Ice">Ice</span></td><td>x1.9</td></tr>
+<tr><td>10</td><td>70.82B <span class="g g-Ice">Ice</span></td><td>x2</td></tr>
+<tr><td>11</td><td>229.5B <span class="g g-Ice">Ice</span></td><td>x2.1</td></tr>
+<tr><td>12</td><td>743.5B <span class="g g-Ice">Ice</span></td><td>x2.2</td></tr>
+<tr><td>13</td><td>2.41T <span class="g g-Ice">Ice</span></td><td>x2.3</td></tr>
+<tr><td>14</td><td>7.8T <span class="g g-Ice">Ice</span></td><td>x2.4</td></tr>
+<tr><td>15</td><td>25.29T <span class="g g-Ice">Ice</span></td><td>x2.5</td></tr>
+<tr><td>16</td><td>81.93T <span class="g g-Ice">Ice</span></td><td>x2.6</td></tr>
+<tr><td>17</td><td>265.5T <span class="g g-Ice">Ice</span></td><td>x2.7</td></tr>
+<tr><td>18</td><td>860.1T <span class="g g-Ice">Ice</span></td><td>x2.8</td></tr>
+<tr><td>19</td><td>2.79Qd <span class="g g-Ice">Ice</span></td><td>x2.9</td></tr>
+<tr><td>20</td><td>9.03Qd <span class="g g-Ice">Ice</span></td><td>x3</td></tr>
+<tr><td>21</td><td>29.25Qd <span class="g g-Ice">Ice</span></td><td>x3.1</td></tr>
+<tr><td>22</td><td>94.78Qd <span class="g g-Ice">Ice</span></td><td>x3.2</td></tr>
+<tr><td>23</td><td>307.1Qd <span class="g g-Ice">Ice</span></td><td>x3.3</td></tr>
+<tr><td>24</td><td>995Qd <span class="g g-Ice">Ice</span></td><td>x3.4</td></tr>
+<tr><td>25</td><td>3.22Qn <span class="g g-Ice">Ice</span></td><td>x3.5</td></tr>
+<tr><td>26</td><td>10.44Qn <span class="g g-Ice">Ice</span></td><td>x3.6</td></tr>
+<tr><td>27</td><td>33.84Qn <span class="g g-Ice">Ice</span></td><td>x3.7</td></tr>
+<tr><td>28</td><td>109.6Qn <span class="g g-Ice">Ice</span></td><td>x3.8</td></tr>
+<tr><td>29</td><td>355.2Qn <span class="g g-Ice">Ice</span></td><td>x3.9</td></tr>
+<tr><td>30</td><td>1.15Sx <span class="g g-Ice">Ice</span></td><td>x4</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-icemutationluck">Mutation Luck</h3>
+<p>Boosts <span class="g g-IceMutationLuck">Mutation Luck</span> · 5 levels, up to 25 at <a href="./deep-freeze.html#deep-freeze-8">Deep Freeze 8</a> · x1 → x3.5 · [+5 Levels every Deep Freeze] · Total cost: 7.87Oc <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-4">Deep Freeze 4</a></p><details data-pagefind-ignore><summary>Levels (25)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1.1T <span class="g g-Ice">Ice</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>4.98T <span class="g g-Ice">Ice</span></td><td>x1.2</td></tr>
+<tr><td>3</td><td>22.57T <span class="g g-Ice">Ice</span></td><td>x1.3</td></tr>
+<tr><td>4</td><td>102.3T <span class="g g-Ice">Ice</span></td><td>x1.4</td></tr>
+<tr><td>5</td><td>463.2T <span class="g g-Ice">Ice</span></td><td>x1.5</td></tr>
+<tr><td>6</td><td>2.1Qd <span class="g g-Ice">Ice</span></td><td>x1.6</td></tr>
+<tr><td>7</td><td>9.51Qd <span class="g g-Ice">Ice</span></td><td>x1.7</td></tr>
+<tr><td>8</td><td>43.06Qd <span class="g g-Ice">Ice</span></td><td>x1.8</td></tr>
+<tr><td>9</td><td>195.1Qd <span class="g g-Ice">Ice</span></td><td>x1.9</td></tr>
+<tr><td>10</td><td>883.6Qd <span class="g g-Ice">Ice</span></td><td>x2</td></tr>
+<tr><td>11</td><td>4Qn <span class="g g-Ice">Ice</span></td><td>x2.1</td></tr>
+<tr><td>12</td><td>18.13Qn <span class="g g-Ice">Ice</span></td><td>x2.2</td></tr>
+<tr><td>13</td><td>82.14Qn <span class="g g-Ice">Ice</span></td><td>x2.3</td></tr>
+<tr><td>14</td><td>372.1Qn <span class="g g-Ice">Ice</span></td><td>x2.4</td></tr>
+<tr><td>15</td><td>1.69Sx <span class="g g-Ice">Ice</span></td><td>x2.5</td></tr>
+<tr><td>16</td><td>7.64Sx <span class="g g-Ice">Ice</span></td><td>x2.6</td></tr>
+<tr><td>17</td><td>34.59Sx <span class="g g-Ice">Ice</span></td><td>x2.7</td></tr>
+<tr><td>18</td><td>156.7Sx <span class="g g-Ice">Ice</span></td><td>x2.8</td></tr>
+<tr><td>19</td><td>709.8Sx <span class="g g-Ice">Ice</span></td><td>x2.9</td></tr>
+<tr><td>20</td><td>3.22Sp <span class="g g-Ice">Ice</span></td><td>x3</td></tr>
+<tr><td>21</td><td>14.57Sp <span class="g g-Ice">Ice</span></td><td>x3.1</td></tr>
+<tr><td>22</td><td>65.99Sp <span class="g g-Ice">Ice</span></td><td>x3.2</td></tr>
+<tr><td>23</td><td>298.9Sp <span class="g g-Ice">Ice</span></td><td>x3.3</td></tr>
+<tr><td>24</td><td>1.35Oc <span class="g g-Ice">Ice</span></td><td>x3.4</td></tr>
+<tr><td>25</td><td>6.13Oc <span class="g g-Ice">Ice</span></td><td>x3.5</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-icemulti2">Ice Multi 2</h3>
+<p>Boosts <span class="g g-Ice">Ice</span> · 8 levels, up to 48 at <a href="./deep-freeze.html#deep-freeze-11">Deep Freeze 11</a> · x1 → x283.4M · [+8 Levels every Deep Freeze] · Total cost: 15.62UDc <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-6">Deep Freeze 6</a></p><details data-pagefind-ignore><summary>Levels (48)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>22Qn <span class="g g-Ice">Ice</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>52.14Qn <span class="g g-Ice">Ice</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>123.6Qn <span class="g g-Ice">Ice</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>292.9Qn <span class="g g-Ice">Ice</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>694.1Qn <span class="g g-Ice">Ice</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>1.64Sx <span class="g g-Ice">Ice</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>3.9Sx <span class="g g-Ice">Ice</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>9.24Sx <span class="g g-Ice">Ice</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>21.9Sx <span class="g g-Ice">Ice</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>51.9Sx <span class="g g-Ice">Ice</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>123Sx <span class="g g-Ice">Ice</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>291.5Sx <span class="g g-Ice">Ice</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>690.9Sx <span class="g g-Ice">Ice</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>1.64Sp <span class="g g-Ice">Ice</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>3.88Sp <span class="g g-Ice">Ice</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>9.2Sp <span class="g g-Ice">Ice</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>21.8Sp <span class="g g-Ice">Ice</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>51.66Sp <span class="g g-Ice">Ice</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>122.4Sp <span class="g g-Ice">Ice</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>290.2Sp <span class="g g-Ice">Ice</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>687.7Sp <span class="g g-Ice">Ice</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>1.63Oc <span class="g g-Ice">Ice</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>3.86Oc <span class="g g-Ice">Ice</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>9.15Oc <span class="g g-Ice">Ice</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>21.7Oc <span class="g g-Ice">Ice</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>51.42Oc <span class="g g-Ice">Ice</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>121.9Oc <span class="g g-Ice">Ice</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>288.8Oc <span class="g g-Ice">Ice</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>684.5Oc <span class="g g-Ice">Ice</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>1.62No <span class="g g-Ice">Ice</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>3.84No <span class="g g-Ice">Ice</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>9.11No <span class="g g-Ice">Ice</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>21.6No <span class="g g-Ice">Ice</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>51.18No <span class="g g-Ice">Ice</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>121.3No <span class="g g-Ice">Ice</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>287.5No <span class="g g-Ice">Ice</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>681.3No <span class="g g-Ice">Ice</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>1.61Dc <span class="g g-Ice">Ice</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>3.83Dc <span class="g g-Ice">Ice</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>9.07Dc <span class="g g-Ice">Ice</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>21.5Dc <span class="g g-Ice">Ice</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>50.95Dc <span class="g g-Ice">Ice</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>120.7Dc <span class="g g-Ice">Ice</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>286.2Dc <span class="g g-Ice">Ice</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>678.2Dc <span class="g g-Ice">Ice</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>1.61UDc <span class="g g-Ice">Ice</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>3.81UDc <span class="g g-Ice">Ice</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>9.03UDc <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-icecrystallimit">More Crystals</h3>
+<p>Boosts <span class="g g-IceCrystalLimit">Crystal Limit</span> · 2 levels, up to 10 at <a href="./deep-freeze.html#deep-freeze-12">Deep Freeze 12</a> · +0 → +10 · [+2 Levels every Deep Freeze] · Total cost: 533.5UDc <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-8">Deep Freeze 8</a></p><details data-pagefind-ignore><summary>Levels (10)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1.3Oc <span class="g g-Ice">Ice</span></td><td>+1</td></tr>
+<tr><td>2</td><td>25.22Oc <span class="g g-Ice">Ice</span></td><td>+2</td></tr>
+<tr><td>3</td><td>489.3Oc <span class="g g-Ice">Ice</span></td><td>+3</td></tr>
+<tr><td>4</td><td>9.49No <span class="g g-Ice">Ice</span></td><td>+4</td></tr>
+<tr><td>5</td><td>184.1No <span class="g g-Ice">Ice</span></td><td>+5</td></tr>
+<tr><td>6</td><td>3.57Dc <span class="g g-Ice">Ice</span></td><td>+6</td></tr>
+<tr><td>7</td><td>69.3Dc <span class="g g-Ice">Ice</span></td><td>+7</td></tr>
+<tr><td>8</td><td>1.34UDc <span class="g g-Ice">Ice</span></td><td>+8</td></tr>
+<tr><td>9</td><td>26.08UDc <span class="g g-Ice">Ice</span></td><td>+9</td></tr>
+<tr><td>10</td><td>506UDc <span class="g g-Ice">Ice</span></td><td>+10</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-iceblocks">Block Multi</h3>
+<p>Boosts <span class="g g-Blocks">Blocks</span> · 1 level, up to 24 at <a href="./deep-freeze.html#deep-freeze-24">Deep Freeze 24</a> · x1 → x211.8 · [+1 Level every Deep Freeze] · Total cost: 100.1TVt <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-1">Deep Freeze 1</a> and <a href="./tiers.html">Tier 22</a></p><details data-pagefind-ignore><summary>Levels (24)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>100k <span class="g g-Ice">Ice</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>100M <span class="g g-Ice">Ice</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>100B <span class="g g-Ice">Ice</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>100T <span class="g g-Ice">Ice</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>100Qd <span class="g g-Ice">Ice</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>100Qn <span class="g g-Ice">Ice</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>100Sx <span class="g g-Ice">Ice</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>100Sp <span class="g g-Ice">Ice</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>100Oc <span class="g g-Ice">Ice</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>100No <span class="g g-Ice">Ice</span></td><td>x9.31</td></tr>
+<tr><td>11</td><td>100Dc <span class="g g-Ice">Ice</span></td><td>x11.64</td></tr>
+<tr><td>12</td><td>100UDc <span class="g g-Ice">Ice</span></td><td>x14.55</td></tr>
+<tr><td>13</td><td>100DDc <span class="g g-Ice">Ice</span></td><td>x18.19</td></tr>
+<tr><td>14</td><td>100TDc <span class="g g-Ice">Ice</span></td><td>x22.74</td></tr>
+<tr><td>15</td><td>100QdDc <span class="g g-Ice">Ice</span></td><td>x28.42</td></tr>
+<tr><td>16</td><td>100QnDc <span class="g g-Ice">Ice</span></td><td>x35.53</td></tr>
+<tr><td>17</td><td>100SxDc <span class="g g-Ice">Ice</span></td><td>x44.41</td></tr>
+<tr><td>18</td><td>100SpDc <span class="g g-Ice">Ice</span></td><td>x55.51</td></tr>
+<tr><td>19</td><td>100OcDc <span class="g g-Ice">Ice</span></td><td>x69.39</td></tr>
+<tr><td>20</td><td>100NoDc <span class="g g-Ice">Ice</span></td><td>x86.74</td></tr>
+<tr><td>21</td><td>100Vt <span class="g g-Ice">Ice</span></td><td>x108.4</td></tr>
+<tr><td>22</td><td>100UVt <span class="g g-Ice">Ice</span></td><td>x135.5</td></tr>
+<tr><td>23</td><td>100DVt <span class="g g-Ice">Ice</span></td><td>x169.4</td></tr>
+<tr><td>24</td><td>100TVt <span class="g g-Ice">Ice</span></td><td>x211.8</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-icemulti3">Ice Multi 3</h3>
+<p>Boosts <span class="g g-Ice">Ice</span> · 8 levels, up to 48 at <a href="./deep-freeze.html#deep-freeze-17">Deep Freeze 17</a> · x1 → x283.4M · [+8 Levels every Deep Freeze] · Total cost: 6.88SpDc <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-12">Deep Freeze 12</a></p><details data-pagefind-ignore><summary>Levels (48)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>26UDc <span class="g g-Ice">Ice</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>60.32UDc <span class="g g-Ice">Ice</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>139.9UDc <span class="g g-Ice">Ice</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>324.7UDc <span class="g g-Ice">Ice</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>753.2UDc <span class="g g-Ice">Ice</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>1.75DDc <span class="g g-Ice">Ice</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>4.05DDc <span class="g g-Ice">Ice</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>9.41DDc <span class="g g-Ice">Ice</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>21.82DDc <span class="g g-Ice">Ice</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>50.63DDc <span class="g g-Ice">Ice</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>117.5DDc <span class="g g-Ice">Ice</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>272.5DDc <span class="g g-Ice">Ice</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>632.2DDc <span class="g g-Ice">Ice</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>1.47TDc <span class="g g-Ice">Ice</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>3.4TDc <span class="g g-Ice">Ice</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>7.89TDc <span class="g g-Ice">Ice</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>18.31TDc <span class="g g-Ice">Ice</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>42.49TDc <span class="g g-Ice">Ice</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>98.57TDc <span class="g g-Ice">Ice</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>228.7TDc <span class="g g-Ice">Ice</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>530.6TDc <span class="g g-Ice">Ice</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>1.23QdDc <span class="g g-Ice">Ice</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>2.86QdDc <span class="g g-Ice">Ice</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>6.63QdDc <span class="g g-Ice">Ice</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>15.37QdDc <span class="g g-Ice">Ice</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>35.66QdDc <span class="g g-Ice">Ice</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>82.73QdDc <span class="g g-Ice">Ice</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>191.9QdDc <span class="g g-Ice">Ice</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>445.3QdDc <span class="g g-Ice">Ice</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>1.03QnDc <span class="g g-Ice">Ice</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>2.4QnDc <span class="g g-Ice">Ice</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>5.56QnDc <span class="g g-Ice">Ice</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>12.9QnDc <span class="g g-Ice">Ice</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>29.93QnDc <span class="g g-Ice">Ice</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>69.43QnDc <span class="g g-Ice">Ice</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>161.1QnDc <span class="g g-Ice">Ice</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>373.7QnDc <span class="g g-Ice">Ice</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>867QnDc <span class="g g-Ice">Ice</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>2.01SxDc <span class="g g-Ice">Ice</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>4.67SxDc <span class="g g-Ice">Ice</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>10.83SxDc <span class="g g-Ice">Ice</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>25.12SxDc <span class="g g-Ice">Ice</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>58.27SxDc <span class="g g-Ice">Ice</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>135.2SxDc <span class="g g-Ice">Ice</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>313.6SxDc <span class="g g-Ice">Ice</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>727.7SxDc <span class="g g-Ice">Ice</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>1.69SpDc <span class="g g-Ice">Ice</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>3.92SpDc <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+</table>
+</details>
+<h3 id="iceupgrades-icemulti4">Ice Multi 4</h3>
+<p>Boosts <span class="g g-Ice">Ice</span> · 8 levels, up to 48 at <a href="./deep-freeze.html#deep-freeze-23">Deep Freeze 23</a> · x1 → x283.4M · [+8 Levels every Deep Freeze] · Total cost: 10.12QnVt <span class="g g-Ice">Ice</span> · Unlocked at: <a href="./deep-freeze.html#deep-freeze-18">Deep Freeze 18</a></p><details data-pagefind-ignore><summary>Levels (48)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1.3SpDc <span class="g g-Ice">Ice</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>4.37SpDc <span class="g g-Ice">Ice</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>14.68SpDc <span class="g g-Ice">Ice</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>49.31SpDc <span class="g g-Ice">Ice</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>165.7SpDc <span class="g g-Ice">Ice</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>556.7SpDc <span class="g g-Ice">Ice</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>1.87OcDc <span class="g g-Ice">Ice</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>6.29OcDc <span class="g g-Ice">Ice</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>21.12OcDc <span class="g g-Ice">Ice</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>70.96OcDc <span class="g g-Ice">Ice</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>238.4OcDc <span class="g g-Ice">Ice</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>801.1OcDc <span class="g g-Ice">Ice</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>2.69NoDc <span class="g g-Ice">Ice</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>9.04NoDc <span class="g g-Ice">Ice</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>30.39NoDc <span class="g g-Ice">Ice</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>102.1NoDc <span class="g g-Ice">Ice</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>343.1NoDc <span class="g g-Ice">Ice</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>1.15Vt <span class="g g-Ice">Ice</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>3.87Vt <span class="g g-Ice">Ice</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>13.01Vt <span class="g g-Ice">Ice</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>43.72Vt <span class="g g-Ice">Ice</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>146.9Vt <span class="g g-Ice">Ice</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>493.6Vt <span class="g g-Ice">Ice</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>1.66UVt <span class="g g-Ice">Ice</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>5.57UVt <span class="g g-Ice">Ice</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>18.73UVt <span class="g g-Ice">Ice</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>62.92UVt <span class="g g-Ice">Ice</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>211.4UVt <span class="g g-Ice">Ice</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>710.3UVt <span class="g g-Ice">Ice</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>2.39DVt <span class="g g-Ice">Ice</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>8.02DVt <span class="g g-Ice">Ice</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>26.94DVt <span class="g g-Ice">Ice</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>90.53DVt <span class="g g-Ice">Ice</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>304.2DVt <span class="g g-Ice">Ice</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>1.02TVt <span class="g g-Ice">Ice</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>3.43TVt <span class="g g-Ice">Ice</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>11.54TVt <span class="g g-Ice">Ice</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>38.77TVt <span class="g g-Ice">Ice</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>130.3TVt <span class="g g-Ice">Ice</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>437.7TVt <span class="g g-Ice">Ice</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>1.47QdVt <span class="g g-Ice">Ice</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>4.94QdVt <span class="g g-Ice">Ice</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>16.6QdVt <span class="g g-Ice">Ice</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>55.79QdVt <span class="g g-Ice">Ice</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>187.4QdVt <span class="g g-Ice">Ice</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>629.8QdVt <span class="g g-Ice">Ice</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>2.12QnVt <span class="g g-Ice">Ice</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>7.11QnVt <span class="g g-Ice">Ice</span></td><td>x283.4M</td></tr>
+</table>
+</details>
+</section><section>
+<h2 id="gamepasses">Gamepasses</h2>
+<ul>
+<li>Auto Ice Mine: walks from crystal to crystal and mines for you. It pauses for 3 seconds when you move by hand.</li>
+<li>Winter Maniac: +50% <span class="g g-Ice">Ice</span>, <span class="g g-IceDamage">Ice Damage</span>, <span class="g g-Blocks">Blocks</span>, <span class="g g-Cubes">Cubes</span>, <span class="g g-Snow">Snow</span>, <span class="g g-SnowGrowth">Snowball Growth</span>, <span class="g g-Snowmen">Snowmen</span>, <span class="g g-Fur">Fur</span>, <span class="g g-ThrowDamage">Throw Damage</span>, <span class="g g-Dice">Dice</span>.</li>
+</ul>
+</section>
+<section data-pagefind-ignore class="see-also">
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="./deep-freeze.html">Deep Freeze</a></li>
+<li><a href="./ice-tree.html">Ice Tree</a></li>
+<li><a href="./ice-rune.html">Ice Rune</a></li>
+<li><a href="./auras.html">Auras</a></li>
+<li><a href="./dimension-4.html">Dimension 4</a></li>
+</ul>
+</section>
+    </main>
+
+    <footer>
+        <nav class="footer-links" aria-label="Community links">
+            <a href="https://discord.gg/XBvBhQdjx7" target="_blank" rel="noopener noreferrer" title="Join the Discord">
+                <img src="../assets/discord.png" alt="" width="24" height="18">Discord
+            </a>
+            <a href="https://www.roblox.com/communities/142244669/OG-Incrementals" target="_blank" rel="noopener noreferrer" title="Join the Roblox group">
+                <img src="../assets/og.png" alt="" width="18" height="18">Roblox group
+            </a>
+            <a href="https://www.roblox.com/games/94712605292020/TNT-Incremental-2" target="_blank" rel="noopener noreferrer" title="Play TNT Incremental 2 on Roblox">
+                <img src="../assets/roblox.svg" alt="" width="18" height="18">Play TNT Incremental 2
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

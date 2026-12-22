@@ -199,3 +199,30 @@
 .g-MiningDropChance{background-image:linear-gradient(180deg, #FF75DC 0%, #FFDF69 100%)}
 .g-rar-Celestial{background-image:linear-gradient(90deg, #FFFFFF 0%, #C9D4FF 50%, #8FA4F2 100%)}
 .g-TicketSpeed{background-image:linear-gradient(180deg, #FFD75A 0%, #FF9F2E 100%)}
+.g-Ice{background-image:linear-gradient(180deg, #D2F7FF 0%, #D2F7FF 31%, #56B8FF 77%, #56B8FF 100%)}
+.g-IceDamage{background-image:linear-gradient(180deg, #FFAF82 0%, #D74628 100%)}
+.g-IceSwingSpeed{background-image:linear-gradient(180deg, #8CDCFF 0%, #1E78D2 100%)}
+.g-IceSpawnSpeed{background-image:linear-gradient(180deg, #96FFBE 0%, #23A564 100%)}
+.g-IceMutationLuck{background-image:linear-gradient(180deg, #FFAAEB 0%, #FFAAEB 31.5%, #C42896 87.1%, #C42896 100%)}
+.g-IceCrystalLimit{background-image:linear-gradient(180deg, #DDFF00 0%, #DDFF00 32%, #99FF00 77%, #99FF00 100%)}
+.g-Blocks{background-image:linear-gradient(180deg, #FF9A2E 0%, #FFC27A 52%, #FF5A1F 54%, #FF7A45 100%)}
+.g-Dice{background-image:linear-gradient(180deg, #C9ECFF 0%, #A6DEFF 31%, #3FA4FF 77%, #3FA4FF 100%)}
+.g-Cubes{background-image:linear-gradient(180deg, #C08AFF 0%, #9B4DFF 31%, #D62FD0 87%, #D62FD0 100%)}
+.g-Snow{background-image:linear-gradient(180deg, #EEF2FF 0%, #EEF2FF 31%, #8EA4FF 77%, #8EA4FF 100%)}
+.g-SnowGrowth{background-image:linear-gradient(180deg, #C9D3FF 0%, #6474E8 100%)}
+.g-Snowmen{background-image:linear-gradient(180deg, #8EA4FF 0%, #8EA4FF 31%, #6A5AF0 77%, #6A5AF0 100%)}
+.g-Fur{background-image:linear-gradient(180deg, #FFC2CB 0%, #FFC2CB 31%, #FF5A6E 77%, #FF5A6E 100%)}
+.g-ThrowDamage{background-image:linear-gradient(180deg, #FF8C82 0%, #D6293B 100%)}
+.g-IceCrystalHealth{background-image:linear-gradient(180deg, #FFAF82 0%, #D74628 100%)}
+.g-BlockComboBoost{background-image:linear-gradient(180deg, #FFFFFF 0%, #50E6FF 100%)}
+.g-BlockComboTime{background-image:linear-gradient(180deg, #FFFF00 0%, #FFFF00 31.5%, #E5DE00 87.1%, #E5DE00 100%)}
+.g-BlockFitChance{background-image:linear-gradient(180deg, #8CE6FF 0%, #DCA0FF 100%)}
+.g-SnowLuck{background-image:linear-gradient(180deg, #E6CCFF 0%, #9450E8 100%)}
+.g-SnowballSize{background-image:linear-gradient(180deg, #D8F0FF 0%, #3C9CF0 100%)}
+.g-SnowRegrowSpeed{background-image:linear-gradient(180deg, #B8FFF2 0%, #22B8A8 100%)}
+.g-ThrowCritChance{background-image:linear-gradient(180deg, #FFF382 0%, #D6A829 100%)}
+.g-ThrowCritDamage{background-image:linear-gradient(180deg, #FF82E6 0%, #D629D5 100%)}
+.g-ThrowSpeed{background-image:linear-gradient(180deg, #FFC582 0%, #D66429 100%)}
+.g-RefineSpeed{background-image:linear-gradient(180deg, #FFD65A 0%, #FF781E 100%)}
+.g-CraftSpeed{background-image:linear-gradient(180deg, #FFAA6E 0%, #E14628 100%)}
+.g-AuraLuck{background-image:linear-gradient(180deg, #FFA3DA 0%, #FFA3DA 31%, #E01F8F 87%, #E01F8F 100%)}

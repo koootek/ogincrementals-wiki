@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Block Puzzle - TNT Incremental 2">
+    <title>Block Puzzle - TNT Incremental 2</title>
+    <link rel="icon" href="../assets/og.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./gradients.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html">
+            <img src="../assets/og.png" alt="" width="40" height="40">
+            <h2>OG Incrementals Wiki</h2>
+        </a>
+    </header>
+
+    <main class="article" data-pagefind-body data-pagefind-filter="Area:Dimension 4">
+<nav class="breadcrumb" data-pagefind-ignore><a href="../tnt.html">TNT Incremental 2</a> / <a href="./dimension-4.html">Dimension 4</a> / <span>Block Puzzle</span></nav>
+<h1>Block Puzzle</h1>
+<p class="updated" data-pagefind-ignore>Last updated: <time datetime="2026-12-23">23 Dec 2026</time></p>
+<aside class="infobox" data-pagefind-ignore>
+<h3>Block Puzzle</h3>
+<table>
+<tr><td><b>Type</b></td><td>Feature</td></tr>
+<tr><td><b>Unlocked at</b></td><td><a href="./tiers.html">Tier 22</a></td></tr>
+<tr><td><b>Currencies</b></td><td><span class="g g-Blocks">Blocks</span>, <span class="g g-Cubes">Cubes</span></td></tr>
+<tr><td><b>Board</b></td><td>6 x 6</td></tr>
+<tr><td><b>Upgrades</b></td><td>13</td></tr>
+<tr><td><b>Automated by</b></td><td><a href="./block-tree.html#node-BlockCoreOG">Block Tree</a></td></tr>
+</table>
+</aside><p class="lead">The Block Puzzle is a small puzzle game in <a href="./dimension-4.html">Dimension 4</a>. Place pieces on a 6 x 6 board, fill rows and columns, and earn <span class="g g-Blocks">Blocks</span> that turn into <span class="g g-Cubes">Cubes</span>. It unlocks at <a href="./tiers.html">Tier 22</a>.</p>
+<nav class="toc" data-pagefind-ignore>
+<h3>Contents</h3>
+<ol>
+<li><a href="#how">How it works</a></li>
+<li><a href="#rewards">Rewards and combos</a></li>
+<li><a href="#pieces">Pieces</a></li>
+<li><a href="#block-upgrades">Block Upgrades</a></li>
+<li><a href="#cubes">Cubes</a></li>
+<li><a href="#cube-upgrades">Cube Upgrades</a></li>
+</ol>
+</nav>
+<section>
+<h2 id="how">How it works</h2>
+<ul>
+<li>You are offered 3 pieces at a time. Place all 3 to get new ones.</li>
+<li>A full row or column is cleared from the board.</li>
+<li>When none of the offered pieces fits, the board starts over. You can also reset it yourself.</li>
+<li>25% of dealt pieces are picked to fit the board. <span class="g g-BlockFitChance">Fitting Blocks</span> raises that share.</li>
+<li>The <a href="./block-tree.html#node-BlockCoreOG">Block Multi</a> node in the middle of the <a href="./block-tree.html">Block Tree</a> makes the puzzle play itself. It places a piece every second and pauses for 10 seconds after you place one by hand.</li>
+</ul>
+</section><section>
+<h2 id="rewards">Rewards and combos</h2>
+<ul>
+<li>Every placed cell pays 1 <span class="g g-Blocks">Block</span>.</li>
+<li>Cleared lines pay more the more you clear with one piece.</li>
+<li>Every cleared line adds 1 to your combo, up to 20. Each point raises the line rewards that follow by 25%, up to x6. <span class="g g-BlockComboBoost">Combo Boost</span> makes each point worth more.</li>
+<li>A combo ends 30 seconds after the last clear. <span class="g g-BlockComboTime">Combo Time</span> makes it last longer.</li>
+</ul><table>
+<tr><th>Lines at once</th><th><span class="g g-Blocks">Blocks</span> without a combo</th><th>With a full combo</th></tr>
+<tr><td>1</td><td>25</td><td>150</td></tr>
+<tr><td>2</td><td>100</td><td>600</td></tr>
+<tr><td>3</td><td>225</td><td>1350</td></tr>
+<tr><td>4</td><td>400</td><td>2400</td></tr>
+</table>
+</section><section>
+<h2 id="pieces">Pieces</h2>
+<table>
+<tr><th>Piece</th><th>Shapes</th><th>Cells</th><th>Chance</th></tr>
+<tr><td>Single</td><td><svg data-pagefind-ignore width="14" height="14" viewBox="0 0 14 14" role="img" aria-label="1 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FF5C68"/></svg></td><td>1</td><td>4.2%</td></tr>
+<tr><td>Line of 2</td><td><svg data-pagefind-ignore width="28" height="14" viewBox="0 0 28 14" role="img" aria-label="2 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFA03C"/></svg> <svg data-pagefind-ignore width="14" height="28" viewBox="0 0 14 28" role="img" aria-label="2 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FFA03C"/></svg></td><td>2</td><td>12.5%</td></tr>
+<tr><td>Line of 3</td><td><svg data-pagefind-ignore width="42" height="14" viewBox="0 0 42 14" role="img" aria-label="3 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#FFD640"/></svg> <svg data-pagefind-ignore width="14" height="42" viewBox="0 0 14 42" role="img" aria-label="3 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FFD640"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#FFD640"/></svg></td><td>3</td><td>12.5%</td></tr>
+<tr><td>Line of 4</td><td><svg data-pagefind-ignore width="56" height="14" viewBox="0 0 56 14" role="img" aria-label="4 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="43" y="1" width="12" height="12" rx="2" fill="#60DE78"/></svg> <svg data-pagefind-ignore width="14" height="56" viewBox="0 0 14 56" role="img" aria-label="4 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="43" width="12" height="12" rx="2" fill="#60DE78"/></svg></td><td>4</td><td>8.3%</td></tr>
+<tr><td>Line of 5</td><td><svg data-pagefind-ignore width="70" height="14" viewBox="0 0 70 14" role="img" aria-label="5 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="43" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="57" y="1" width="12" height="12" rx="2" fill="#48B0FF"/></svg> <svg data-pagefind-ignore width="14" height="70" viewBox="0 0 14 70" role="img" aria-label="5 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="43" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="57" width="12" height="12" rx="2" fill="#48B0FF"/></svg></td><td>5</td><td>4.2%</td></tr>
+<tr><td>2x2 square</td><td><svg data-pagefind-ignore width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="4 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#B074FF"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#B074FF"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#B074FF"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#B074FF"/></svg></td><td>4</td><td>6.3%</td></tr>
+<tr><td>3x3 square</td><td><svg data-pagefind-ignore width="42" height="42" viewBox="0 0 42 42" role="img" aria-label="9 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="29" y="15" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="15" y="29" width="12" height="12" rx="2" fill="#FF5C68"/><rect x="29" y="29" width="12" height="12" rx="2" fill="#FF5C68"/></svg></td><td>9</td><td>2.1%</td></tr>
+<tr><td>Small corner</td><td><svg data-pagefind-ignore width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="3 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FFD640"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#FFD640"/></svg> <svg data-pagefind-ignore width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="3 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FFD640"/></svg> <svg data-pagefind-ignore width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="3 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#FFD640"/></svg> <svg data-pagefind-ignore width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="3 cell piece"><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFD640"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FFD640"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#FFD640"/></svg></td><td>3</td><td>16.7%</td></tr>
+<tr><td>Large corner</td><td><svg data-pagefind-ignore width="42" height="42" viewBox="0 0 42 42" role="img" aria-label="5 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#60DE78"/><rect x="15" y="29" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="29" width="12" height="12" rx="2" fill="#60DE78"/></svg> <svg data-pagefind-ignore width="42" height="42" viewBox="0 0 42 42" role="img" aria-label="5 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#60DE78"/></svg> <svg data-pagefind-ignore width="42" height="42" viewBox="0 0 42 42" role="img" aria-label="5 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="15" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="29" width="12" height="12" rx="2" fill="#60DE78"/></svg> <svg data-pagefind-ignore width="42" height="42" viewBox="0 0 42 42" role="img" aria-label="5 cell piece"><rect x="29" y="1" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="15" width="12" height="12" rx="2" fill="#60DE78"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#60DE78"/><rect x="15" y="29" width="12" height="12" rx="2" fill="#60DE78"/><rect x="29" y="29" width="12" height="12" rx="2" fill="#60DE78"/></svg></td><td>5</td><td>8.3%</td></tr>
+<tr><td>T piece</td><td><svg data-pagefind-ignore width="42" height="28" viewBox="0 0 42 28" role="img" aria-label="4 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#48B0FF"/></svg> <svg data-pagefind-ignore width="42" height="28" viewBox="0 0 42 28" role="img" aria-label="4 cell piece"><rect x="15" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="29" y="15" width="12" height="12" rx="2" fill="#48B0FF"/></svg> <svg data-pagefind-ignore width="28" height="42" viewBox="0 0 28 42" role="img" aria-label="4 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#48B0FF"/></svg> <svg data-pagefind-ignore width="28" height="42" viewBox="0 0 28 42" role="img" aria-label="4 cell piece"><rect x="15" y="1" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#48B0FF"/><rect x="15" y="29" width="12" height="12" rx="2" fill="#48B0FF"/></svg></td><td>4</td><td>12.5%</td></tr>
+<tr><td>S and Z pieces</td><td><svg data-pagefind-ignore width="42" height="28" viewBox="0 0 42 28" role="img" aria-label="4 cell piece"><rect x="15" y="1" width="12" height="12" rx="2" fill="#B074FF"/><rect x="29" y="1" width="12" height="12" rx="2" fill="#B074FF"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#B074FF"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#B074FF"/></svg> <svg data-pagefind-ignore width="42" height="28" viewBox="0 0 42 28" role="img" aria-label="4 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="29" y="15" width="12" height="12" rx="2" fill="#FFA03C"/></svg> <svg data-pagefind-ignore width="28" height="42" viewBox="0 0 28 42" role="img" aria-label="4 cell piece"><rect x="1" y="1" width="12" height="12" rx="2" fill="#B074FF"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#B074FF"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#B074FF"/><rect x="15" y="29" width="12" height="12" rx="2" fill="#B074FF"/></svg> <svg data-pagefind-ignore width="28" height="42" viewBox="0 0 28 42" role="img" aria-label="4 cell piece"><rect x="15" y="1" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="1" y="15" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="15" y="15" width="12" height="12" rx="2" fill="#FFA03C"/><rect x="1" y="29" width="12" height="12" rx="2" fill="#FFA03C"/></svg></td><td>4</td><td>12.5%</td></tr>
+</table>
+</section><section>
+<h2 id="block-upgrades">Block Upgrades</h2>
+<ul>
+<li>Currency: <span class="g g-Blocks">Blocks</span></li>
+<li>Unlocked at: <a href="./tiers.html">Tier 22</a></li>
+<li>Automated by: <a href="./block-tree.html#node-BlockCoreOG">Block Tree</a></li>
+<li>Reset when you make <span class="g g-Cubes">Cubes</span></li>
+</ul>
+<table>
+<tr><th>Upgrade</th><th>Boosts</th><th>Max level</th><th>First cost</th><th>Boost at max</th></tr>
+<tr><td><a href="#blockupgrades-blockmulti">Block Multi</a></td><td><span class="g g-Blocks">Blocks</span></td><td>18 → 48</td><td>15 <span class="g g-Blocks">Blocks</span></td><td>x283.4M</td></tr>
+<tr><td><a href="#blockupgrades-blockfit">Fitting Blocks</a></td><td><span class="g g-BlockFitChance">Fitting Blocks</span></td><td>40</td><td>60 <span class="g g-Blocks">Blocks</span></td><td>+40%</td></tr>
+<tr><td><a href="#blockupgrades-blockcombo">Combo Boost</a></td><td><span class="g g-BlockComboBoost">Combo Boost</span></td><td>10 → 30</td><td>150 <span class="g g-Blocks">Blocks</span></td><td>x4</td></tr>
+<tr><td><a href="#blockupgrades-blockcombotime">Combo Time</a></td><td><span class="g g-BlockComboTime">Combo Time</span></td><td>20</td><td>250 <span class="g g-Blocks">Blocks</span></td><td>x2</td></tr>
+<tr><td><a href="#blockupgrades-blockcubes">Cube Multi</a></td><td><span class="g g-Cubes">Cubes</span></td><td>9 → 63</td><td>500 <span class="g g-Blocks">Blocks</span></td><td>x1.27M</td></tr>
+<tr><td><a href="#blockupgrades-blockmulti2">Block Multi 2</a></td><td><span class="g g-Blocks">Blocks</span></td><td>6 → 36</td><td>1.4Oc <span class="g g-Blocks">Blocks</span></td><td>x2.18M</td></tr>
+<tr><td><a href="#blockupgrades-blockmulti3">Block Multi 3</a></td><td><span class="g g-Blocks">Blocks</span></td><td>6 → 48</td><td>630Dc <span class="g g-Blocks">Blocks</span></td><td>x283.4M</td></tr>
+</table>
+<h3 id="blockupgrades-blockmulti">Block Multi</h3>
+<p>Boosts <span class="g g-Blocks">Blocks</span> · 18 levels, up to 48 at <a href="./block-puzzle.html#cubeupgrades-cubeexplosions">Cube Explosion Multi</a> level 5 · x1 → x283.4M · [+6 Levels every Cube Explosion Multi] · Total cost: 374.9Sx <span class="g g-Blocks">Blocks</span></p><details data-pagefind-ignore><summary>Levels (48)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>15 <span class="g g-Blocks">Blocks</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>44 <span class="g g-Blocks">Blocks</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>132 <span class="g g-Blocks">Blocks</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>392 <span class="g g-Blocks">Blocks</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>1.17k <span class="g g-Blocks">Blocks</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>3.47k <span class="g g-Blocks">Blocks</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>10.29k <span class="g g-Blocks">Blocks</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>30.58k <span class="g g-Blocks">Blocks</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>90.81k <span class="g g-Blocks">Blocks</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>269.7k <span class="g g-Blocks">Blocks</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>801k <span class="g g-Blocks">Blocks</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>2.38M <span class="g g-Blocks">Blocks</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>7.07M <span class="g g-Blocks">Blocks</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>20.99M <span class="g g-Blocks">Blocks</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>62.33M <span class="g g-Blocks">Blocks</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>185.1M <span class="g g-Blocks">Blocks</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>549.8M <span class="g g-Blocks">Blocks</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>1.63B <span class="g g-Blocks">Blocks</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>4.85B <span class="g g-Blocks">Blocks</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>14.4B <span class="g g-Blocks">Blocks</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>42.78B <span class="g g-Blocks">Blocks</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>127.1B <span class="g g-Blocks">Blocks</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>377.3B <span class="g g-Blocks">Blocks</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>1.12T <span class="g g-Blocks">Blocks</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>3.33T <span class="g g-Blocks">Blocks</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>9.89T <span class="g g-Blocks">Blocks</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>29.36T <span class="g g-Blocks">Blocks</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>87.2T <span class="g g-Blocks">Blocks</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>259T <span class="g g-Blocks">Blocks</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>769.2T <span class="g g-Blocks">Blocks</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>2.28Qd <span class="g g-Blocks">Blocks</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>6.78Qd <span class="g g-Blocks">Blocks</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>20.15Qd <span class="g g-Blocks">Blocks</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>59.85Qd <span class="g g-Blocks">Blocks</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>177.8Qd <span class="g g-Blocks">Blocks</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>527.9Qd <span class="g g-Blocks">Blocks</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>1.57Qn <span class="g g-Blocks">Blocks</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>4.66Qn <span class="g g-Blocks">Blocks</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>13.83Qn <span class="g g-Blocks">Blocks</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>41.08Qn <span class="g g-Blocks">Blocks</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>122Qn <span class="g g-Blocks">Blocks</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>362.3Qn <span class="g g-Blocks">Blocks</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>1.08Sx <span class="g g-Blocks">Blocks</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>3.2Sx <span class="g g-Blocks">Blocks</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>9.49Sx <span class="g g-Blocks">Blocks</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>28.19Sx <span class="g g-Blocks">Blocks</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>83.73Sx <span class="g g-Blocks">Blocks</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>248.7Sx <span class="g g-Blocks">Blocks</span></td><td>x283.4M</td></tr>
+</table>
+</details>
+<h3 id="blockupgrades-blockfit">Fitting Blocks</h3>
+<p>Boosts <span class="g g-BlockFitChance">Fitting Blocks</span> · 40 levels · +0% → +40% · [Chance a dealt piece fits the board] · Total cost: 1.33B <span class="g g-Blocks">Blocks</span></p><details data-pagefind-ignore><summary>Levels (40)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>60 <span class="g g-Blocks">Blocks</span></td><td>+1%</td></tr>
+<tr><td>2</td><td>90 <span class="g g-Blocks">Blocks</span></td><td>+2%</td></tr>
+<tr><td>3</td><td>135 <span class="g g-Blocks">Blocks</span></td><td>+3%</td></tr>
+<tr><td>4</td><td>202 <span class="g g-Blocks">Blocks</span></td><td>+4%</td></tr>
+<tr><td>5</td><td>303 <span class="g g-Blocks">Blocks</span></td><td>+5%</td></tr>
+<tr><td>6</td><td>455 <span class="g g-Blocks">Blocks</span></td><td>+6%</td></tr>
+<tr><td>7</td><td>683 <span class="g g-Blocks">Blocks</span></td><td>+7%</td></tr>
+<tr><td>8</td><td>1.02k <span class="g g-Blocks">Blocks</span></td><td>+8%</td></tr>
+<tr><td>9</td><td>1.54k <span class="g g-Blocks">Blocks</span></td><td>+9%</td></tr>
+<tr><td>10</td><td>2.31k <span class="g g-Blocks">Blocks</span></td><td>+10%</td></tr>
+<tr><td>11</td><td>3.46k <span class="g g-Blocks">Blocks</span></td><td>+11%</td></tr>
+<tr><td>12</td><td>5.19k <span class="g g-Blocks">Blocks</span></td><td>+12%</td></tr>
+<tr><td>13</td><td>7.78k <span class="g g-Blocks">Blocks</span></td><td>+13%</td></tr>
+<tr><td>14</td><td>11.68k <span class="g g-Blocks">Blocks</span></td><td>+14%</td></tr>
+<tr><td>15</td><td>17.51k <span class="g g-Blocks">Blocks</span></td><td>+15%</td></tr>
+<tr><td>16</td><td>26.27k <span class="g g-Blocks">Blocks</span></td><td>+16%</td></tr>
+<tr><td>17</td><td>39.41k <span class="g g-Blocks">Blocks</span></td><td>+17%</td></tr>
+<tr><td>18</td><td>59.12k <span class="g g-Blocks">Blocks</span></td><td>+18%</td></tr>
+<tr><td>19</td><td>88.67k <span class="g g-Blocks">Blocks</span></td><td>+19%</td></tr>
+<tr><td>20</td><td>133k <span class="g g-Blocks">Blocks</span></td><td>+20%</td></tr>
+<tr><td>21</td><td>199.5k <span class="g g-Blocks">Blocks</span></td><td>+21%</td></tr>
+<tr><td>22</td><td>299.3k <span class="g g-Blocks">Blocks</span></td><td>+22%</td></tr>
+<tr><td>23</td><td>448.9k <span class="g g-Blocks">Blocks</span></td><td>+23%</td></tr>
+<tr><td>24</td><td>673.4k <span class="g g-Blocks">Blocks</span></td><td>+24%</td></tr>
+<tr><td>25</td><td>1.01M <span class="g g-Blocks">Blocks</span></td><td>+25%</td></tr>
+<tr><td>26</td><td>1.52M <span class="g g-Blocks">Blocks</span></td><td>+26%</td></tr>
+<tr><td>27</td><td>2.27M <span class="g g-Blocks">Blocks</span></td><td>+27%</td></tr>
+<tr><td>28</td><td>3.41M <span class="g g-Blocks">Blocks</span></td><td>+28%</td></tr>
+<tr><td>29</td><td>5.11M <span class="g g-Blocks">Blocks</span></td><td>+29%</td></tr>
+<tr><td>30</td><td>7.67M <span class="g g-Blocks">Blocks</span></td><td>+30%</td></tr>
+<tr><td>31</td><td>11.51M <span class="g g-Blocks">Blocks</span></td><td>+31%</td></tr>
+<tr><td>32</td><td>17.26M <span class="g g-Blocks">Blocks</span></td><td>+32%</td></tr>
+<tr><td>33</td><td>25.89M <span class="g g-Blocks">Blocks</span></td><td>+33%</td></tr>
+<tr><td>34</td><td>38.83M <span class="g g-Blocks">Blocks</span></td><td>+34%</td></tr>
+<tr><td>35</td><td>58.24M <span class="g g-Blocks">Blocks</span></td><td>+35%</td></tr>
+<tr><td>36</td><td>87.37M <span class="g g-Blocks">Blocks</span></td><td>+36%</td></tr>
+<tr><td>37</td><td>131M <span class="g g-Blocks">Blocks</span></td><td>+37%</td></tr>
+<tr><td>38</td><td>196.6M <span class="g g-Blocks">Blocks</span></td><td>+38%</td></tr>
+<tr><td>39</td><td>294.9M <span class="g g-Blocks">Blocks</span></td><td>+39%</td></tr>
+<tr><td>40</td><td>442.3M <span class="g g-Blocks">Blocks</span></td><td>+40%</td></tr>
+</table>
+</details>
+<h3 id="blockupgrades-blockcombo">Combo Boost</h3>
+<p>Boosts <span class="g g-BlockComboBoost">Combo Boost</span> · 10 levels, up to 30 at <a href="./block-puzzle.html#cubeupgrades-cubeexplosions">Cube Explosion Multi</a> level 5 · x1 → x4 · [+4 Levels every Cube Explosion Multi] · Total cost: 158.5Sx <span class="g g-Blocks">Blocks</span></p><details data-pagefind-ignore><summary>Levels (30)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>150 <span class="g g-Blocks">Blocks</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>790 <span class="g g-Blocks">Blocks</span></td><td>x1.2</td></tr>
+<tr><td>3</td><td>4.16k <span class="g g-Blocks">Blocks</span></td><td>x1.3</td></tr>
+<tr><td>4</td><td>21.95k <span class="g g-Blocks">Blocks</span></td><td>x1.4</td></tr>
+<tr><td>5</td><td>115.7k <span class="g g-Blocks">Blocks</span></td><td>x1.5</td></tr>
+<tr><td>6</td><td>609.7k <span class="g g-Blocks">Blocks</span></td><td>x1.6</td></tr>
+<tr><td>7</td><td>3.21M <span class="g g-Blocks">Blocks</span></td><td>x1.7</td></tr>
+<tr><td>8</td><td>16.93M <span class="g g-Blocks">Blocks</span></td><td>x1.8</td></tr>
+<tr><td>9</td><td>89.24M <span class="g g-Blocks">Blocks</span></td><td>x1.9</td></tr>
+<tr><td>10</td><td>470.3M <span class="g g-Blocks">Blocks</span></td><td>x2</td></tr>
+<tr><td>11</td><td>2.48B <span class="g g-Blocks">Blocks</span></td><td>x2.1</td></tr>
+<tr><td>12</td><td>13.06B <span class="g g-Blocks">Blocks</span></td><td>x2.2</td></tr>
+<tr><td>13</td><td>68.84B <span class="g g-Blocks">Blocks</span></td><td>x2.3</td></tr>
+<tr><td>14</td><td>362.8B <span class="g g-Blocks">Blocks</span></td><td>x2.4</td></tr>
+<tr><td>15</td><td>1.91T <span class="g g-Blocks">Blocks</span></td><td>x2.5</td></tr>
+<tr><td>16</td><td>10.08T <span class="g g-Blocks">Blocks</span></td><td>x2.6</td></tr>
+<tr><td>17</td><td>53.1T <span class="g g-Blocks">Blocks</span></td><td>x2.7</td></tr>
+<tr><td>18</td><td>279.8T <span class="g g-Blocks">Blocks</span></td><td>x2.8</td></tr>
+<tr><td>19</td><td>1.47Qd <span class="g g-Blocks">Blocks</span></td><td>x2.9</td></tr>
+<tr><td>20</td><td>7.77Qd <span class="g g-Blocks">Blocks</span></td><td>x3</td></tr>
+<tr><td>21</td><td>40.95Qd <span class="g g-Blocks">Blocks</span></td><td>x3.1</td></tr>
+<tr><td>22</td><td>215.8Qd <span class="g g-Blocks">Blocks</span></td><td>x3.2</td></tr>
+<tr><td>23</td><td>1.14Qn <span class="g g-Blocks">Blocks</span></td><td>x3.3</td></tr>
+<tr><td>24</td><td>5.99Qn <span class="g g-Blocks">Blocks</span></td><td>x3.4</td></tr>
+<tr><td>25</td><td>31.59Qn <span class="g g-Blocks">Blocks</span></td><td>x3.5</td></tr>
+<tr><td>26</td><td>166.5Qn <span class="g g-Blocks">Blocks</span></td><td>x3.6</td></tr>
+<tr><td>27</td><td>877.3Qn <span class="g g-Blocks">Blocks</span></td><td>x3.7</td></tr>
+<tr><td>28</td><td>4.62Sx <span class="g g-Blocks">Blocks</span></td><td>x3.8</td></tr>
+<tr><td>29</td><td>24.37Sx <span class="g g-Blocks">Blocks</span></td><td>x3.9</td></tr>
+<tr><td>30</td><td>128.4Sx <span class="g g-Blocks">Blocks</span></td><td>x4</td></tr>
+</table>
+</details>
+<h3 id="blockupgrades-blockcombotime">Combo Time</h3>
+<p>Boosts <span class="g g-BlockComboTime">Combo Time</span> · 20 levels · x1 → x2 · Total cost: 1.66M <span class="g g-Blocks">Blocks</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>250 <span class="g g-Blocks">Blocks</span></td><td>x1.05</td></tr>
+<tr><td>2</td><td>375 <span class="g g-Blocks">Blocks</span></td><td>x1.1</td></tr>
+<tr><td>3</td><td>562 <span class="g g-Blocks">Blocks</span></td><td>x1.15</td></tr>
+<tr><td>4</td><td>843 <span class="g g-Blocks">Blocks</span></td><td>x1.2</td></tr>
+<tr><td>5</td><td>1.26k <span class="g g-Blocks">Blocks</span></td><td>x1.25</td></tr>
+<tr><td>6</td><td>1.9k <span class="g g-Blocks">Blocks</span></td><td>x1.3</td></tr>
+<tr><td>7</td><td>2.85k <span class="g g-Blocks">Blocks</span></td><td>x1.35</td></tr>
+<tr><td>8</td><td>4.27k <span class="g g-Blocks">Blocks</span></td><td>x1.4</td></tr>
+<tr><td>9</td><td>6.41k <span class="g g-Blocks">Blocks</span></td><td>x1.45</td></tr>
+<tr><td>10</td><td>9.61k <span class="g g-Blocks">Blocks</span></td><td>x1.5</td></tr>
+<tr><td>11</td><td>14.42k <span class="g g-Blocks">Blocks</span></td><td>x1.55</td></tr>
+<tr><td>12</td><td>21.62k <span class="g g-Blocks">Blocks</span></td><td>x1.6</td></tr>
+<tr><td>13</td><td>32.44k <span class="g g-Blocks">Blocks</span></td><td>x1.65</td></tr>
+<tr><td>14</td><td>48.65k <span class="g g-Blocks">Blocks</span></td><td>x1.7</td></tr>
+<tr><td>15</td><td>72.98k <span class="g g-Blocks">Blocks</span></td><td>x1.75</td></tr>
+<tr><td>16</td><td>109.5k <span class="g g-Blocks">Blocks</span></td><td>x1.8</td></tr>
+<tr><td>17</td><td>164.2k <span class="g g-Blocks">Blocks</span></td><td>x1.85</td></tr>
+<tr><td>18</td><td>246.3k <span class="g g-Blocks">Blocks</span></td><td>x1.9</td></tr>
+<tr><td>19</td><td>369.5k <span class="g g-Blocks">Blocks</span></td><td>x1.95</td></tr>
+<tr><td>20</td><td>554.2k <span class="g g-Blocks">Blocks</span></td><td>x2</td></tr>
+</table>
+</details>
+<h3 id="blockupgrades-blockcubes">Cube Multi</h3>
+<p>Boosts <span class="g g-Cubes">Cubes</span> · 9 levels, up to 63 at <a href="./block-puzzle.html#cubeupgrades-cubeexplosions">Cube Explosion Multi</a> level 18 · x1 → x1.27M · [+3 Levels every Cube Explosion Multi] · Total cost: 132.2NoDc <span class="g g-Blocks">Blocks</span></p><details data-pagefind-ignore><summary>Levels (63)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>500 <span class="g g-Blocks">Blocks</span></td><td>x1.25</td></tr>
+<tr><td>2</td><td>4.53k <span class="g g-Blocks">Blocks</span></td><td>x1.56</td></tr>
+<tr><td>3</td><td>41.13k <span class="g g-Blocks">Blocks</span></td><td>x1.95</td></tr>
+<tr><td>4</td><td>373.1k <span class="g g-Blocks">Blocks</span></td><td>x2.44</td></tr>
+<tr><td>5</td><td>3.38M <span class="g g-Blocks">Blocks</span></td><td>x3.05</td></tr>
+<tr><td>6</td><td>30.69M <span class="g g-Blocks">Blocks</span></td><td>x3.81</td></tr>
+<tr><td>7</td><td>278.4M <span class="g g-Blocks">Blocks</span></td><td>x4.77</td></tr>
+<tr><td>8</td><td>2.52B <span class="g g-Blocks">Blocks</span></td><td>x5.96</td></tr>
+<tr><td>9</td><td>22.9B <span class="g g-Blocks">Blocks</span></td><td>x7.45</td></tr>
+<tr><td>10</td><td>207.7B <span class="g g-Blocks">Blocks</span></td><td>x9.31</td></tr>
+<tr><td>11</td><td>1.88T <span class="g g-Blocks">Blocks</span></td><td>x11.64</td></tr>
+<tr><td>12</td><td>17.09T <span class="g g-Blocks">Blocks</span></td><td>x14.55</td></tr>
+<tr><td>13</td><td>155T <span class="g g-Blocks">Blocks</span></td><td>x18.19</td></tr>
+<tr><td>14</td><td>1.41Qd <span class="g g-Blocks">Blocks</span></td><td>x22.74</td></tr>
+<tr><td>15</td><td>12.75Qd <span class="g g-Blocks">Blocks</span></td><td>x28.42</td></tr>
+<tr><td>16</td><td>115.6Qd <span class="g g-Blocks">Blocks</span></td><td>x35.53</td></tr>
+<tr><td>17</td><td>1.05Qn <span class="g g-Blocks">Blocks</span></td><td>x44.41</td></tr>
+<tr><td>18</td><td>9.51Qn <span class="g g-Blocks">Blocks</span></td><td>x55.51</td></tr>
+<tr><td>19</td><td>86.28Qn <span class="g g-Blocks">Blocks</span></td><td>x69.39</td></tr>
+<tr><td>20</td><td>782.5Qn <span class="g g-Blocks">Blocks</span></td><td>x86.74</td></tr>
+<tr><td>21</td><td>7.1Sx <span class="g g-Blocks">Blocks</span></td><td>x108.4</td></tr>
+<tr><td>22</td><td>64.38Sx <span class="g g-Blocks">Blocks</span></td><td>x135.5</td></tr>
+<tr><td>23</td><td>583.9Sx <span class="g g-Blocks">Blocks</span></td><td>x169.4</td></tr>
+<tr><td>24</td><td>5.3Sp <span class="g g-Blocks">Blocks</span></td><td>x211.8</td></tr>
+<tr><td>25</td><td>48.03Sp <span class="g g-Blocks">Blocks</span></td><td>x264.7</td></tr>
+<tr><td>26</td><td>435.7Sp <span class="g g-Blocks">Blocks</span></td><td>x330.9</td></tr>
+<tr><td>27</td><td>3.95Oc <span class="g g-Blocks">Blocks</span></td><td>x413.6</td></tr>
+<tr><td>28</td><td>35.84Oc <span class="g g-Blocks">Blocks</span></td><td>x517</td></tr>
+<tr><td>29</td><td>325.1Oc <span class="g g-Blocks">Blocks</span></td><td>x646.2</td></tr>
+<tr><td>30</td><td>2.95No <span class="g g-Blocks">Blocks</span></td><td>x807.8</td></tr>
+<tr><td>31</td><td>26.74No <span class="g g-Blocks">Blocks</span></td><td>x1.01k</td></tr>
+<tr><td>32</td><td>242.5No <span class="g g-Blocks">Blocks</span></td><td>x1.26k</td></tr>
+<tr><td>33</td><td>2.2Dc <span class="g g-Blocks">Blocks</span></td><td>x1.58k</td></tr>
+<tr><td>34</td><td>19.95Dc <span class="g g-Blocks">Blocks</span></td><td>x1.97k</td></tr>
+<tr><td>35</td><td>181Dc <span class="g g-Blocks">Blocks</span></td><td>x2.47k</td></tr>
+<tr><td>36</td><td>1.64UDc <span class="g g-Blocks">Blocks</span></td><td>x3.08k</td></tr>
+<tr><td>37</td><td>14.89UDc <span class="g g-Blocks">Blocks</span></td><td>x3.85k</td></tr>
+<tr><td>38</td><td>135UDc <span class="g g-Blocks">Blocks</span></td><td>x4.81k</td></tr>
+<tr><td>39</td><td>1.22DDc <span class="g g-Blocks">Blocks</span></td><td>x6.02k</td></tr>
+<tr><td>40</td><td>11.11DDc <span class="g g-Blocks">Blocks</span></td><td>x7.52k</td></tr>
+<tr><td>41</td><td>100.8DDc <span class="g g-Blocks">Blocks</span></td><td>x9.4k</td></tr>
+<tr><td>42</td><td>913.8DDc <span class="g g-Blocks">Blocks</span></td><td>x11.75k</td></tr>
+<tr><td>43</td><td>8.29TDc <span class="g g-Blocks">Blocks</span></td><td>x14.69k</td></tr>
+<tr><td>44</td><td>75.18TDc <span class="g g-Blocks">Blocks</span></td><td>x18.37k</td></tr>
+<tr><td>45</td><td>681.9TDc <span class="g g-Blocks">Blocks</span></td><td>x22.96k</td></tr>
+<tr><td>46</td><td>6.18QdDc <span class="g g-Blocks">Blocks</span></td><td>x28.7k</td></tr>
+<tr><td>47</td><td>56.09QdDc <span class="g g-Blocks">Blocks</span></td><td>x35.87k</td></tr>
+<tr><td>48</td><td>508.8QdDc <span class="g g-Blocks">Blocks</span></td><td>x44.84k</td></tr>
+<tr><td>49</td><td>4.61QnDc <span class="g g-Blocks">Blocks</span></td><td>x56.05k</td></tr>
+<tr><td>50</td><td>41.85QnDc <span class="g g-Blocks">Blocks</span></td><td>x70.06k</td></tr>
+<tr><td>51</td><td>379.6QnDc <span class="g g-Blocks">Blocks</span></td><td>x87.58k</td></tr>
+<tr><td>52</td><td>3.44SxDc <span class="g g-Blocks">Blocks</span></td><td>x109.5k</td></tr>
+<tr><td>53</td><td>31.23SxDc <span class="g g-Blocks">Blocks</span></td><td>x136.8k</td></tr>
+<tr><td>54</td><td>283.2SxDc <span class="g g-Blocks">Blocks</span></td><td>x171.1k</td></tr>
+<tr><td>55</td><td>2.57SpDc <span class="g g-Blocks">Blocks</span></td><td>x213.8k</td></tr>
+<tr><td>56</td><td>23.3SpDc <span class="g g-Blocks">Blocks</span></td><td>x267.3k</td></tr>
+<tr><td>57</td><td>211.3SpDc <span class="g g-Blocks">Blocks</span></td><td>x334.1k</td></tr>
+<tr><td>58</td><td>1.92OcDc <span class="g g-Blocks">Blocks</span></td><td>x417.6k</td></tr>
+<tr><td>59</td><td>17.39OcDc <span class="g g-Blocks">Blocks</span></td><td>x522k</td></tr>
+<tr><td>60</td><td>157.7OcDc <span class="g g-Blocks">Blocks</span></td><td>x652.5k</td></tr>
+<tr><td>61</td><td>1.43NoDc <span class="g g-Blocks">Blocks</span></td><td>x815.7k</td></tr>
+<tr><td>62</td><td>12.97NoDc <span class="g g-Blocks">Blocks</span></td><td>x1.02M</td></tr>
+<tr><td>63</td><td>117.7NoDc <span class="g g-Blocks">Blocks</span></td><td>x1.27M</td></tr>
+</table>
+</details>
+<h3 id="blockupgrades-blockmulti2">Block Multi 2</h3>
+<p>Boosts <span class="g g-Blocks">Blocks</span> · 6 levels, up to 36 at <a href="./block-puzzle.html#cubeupgrades-cubeexplosions">Cube Explosion Multi</a> level 11 · x1 → x2.18M · [+6 Levels every Cube Explosion Multi] · Total cost: 64.74DDc <span class="g g-Blocks">Blocks</span> · Unlocked at: <a href="./block-puzzle.html#cubeupgrades-cubeexplosions">Cube Explosion Multi</a> level 6</p><details data-pagefind-ignore><summary>Levels (36)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1.4Oc <span class="g g-Blocks">Blocks</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>3.39Oc <span class="g g-Blocks">Blocks</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>8.2Oc <span class="g g-Blocks">Blocks</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>19.84Oc <span class="g g-Blocks">Blocks</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>48.02Oc <span class="g g-Blocks">Blocks</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>116.2Oc <span class="g g-Blocks">Blocks</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>281.2Oc <span class="g g-Blocks">Blocks</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>680.5Oc <span class="g g-Blocks">Blocks</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>1.65No <span class="g g-Blocks">Blocks</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>3.99No <span class="g g-Blocks">Blocks</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>9.64No <span class="g g-Blocks">Blocks</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>23.34No <span class="g g-Blocks">Blocks</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>56.48No <span class="g g-Blocks">Blocks</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>136.7No <span class="g g-Blocks">Blocks</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>330.8No <span class="g g-Blocks">Blocks</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>800.5No <span class="g g-Blocks">Blocks</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>1.94Dc <span class="g g-Blocks">Blocks</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>4.69Dc <span class="g g-Blocks">Blocks</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>11.35Dc <span class="g g-Blocks">Blocks</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>27.45Dc <span class="g g-Blocks">Blocks</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>66.44Dc <span class="g g-Blocks">Blocks</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>160.8Dc <span class="g g-Blocks">Blocks</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>389.1Dc <span class="g g-Blocks">Blocks</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>941.6Dc <span class="g g-Blocks">Blocks</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>2.28UDc <span class="g g-Blocks">Blocks</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>5.51UDc <span class="g g-Blocks">Blocks</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>13.35UDc <span class="g g-Blocks">Blocks</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>32.3UDc <span class="g g-Blocks">Blocks</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>78.16UDc <span class="g g-Blocks">Blocks</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>189.1UDc <span class="g g-Blocks">Blocks</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>457.7UDc <span class="g g-Blocks">Blocks</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>1.11DDc <span class="g g-Blocks">Blocks</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>2.68DDc <span class="g g-Blocks">Blocks</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>6.49DDc <span class="g g-Blocks">Blocks</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>15.7DDc <span class="g g-Blocks">Blocks</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>37.99DDc <span class="g g-Blocks">Blocks</span></td><td>x2.18M</td></tr>
+</table>
+</details>
+<h3 id="blockupgrades-blockmulti3">Block Multi 3</h3>
+<p>Boosts <span class="g g-Blocks">Blocks</span> · 6 levels, up to 48 at <a href="./block-puzzle.html#cubeupgrades-cubeexplosions">Cube Explosion Multi</a> level 19 · x1 → x283.4M · [+6 Levels every Cube Explosion Multi] · Total cost: 28.09UVt <span class="g g-Blocks">Blocks</span> · Unlocked at: <a href="./block-puzzle.html#cubeupgrades-cubeexplosions">Cube Explosion Multi</a> level 12</p><details data-pagefind-ignore><summary>Levels (48)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>630Dc <span class="g g-Blocks">Blocks</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>2.95UDc <span class="g g-Blocks">Blocks</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>13.86UDc <span class="g g-Blocks">Blocks</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>64.99UDc <span class="g g-Blocks">Blocks</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>304.8UDc <span class="g g-Blocks">Blocks</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>1.43DDc <span class="g g-Blocks">Blocks</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>6.7DDc <span class="g g-Blocks">Blocks</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>31.44DDc <span class="g g-Blocks">Blocks</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>147.5DDc <span class="g g-Blocks">Blocks</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>691.7DDc <span class="g g-Blocks">Blocks</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>3.24TDc <span class="g g-Blocks">Blocks</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>15.21TDc <span class="g g-Blocks">Blocks</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>71.35TDc <span class="g g-Blocks">Blocks</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>334.6TDc <span class="g g-Blocks">Blocks</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>1.57QdDc <span class="g g-Blocks">Blocks</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>7.36QdDc <span class="g g-Blocks">Blocks</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>34.52QdDc <span class="g g-Blocks">Blocks</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>161.9QdDc <span class="g g-Blocks">Blocks</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>759.4QdDc <span class="g g-Blocks">Blocks</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>3.56QnDc <span class="g g-Blocks">Blocks</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>16.7QnDc <span class="g g-Blocks">Blocks</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>78.34QnDc <span class="g g-Blocks">Blocks</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>367.4QnDc <span class="g g-Blocks">Blocks</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>1.72SxDc <span class="g g-Blocks">Blocks</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>8.08SxDc <span class="g g-Blocks">Blocks</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>37.9SxDc <span class="g g-Blocks">Blocks</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>177.8SxDc <span class="g g-Blocks">Blocks</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>833.7SxDc <span class="g g-Blocks">Blocks</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>3.91SpDc <span class="g g-Blocks">Blocks</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>18.34SpDc <span class="g g-Blocks">Blocks</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>86.01SpDc <span class="g g-Blocks">Blocks</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>403.4SpDc <span class="g g-Blocks">Blocks</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>1.89OcDc <span class="g g-Blocks">Blocks</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>8.87OcDc <span class="g g-Blocks">Blocks</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>41.61OcDc <span class="g g-Blocks">Blocks</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>195.2OcDc <span class="g g-Blocks">Blocks</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>915.3OcDc <span class="g g-Blocks">Blocks</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>4.29NoDc <span class="g g-Blocks">Blocks</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>20.13NoDc <span class="g g-Blocks">Blocks</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>94.42NoDc <span class="g g-Blocks">Blocks</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>442.8NoDc <span class="g g-Blocks">Blocks</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>2.08Vt <span class="g g-Blocks">Blocks</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>9.74Vt <span class="g g-Blocks">Blocks</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>45.68Vt <span class="g g-Blocks">Blocks</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>214.3Vt <span class="g g-Blocks">Blocks</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>1UVt <span class="g g-Blocks">Blocks</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>4.71UVt <span class="g g-Blocks">Blocks</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>22.1UVt <span class="g g-Blocks">Blocks</span></td><td>x283.4M</td></tr>
+</table>
+</details>
+</section><section>
+<h2 id="cubes">Cubes</h2>
+<ul>
+<li>Trade 2,500 <span class="g g-Blocks">Blocks</span> for 1 <span class="g g-Cubes">Cube</span>, before boosts. This resets your <span class="g g-Blocks">Blocks</span> and Block Upgrades.</li>
+<li>From <a href="./tiers.html">Tier 23</a> you earn <span class="g g-Cubes">Cubes</span> on their own without losing anything.</li>
+<li><span class="g g-Cubes">Cubes</span> pay for the Cube Upgrades, most of the <a href="./block-tree.html">Block Tree</a> and the <a href="./block-rune.html">Block Rune</a>.</li>
+</ul>
+</section><section>
+<h2 id="cube-upgrades">Cube Upgrades</h2>
+<p>The Explosion Multi upgrade is the heart of this board: every level raises the caps of most Block and Cube Upgrades.</p><ul>
+<li>Currency: <span class="g g-Cubes">Cubes</span></li>
+<li>Unlocked at: <a href="./tiers.html">Tier 22</a></li>
+<li>Automated at: <a href="./tiers.html">Tier 23</a></li>
+</ul>
+<table>
+<tr><th>Upgrade</th><th>Boosts</th><th>Max level</th><th>First cost</th><th>Boost at max</th></tr>
+<tr><td><a href="#cubeupgrades-cubeblockmulti">Block Multi</a></td><td><span class="g g-Blocks">Blocks</span></td><td>10 → 105</td><td>1 <span class="g g-Cubes">Cubes</span></td><td>x3.09Qn</td></tr>
+<tr><td><a href="#cubeupgrades-cubemulti">Cube Multi</a></td><td><span class="g g-Cubes">Cubes</span></td><td>8 → 84</td><td>3 <span class="g g-Cubes">Cubes</span></td><td>x619T</td></tr>
+<tr><td><a href="#cubeupgrades-cubeice">Ice Multi</a></td><td><span class="g g-Ice">Ice</span></td><td>2 → 20</td><td>5 <span class="g g-Cubes">Cubes</span></td><td>x3.33k</td></tr>
+<tr><td><a href="#cubeupgrades-cubeexplosions">Explosion Multi</a></td><td><span class="g g-Explosions">Explosions</span></td><td>20</td><td>2T <span class="g g-Cubes">Cubes</span></td><td>x10Dog</td></tr>
+<tr><td><a href="#cubeupgrades-cubecombo">Combo Boost</a></td><td><span class="g g-BlockComboBoost">Combo Boost</span></td><td>4 → 20</td><td>390T <span class="g g-Cubes">Cubes</span></td><td>x3</td></tr>
+<tr><td><a href="#cubeupgrades-cubefit">Fitting Blocks</a></td><td><span class="g g-BlockFitChance">Fitting Blocks</span></td><td>5 → 25</td><td>14Sx <span class="g g-Cubes">Cubes</span></td><td>+25%</td></tr>
+</table>
+<h3 id="cubeupgrades-cubeblockmulti">Block Multi</h3>
+<p>Boosts <span class="g g-Blocks">Blocks</span> · 10 levels, up to 105 at Explosion Multi level 19 · x1 → x3.09Qn · [+5 Levels every Explosion Multi] · Total cost: 2.94Tg <span class="g g-Cubes">Cubes</span></p><details data-pagefind-ignore><summary>Levels (105)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>1 <span class="g g-Cubes">Cubes</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>7 <span class="g g-Cubes">Cubes</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>62 <span class="g g-Cubes">Cubes</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>494 <span class="g g-Cubes">Cubes</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>3.91k <span class="g g-Cubes">Cubes</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>30.97k <span class="g g-Cubes">Cubes</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>244.9k <span class="g g-Cubes">Cubes</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>1.94M <span class="g g-Cubes">Cubes</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>15.33M <span class="g g-Cubes">Cubes</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>121.2M <span class="g g-Cubes">Cubes</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>958.9M <span class="g g-Cubes">Cubes</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>7.58B <span class="g g-Cubes">Cubes</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>60B <span class="g g-Cubes">Cubes</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>474.6B <span class="g g-Cubes">Cubes</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>3.75T <span class="g g-Cubes">Cubes</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>29.69T <span class="g g-Cubes">Cubes</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>234.9T <span class="g g-Cubes">Cubes</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>1.86Qd <span class="g g-Cubes">Cubes</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>14.7Qd <span class="g g-Cubes">Cubes</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>116.2Qd <span class="g g-Cubes">Cubes</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>919.5Qd <span class="g g-Cubes">Cubes</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>7.27Qn <span class="g g-Cubes">Cubes</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>57.53Qn <span class="g g-Cubes">Cubes</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>455.1Qn <span class="g g-Cubes">Cubes</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>3.6Sx <span class="g g-Cubes">Cubes</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>28.47Sx <span class="g g-Cubes">Cubes</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>225.2Sx <span class="g g-Cubes">Cubes</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>1.78Sp <span class="g g-Cubes">Cubes</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>14.09Sp <span class="g g-Cubes">Cubes</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>111.5Sp <span class="g g-Cubes">Cubes</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>881.6Sp <span class="g g-Cubes">Cubes</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>6.97Oc <span class="g g-Cubes">Cubes</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>55.16Oc <span class="g g-Cubes">Cubes</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>436.3Oc <span class="g g-Cubes">Cubes</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>3.45No <span class="g g-Cubes">Cubes</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>27.3No <span class="g g-Cubes">Cubes</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>216No <span class="g g-Cubes">Cubes</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>1.71Dc <span class="g g-Cubes">Cubes</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>13.51Dc <span class="g g-Cubes">Cubes</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>106.9Dc <span class="g g-Cubes">Cubes</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>845.4Dc <span class="g g-Cubes">Cubes</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>6.69UDc <span class="g g-Cubes">Cubes</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>52.89UDc <span class="g g-Cubes">Cubes</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>418.4UDc <span class="g g-Cubes">Cubes</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>3.31DDc <span class="g g-Cubes">Cubes</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>26.18DDc <span class="g g-Cubes">Cubes</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>207.1DDc <span class="g g-Cubes">Cubes</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>1.64TDc <span class="g g-Cubes">Cubes</span></td><td>x283.4M</td></tr>
+<tr><td>49</td><td>12.96TDc <span class="g g-Cubes">Cubes</span></td><td>x425.1M</td></tr>
+<tr><td>50</td><td>102.5TDc <span class="g g-Cubes">Cubes</span></td><td>x637.6M</td></tr>
+<tr><td>51</td><td>810.6TDc <span class="g g-Cubes">Cubes</span></td><td>x956.4M</td></tr>
+<tr><td>52</td><td>6.41QdDc <span class="g g-Cubes">Cubes</span></td><td>x1.43B</td></tr>
+<tr><td>53</td><td>50.72QdDc <span class="g g-Cubes">Cubes</span></td><td>x2.15B</td></tr>
+<tr><td>54</td><td>401.2QdDc <span class="g g-Cubes">Cubes</span></td><td>x3.23B</td></tr>
+<tr><td>55</td><td>3.17QnDc <span class="g g-Cubes">Cubes</span></td><td>x4.84B</td></tr>
+<tr><td>56</td><td>25.1QnDc <span class="g g-Cubes">Cubes</span></td><td>x7.26B</td></tr>
+<tr><td>57</td><td>198.6QnDc <span class="g g-Cubes">Cubes</span></td><td>x10.89B</td></tr>
+<tr><td>58</td><td>1.57SxDc <span class="g g-Cubes">Cubes</span></td><td>x16.34B</td></tr>
+<tr><td>59</td><td>12.42SxDc <span class="g g-Cubes">Cubes</span></td><td>x24.51B</td></tr>
+<tr><td>60</td><td>98.27SxDc <span class="g g-Cubes">Cubes</span></td><td>x36.77B</td></tr>
+<tr><td>61</td><td>777.3SxDc <span class="g g-Cubes">Cubes</span></td><td>x55.15B</td></tr>
+<tr><td>62</td><td>6.15SpDc <span class="g g-Cubes">Cubes</span></td><td>x82.73B</td></tr>
+<tr><td>63</td><td>48.63SpDc <span class="g g-Cubes">Cubes</span></td><td>x124.1B</td></tr>
+<tr><td>64</td><td>384.7SpDc <span class="g g-Cubes">Cubes</span></td><td>x186.1B</td></tr>
+<tr><td>65</td><td>3.04OcDc <span class="g g-Cubes">Cubes</span></td><td>x279.2B</td></tr>
+<tr><td>66</td><td>24.07OcDc <span class="g g-Cubes">Cubes</span></td><td>x418.8B</td></tr>
+<tr><td>67</td><td>190.4OcDc <span class="g g-Cubes">Cubes</span></td><td>x628.2B</td></tr>
+<tr><td>68</td><td>1.51NoDc <span class="g g-Cubes">Cubes</span></td><td>x942.3B</td></tr>
+<tr><td>69</td><td>11.91NoDc <span class="g g-Cubes">Cubes</span></td><td>x1.41T</td></tr>
+<tr><td>70</td><td>94.23NoDc <span class="g g-Cubes">Cubes</span></td><td>x2.12T</td></tr>
+<tr><td>71</td><td>745.3NoDc <span class="g g-Cubes">Cubes</span></td><td>x3.18T</td></tr>
+<tr><td>72</td><td>5.9Vt <span class="g g-Cubes">Cubes</span></td><td>x4.77T</td></tr>
+<tr><td>73</td><td>46.63Vt <span class="g g-Cubes">Cubes</span></td><td>x7.16T</td></tr>
+<tr><td>74</td><td>368.9Vt <span class="g g-Cubes">Cubes</span></td><td>x10.73T</td></tr>
+<tr><td>75</td><td>2.92UVt <span class="g g-Cubes">Cubes</span></td><td>x16.1T</td></tr>
+<tr><td>76</td><td>23.08UVt <span class="g g-Cubes">Cubes</span></td><td>x24.15T</td></tr>
+<tr><td>77</td><td>182.6UVt <span class="g g-Cubes">Cubes</span></td><td>x36.23T</td></tr>
+<tr><td>78</td><td>1.44DVt <span class="g g-Cubes">Cubes</span></td><td>x54.34T</td></tr>
+<tr><td>79</td><td>11.42DVt <span class="g g-Cubes">Cubes</span></td><td>x81.51T</td></tr>
+<tr><td>80</td><td>90.35DVt <span class="g g-Cubes">Cubes</span></td><td>x122.3T</td></tr>
+<tr><td>81</td><td>714.7DVt <span class="g g-Cubes">Cubes</span></td><td>x183.4T</td></tr>
+<tr><td>82</td><td>5.65TVt <span class="g g-Cubes">Cubes</span></td><td>x275.1T</td></tr>
+<tr><td>83</td><td>44.72TVt <span class="g g-Cubes">Cubes</span></td><td>x412.6T</td></tr>
+<tr><td>84</td><td>353.7TVt <span class="g g-Cubes">Cubes</span></td><td>x619T</td></tr>
+<tr><td>85</td><td>2.8QdVt <span class="g g-Cubes">Cubes</span></td><td>x928.4T</td></tr>
+<tr><td>86</td><td>22.13QdVt <span class="g g-Cubes">Cubes</span></td><td>x1.39Qd</td></tr>
+<tr><td>87</td><td>175.1QdVt <span class="g g-Cubes">Cubes</span></td><td>x2.09Qd</td></tr>
+<tr><td>88</td><td>1.38QnVt <span class="g g-Cubes">Cubes</span></td><td>x3.13Qd</td></tr>
+<tr><td>89</td><td>10.95QnVt <span class="g g-Cubes">Cubes</span></td><td>x4.7Qd</td></tr>
+<tr><td>90</td><td>86.64QnVt <span class="g g-Cubes">Cubes</span></td><td>x7.05Qd</td></tr>
+<tr><td>91</td><td>685.3QnVt <span class="g g-Cubes">Cubes</span></td><td>x10.58Qd</td></tr>
+<tr><td>92</td><td>5.42SxVt <span class="g g-Cubes">Cubes</span></td><td>x15.86Qd</td></tr>
+<tr><td>93</td><td>42.88SxVt <span class="g g-Cubes">Cubes</span></td><td>x23.8Qd</td></tr>
+<tr><td>94</td><td>339.2SxVt <span class="g g-Cubes">Cubes</span></td><td>x35.69Qd</td></tr>
+<tr><td>95</td><td>2.68SpVt <span class="g g-Cubes">Cubes</span></td><td>x53.54Qd</td></tr>
+<tr><td>96</td><td>21.22SpVt <span class="g g-Cubes">Cubes</span></td><td>x80.31Qd</td></tr>
+<tr><td>97</td><td>167.9SpVt <span class="g g-Cubes">Cubes</span></td><td>x120.5Qd</td></tr>
+<tr><td>98</td><td>1.33OcVt <span class="g g-Cubes">Cubes</span></td><td>x180.7Qd</td></tr>
+<tr><td>99</td><td>10.5OcVt <span class="g g-Cubes">Cubes</span></td><td>x271Qd</td></tr>
+<tr><td>100</td><td>83.08OcVt <span class="g g-Cubes">Cubes</span></td><td>x406.6Qd</td></tr>
+<tr><td>101</td><td>657.1OcVt <span class="g g-Cubes">Cubes</span></td><td>x609.8Qd</td></tr>
+<tr><td>102</td><td>5.2NoVt <span class="g g-Cubes">Cubes</span></td><td>x914.8Qd</td></tr>
+<tr><td>103</td><td>41.12NoVt <span class="g g-Cubes">Cubes</span></td><td>x1.37Qn</td></tr>
+<tr><td>104</td><td>325.2NoVt <span class="g g-Cubes">Cubes</span></td><td>x2.06Qn</td></tr>
+<tr><td>105</td><td>2.57Tg <span class="g g-Cubes">Cubes</span></td><td>x3.09Qn</td></tr>
+</table>
+</details>
+<h3 id="cubeupgrades-cubemulti">Cube Multi</h3>
+<p>Boosts <span class="g g-Cubes">Cubes</span> · 8 levels, up to 84 at Explosion Multi level 19 · x1 → x619T · [+4 Levels every Explosion Multi] · Total cost: 3.3Tg <span class="g g-Cubes">Cubes</span></p><details data-pagefind-ignore><summary>Levels (84)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>3 <span class="g g-Cubes">Cubes</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>39 <span class="g g-Cubes">Cubes</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>522 <span class="g g-Cubes">Cubes</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>6.9k <span class="g g-Cubes">Cubes</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>91.08k <span class="g g-Cubes">Cubes</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>1.2M <span class="g g-Cubes">Cubes</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>15.87M <span class="g g-Cubes">Cubes</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>209.5M <span class="g g-Cubes">Cubes</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>2.77B <span class="g g-Cubes">Cubes</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>36.5B <span class="g g-Cubes">Cubes</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>481.8B <span class="g g-Cubes">Cubes</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>6.36T <span class="g g-Cubes">Cubes</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>83.95T <span class="g g-Cubes">Cubes</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>1.11Qd <span class="g g-Cubes">Cubes</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>14.63Qd <span class="g g-Cubes">Cubes</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>193.1Qd <span class="g g-Cubes">Cubes</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>2.55Qn <span class="g g-Cubes">Cubes</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>33.64Qn <span class="g g-Cubes">Cubes</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>444.1Qn <span class="g g-Cubes">Cubes</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>5.86Sx <span class="g g-Cubes">Cubes</span></td><td>x3.33k</td></tr>
+<tr><td>21</td><td>77.37Sx <span class="g g-Cubes">Cubes</span></td><td>x4.99k</td></tr>
+<tr><td>22</td><td>1.02Sp <span class="g g-Cubes">Cubes</span></td><td>x7.48k</td></tr>
+<tr><td>23</td><td>13.48Sp <span class="g g-Cubes">Cubes</span></td><td>x11.22k</td></tr>
+<tr><td>24</td><td>178Sp <span class="g g-Cubes">Cubes</span></td><td>x16.83k</td></tr>
+<tr><td>25</td><td>2.35Oc <span class="g g-Cubes">Cubes</span></td><td>x25.25k</td></tr>
+<tr><td>26</td><td>31.01Oc <span class="g g-Cubes">Cubes</span></td><td>x37.88k</td></tr>
+<tr><td>27</td><td>409.3Oc <span class="g g-Cubes">Cubes</span></td><td>x56.82k</td></tr>
+<tr><td>28</td><td>5.4No <span class="g g-Cubes">Cubes</span></td><td>x85.22k</td></tr>
+<tr><td>29</td><td>71.32No <span class="g g-Cubes">Cubes</span></td><td>x127.8k</td></tr>
+<tr><td>30</td><td>941.4No <span class="g g-Cubes">Cubes</span></td><td>x191.8k</td></tr>
+<tr><td>31</td><td>12.43Dc <span class="g g-Cubes">Cubes</span></td><td>x287.6k</td></tr>
+<tr><td>32</td><td>164Dc <span class="g g-Cubes">Cubes</span></td><td>x431.4k</td></tr>
+<tr><td>33</td><td>2.17UDc <span class="g g-Cubes">Cubes</span></td><td>x647.2k</td></tr>
+<tr><td>34</td><td>28.58UDc <span class="g g-Cubes">Cubes</span></td><td>x970.7k</td></tr>
+<tr><td>35</td><td>377.3UDc <span class="g g-Cubes">Cubes</span></td><td>x1.46M</td></tr>
+<tr><td>36</td><td>4.98DDc <span class="g g-Cubes">Cubes</span></td><td>x2.18M</td></tr>
+<tr><td>37</td><td>65.73DDc <span class="g g-Cubes">Cubes</span></td><td>x3.28M</td></tr>
+<tr><td>38</td><td>867.7DDc <span class="g g-Cubes">Cubes</span></td><td>x4.91M</td></tr>
+<tr><td>39</td><td>11.45TDc <span class="g g-Cubes">Cubes</span></td><td>x7.37M</td></tr>
+<tr><td>40</td><td>151.2TDc <span class="g g-Cubes">Cubes</span></td><td>x11.06M</td></tr>
+<tr><td>41</td><td>2QdDc <span class="g g-Cubes">Cubes</span></td><td>x16.59M</td></tr>
+<tr><td>42</td><td>26.34QdDc <span class="g g-Cubes">Cubes</span></td><td>x24.88M</td></tr>
+<tr><td>43</td><td>347.7QdDc <span class="g g-Cubes">Cubes</span></td><td>x37.32M</td></tr>
+<tr><td>44</td><td>4.59QnDc <span class="g g-Cubes">Cubes</span></td><td>x55.98M</td></tr>
+<tr><td>45</td><td>60.59QnDc <span class="g g-Cubes">Cubes</span></td><td>x83.97M</td></tr>
+<tr><td>46</td><td>799.7QnDc <span class="g g-Cubes">Cubes</span></td><td>x125.9M</td></tr>
+<tr><td>47</td><td>10.56SxDc <span class="g g-Cubes">Cubes</span></td><td>x188.9M</td></tr>
+<tr><td>48</td><td>139.3SxDc <span class="g g-Cubes">Cubes</span></td><td>x283.4M</td></tr>
+<tr><td>49</td><td>1.84SpDc <span class="g g-Cubes">Cubes</span></td><td>x425.1M</td></tr>
+<tr><td>50</td><td>24.28SpDc <span class="g g-Cubes">Cubes</span></td><td>x637.6M</td></tr>
+<tr><td>51</td><td>320.5SpDc <span class="g g-Cubes">Cubes</span></td><td>x956.4M</td></tr>
+<tr><td>52</td><td>4.23OcDc <span class="g g-Cubes">Cubes</span></td><td>x1.43B</td></tr>
+<tr><td>53</td><td>55.84OcDc <span class="g g-Cubes">Cubes</span></td><td>x2.15B</td></tr>
+<tr><td>54</td><td>737.1OcDc <span class="g g-Cubes">Cubes</span></td><td>x3.23B</td></tr>
+<tr><td>55</td><td>9.73NoDc <span class="g g-Cubes">Cubes</span></td><td>x4.84B</td></tr>
+<tr><td>56</td><td>128.4NoDc <span class="g g-Cubes">Cubes</span></td><td>x7.26B</td></tr>
+<tr><td>57</td><td>1.7Vt <span class="g g-Cubes">Cubes</span></td><td>x10.89B</td></tr>
+<tr><td>58</td><td>22.38Vt <span class="g g-Cubes">Cubes</span></td><td>x16.34B</td></tr>
+<tr><td>59</td><td>295.4Vt <span class="g g-Cubes">Cubes</span></td><td>x24.51B</td></tr>
+<tr><td>60</td><td>3.9UVt <span class="g g-Cubes">Cubes</span></td><td>x36.77B</td></tr>
+<tr><td>61</td><td>51.47UVt <span class="g g-Cubes">Cubes</span></td><td>x55.15B</td></tr>
+<tr><td>62</td><td>679.4UVt <span class="g g-Cubes">Cubes</span></td><td>x82.73B</td></tr>
+<tr><td>63</td><td>8.97DVt <span class="g g-Cubes">Cubes</span></td><td>x124.1B</td></tr>
+<tr><td>64</td><td>118.4DVt <span class="g g-Cubes">Cubes</span></td><td>x186.1B</td></tr>
+<tr><td>65</td><td>1.56TVt <span class="g g-Cubes">Cubes</span></td><td>x279.2B</td></tr>
+<tr><td>66</td><td>20.63TVt <span class="g g-Cubes">Cubes</span></td><td>x418.8B</td></tr>
+<tr><td>67</td><td>272.3TVt <span class="g g-Cubes">Cubes</span></td><td>x628.2B</td></tr>
+<tr><td>68</td><td>3.59QdVt <span class="g g-Cubes">Cubes</span></td><td>x942.3B</td></tr>
+<tr><td>69</td><td>47.44QdVt <span class="g g-Cubes">Cubes</span></td><td>x1.41T</td></tr>
+<tr><td>70</td><td>626.2QdVt <span class="g g-Cubes">Cubes</span></td><td>x2.12T</td></tr>
+<tr><td>71</td><td>8.27QnVt <span class="g g-Cubes">Cubes</span></td><td>x3.18T</td></tr>
+<tr><td>72</td><td>109.1QnVt <span class="g g-Cubes">Cubes</span></td><td>x4.77T</td></tr>
+<tr><td>73</td><td>1.44SxVt <span class="g g-Cubes">Cubes</span></td><td>x7.16T</td></tr>
+<tr><td>74</td><td>19.01SxVt <span class="g g-Cubes">Cubes</span></td><td>x10.73T</td></tr>
+<tr><td>75</td><td>251SxVt <span class="g g-Cubes">Cubes</span></td><td>x16.1T</td></tr>
+<tr><td>76</td><td>3.31SpVt <span class="g g-Cubes">Cubes</span></td><td>x24.15T</td></tr>
+<tr><td>77</td><td>43.73SpVt <span class="g g-Cubes">Cubes</span></td><td>x36.23T</td></tr>
+<tr><td>78</td><td>577.2SpVt <span class="g g-Cubes">Cubes</span></td><td>x54.34T</td></tr>
+<tr><td>79</td><td>7.62OcVt <span class="g g-Cubes">Cubes</span></td><td>x81.51T</td></tr>
+<tr><td>80</td><td>100.6OcVt <span class="g g-Cubes">Cubes</span></td><td>x122.3T</td></tr>
+<tr><td>81</td><td>1.33NoVt <span class="g g-Cubes">Cubes</span></td><td>x183.4T</td></tr>
+<tr><td>82</td><td>17.52NoVt <span class="g g-Cubes">Cubes</span></td><td>x275.1T</td></tr>
+<tr><td>83</td><td>231.3NoVt <span class="g g-Cubes">Cubes</span></td><td>x412.6T</td></tr>
+<tr><td>84</td><td>3.05Tg <span class="g g-Cubes">Cubes</span></td><td>x619T</td></tr>
+</table>
+</details>
+<h3 id="cubeupgrades-cubeice">Ice Multi</h3>
+<p>Boosts <span class="g g-Ice">Ice</span> · 2 levels, up to 20 at Explosion Multi level 18 · x1 → x3.33k · [+1 Level every Explosion Multi] · Total cost: 9.89SxVt <span class="g g-Cubes">Cubes</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>5 <span class="g g-Cubes">Cubes</span></td><td>x1.5</td></tr>
+<tr><td>2</td><td>95k <span class="g g-Cubes">Cubes</span></td><td>x2.25</td></tr>
+<tr><td>3</td><td>1.8B <span class="g g-Cubes">Cubes</span></td><td>x3.38</td></tr>
+<tr><td>4</td><td>34.29T <span class="g g-Cubes">Cubes</span></td><td>x5.06</td></tr>
+<tr><td>5</td><td>651.6Qd <span class="g g-Cubes">Cubes</span></td><td>x7.59</td></tr>
+<tr><td>6</td><td>12.38Sx <span class="g g-Cubes">Cubes</span></td><td>x11.39</td></tr>
+<tr><td>7</td><td>235.2Sp <span class="g g-Cubes">Cubes</span></td><td>x17.09</td></tr>
+<tr><td>8</td><td>4.47No <span class="g g-Cubes">Cubes</span></td><td>x25.63</td></tr>
+<tr><td>9</td><td>84.92Dc <span class="g g-Cubes">Cubes</span></td><td>x38.44</td></tr>
+<tr><td>10</td><td>1.61DDc <span class="g g-Cubes">Cubes</span></td><td>x57.67</td></tr>
+<tr><td>11</td><td>30.66TDc <span class="g g-Cubes">Cubes</span></td><td>x86.5</td></tr>
+<tr><td>12</td><td>582.5QdDc <span class="g g-Cubes">Cubes</span></td><td>x129.7</td></tr>
+<tr><td>13</td><td>11.07SxDc <span class="g g-Cubes">Cubes</span></td><td>x194.6</td></tr>
+<tr><td>14</td><td>210.3SpDc <span class="g g-Cubes">Cubes</span></td><td>x291.9</td></tr>
+<tr><td>15</td><td>4NoDc <span class="g g-Cubes">Cubes</span></td><td>x437.9</td></tr>
+<tr><td>16</td><td>75.91Vt <span class="g g-Cubes">Cubes</span></td><td>x656.8</td></tr>
+<tr><td>17</td><td>1.44DVt <span class="g g-Cubes">Cubes</span></td><td>x985.3</td></tr>
+<tr><td>18</td><td>27.4TVt <span class="g g-Cubes">Cubes</span></td><td>x1.48k</td></tr>
+<tr><td>19</td><td>520.6QdVt <span class="g g-Cubes">Cubes</span></td><td>x2.22k</td></tr>
+<tr><td>20</td><td>9.89SxVt <span class="g g-Cubes">Cubes</span></td><td>x3.33k</td></tr>
+</table>
+</details>
+<h3 id="cubeupgrades-cubeexplosions">Explosion Multi</h3>
+<p>Boosts <span class="g g-Explosions">Explosions</span> · 20 levels · x1 → x10Dog · [Each Level gives more] · Total cost: 20Tg <span class="g g-Cubes">Cubes</span></p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>2T <span class="g g-Cubes">Cubes</span></td><td>x1k</td></tr>
+<tr><td>2</td><td>10Qd <span class="g g-Cubes">Cubes</span></td><td>x10M</td></tr>
+<tr><td>3</td><td>60Qn <span class="g g-Cubes">Cubes</span></td><td>x1T</td></tr>
+<tr><td>4</td><td>200Sx <span class="g g-Cubes">Cubes</span></td><td>x1Qn</td></tr>
+<tr><td>5</td><td>60Sp <span class="g g-Cubes">Cubes</span></td><td>x10Sp</td></tr>
+<tr><td>6</td><td>30Oc <span class="g g-Cubes">Cubes</span></td><td>x1Dc</td></tr>
+<tr><td>7</td><td>1UDc <span class="g g-Cubes">Cubes</span></td><td>x1TDc</td></tr>
+<tr><td>8</td><td>100UDc <span class="g g-Cubes">Cubes</span></td><td>x10SxDc</td></tr>
+<tr><td>9</td><td>30DDc <span class="g g-Cubes">Cubes</span></td><td>x1Vt</td></tr>
+<tr><td>10</td><td>200QdDc <span class="g g-Cubes">Cubes</span></td><td>x1QdVt</td></tr>
+<tr><td>11</td><td>40QnDc <span class="g g-Cubes">Cubes</span></td><td>x10OcVt</td></tr>
+<tr><td>12</td><td>10SxDc <span class="g g-Cubes">Cubes</span></td><td>x1TTg</td></tr>
+<tr><td>13</td><td>100SpDc <span class="g g-Cubes">Cubes</span></td><td>x1OcTg</td></tr>
+<tr><td>14</td><td>700OcDc <span class="g g-Cubes">Cubes</span></td><td>x10Tqg</td></tr>
+<tr><td>15</td><td>10Vt <span class="g g-Cubes">Cubes</span></td><td>x1Noqg</td></tr>
+<tr><td>16</td><td>1UVt <span class="g g-Cubes">Cubes</span></td><td>x1QnQg</td></tr>
+<tr><td>17</td><td>30DVt <span class="g g-Cubes">Cubes</span></td><td>x10Usg</td></tr>
+<tr><td>18</td><td>10TVt <span class="g g-Cubes">Cubes</span></td><td>x1Ocsg</td></tr>
+<tr><td>19</td><td>300SxVt <span class="g g-Cubes">Cubes</span></td><td>x1QnSg</td></tr>
+<tr><td>20</td><td>20Tg <span class="g g-Cubes">Cubes</span></td><td>x10Dog</td></tr>
+</table>
+</details>
+<h3 id="cubeupgrades-cubecombo">Combo Boost</h3>
+<p>Boosts <span class="g g-BlockComboBoost">Combo Boost</span> · 4 levels, up to 20 at Explosion Multi level 6 · x1 → x3 · [+4 Levels every Explosion Multi] · Total cost: 3.2Dc <span class="g g-Cubes">Cubes</span> · Unlocked at: Explosion Multi level 2</p><details data-pagefind-ignore><summary>Levels (20)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>390T <span class="g g-Cubes">Cubes</span></td><td>x1.1</td></tr>
+<tr><td>2</td><td>3.84Qd <span class="g g-Cubes">Cubes</span></td><td>x1.2</td></tr>
+<tr><td>3</td><td>37.76Qd <span class="g g-Cubes">Cubes</span></td><td>x1.3</td></tr>
+<tr><td>4</td><td>371.6Qd <span class="g g-Cubes">Cubes</span></td><td>x1.4</td></tr>
+<tr><td>5</td><td>3.66Qn <span class="g g-Cubes">Cubes</span></td><td>x1.5</td></tr>
+<tr><td>6</td><td>35.98Qn <span class="g g-Cubes">Cubes</span></td><td>x1.6</td></tr>
+<tr><td>7</td><td>354Qn <span class="g g-Cubes">Cubes</span></td><td>x1.7</td></tr>
+<tr><td>8</td><td>3.48Sx <span class="g g-Cubes">Cubes</span></td><td>x1.8</td></tr>
+<tr><td>9</td><td>34.28Sx <span class="g g-Cubes">Cubes</span></td><td>x1.9</td></tr>
+<tr><td>10</td><td>337.3Sx <span class="g g-Cubes">Cubes</span></td><td>x2</td></tr>
+<tr><td>11</td><td>3.32Sp <span class="g g-Cubes">Cubes</span></td><td>x2.1</td></tr>
+<tr><td>12</td><td>32.66Sp <span class="g g-Cubes">Cubes</span></td><td>x2.2</td></tr>
+<tr><td>13</td><td>321.4Sp <span class="g g-Cubes">Cubes</span></td><td>x2.3</td></tr>
+<tr><td>14</td><td>3.16Oc <span class="g g-Cubes">Cubes</span></td><td>x2.4</td></tr>
+<tr><td>15</td><td>31.12Oc <span class="g g-Cubes">Cubes</span></td><td>x2.5</td></tr>
+<tr><td>16</td><td>306.2Oc <span class="g g-Cubes">Cubes</span></td><td>x2.6</td></tr>
+<tr><td>17</td><td>3.01No <span class="g g-Cubes">Cubes</span></td><td>x2.7</td></tr>
+<tr><td>18</td><td>29.65No <span class="g g-Cubes">Cubes</span></td><td>x2.8</td></tr>
+<tr><td>19</td><td>291.7No <span class="g g-Cubes">Cubes</span></td><td>x2.9</td></tr>
+<tr><td>20</td><td>2.87Dc <span class="g g-Cubes">Cubes</span></td><td>x3</td></tr>
+</table>
+</details>
+<h3 id="cubeupgrades-cubefit">Fitting Blocks</h3>
+<p>Boosts <span class="g g-BlockFitChance">Fitting Blocks</span> · 5 levels, up to 25 at Explosion Multi level 8 · +0% → +25% · [Chance a dealt piece fits the board] · Total cost: 8.82DDc <span class="g g-Cubes">Cubes</span> · Unlocked at: Explosion Multi level 4</p><details data-pagefind-ignore><summary>Levels (25)</summary>
+<table class="levels">
+<tr><th>Level</th><th>Cost</th><th>Total boost</th></tr>
+<tr><td>1</td><td>14Sx <span class="g g-Cubes">Cubes</span></td><td>+1%</td></tr>
+<tr><td>2</td><td>76.58Sx <span class="g g-Cubes">Cubes</span></td><td>+2%</td></tr>
+<tr><td>3</td><td>418.9Sx <span class="g g-Cubes">Cubes</span></td><td>+3%</td></tr>
+<tr><td>4</td><td>2.29Sp <span class="g g-Cubes">Cubes</span></td><td>+4%</td></tr>
+<tr><td>5</td><td>12.53Sp <span class="g g-Cubes">Cubes</span></td><td>+5%</td></tr>
+<tr><td>6</td><td>68.56Sp <span class="g g-Cubes">Cubes</span></td><td>+6%</td></tr>
+<tr><td>7</td><td>375Sp <span class="g g-Cubes">Cubes</span></td><td>+7%</td></tr>
+<tr><td>8</td><td>2.05Oc <span class="g g-Cubes">Cubes</span></td><td>+8%</td></tr>
+<tr><td>9</td><td>11.22Oc <span class="g g-Cubes">Cubes</span></td><td>+9%</td></tr>
+<tr><td>10</td><td>61.38Oc <span class="g g-Cubes">Cubes</span></td><td>+10%</td></tr>
+<tr><td>11</td><td>335.7Oc <span class="g g-Cubes">Cubes</span></td><td>+11%</td></tr>
+<tr><td>12</td><td>1.84No <span class="g g-Cubes">Cubes</span></td><td>+12%</td></tr>
+<tr><td>13</td><td>10.05No <span class="g g-Cubes">Cubes</span></td><td>+13%</td></tr>
+<tr><td>14</td><td>54.95No <span class="g g-Cubes">Cubes</span></td><td>+14%</td></tr>
+<tr><td>15</td><td>300.6No <span class="g g-Cubes">Cubes</span></td><td>+15%</td></tr>
+<tr><td>16</td><td>1.64Dc <span class="g g-Cubes">Cubes</span></td><td>+16%</td></tr>
+<tr><td>17</td><td>8.99Dc <span class="g g-Cubes">Cubes</span></td><td>+17%</td></tr>
+<tr><td>18</td><td>49.19Dc <span class="g g-Cubes">Cubes</span></td><td>+18%</td></tr>
+<tr><td>19</td><td>269.1Dc <span class="g g-Cubes">Cubes</span></td><td>+19%</td></tr>
+<tr><td>20</td><td>1.47UDc <span class="g g-Cubes">Cubes</span></td><td>+20%</td></tr>
+<tr><td>21</td><td>8.05UDc <span class="g g-Cubes">Cubes</span></td><td>+21%</td></tr>
+<tr><td>22</td><td>44.04UDc <span class="g g-Cubes">Cubes</span></td><td>+22%</td></tr>
+<tr><td>23</td><td>240.9UDc <span class="g g-Cubes">Cubes</span></td><td>+23%</td></tr>
+<tr><td>24</td><td>1.32DDc <span class="g g-Cubes">Cubes</span></td><td>+24%</td></tr>
+<tr><td>25</td><td>7.21DDc <span class="g g-Cubes">Cubes</span></td><td>+25%</td></tr>
+</table>
+</details>
+</section>
+<section data-pagefind-ignore class="see-also">
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="./block-tree.html">Block Tree</a></li>
+<li><a href="./block-rune.html">Block Rune</a></li>
+<li><a href="./snow-rolling.html">Snowball Rolling</a></li>
+<li><a href="./dimension-4.html">Dimension 4</a></li>
+</ul>
+</section>
+    </main>
+
+    <footer>
+        <nav class="footer-links" aria-label="Community links">
+            <a href="https://discord.gg/XBvBhQdjx7" target="_blank" rel="noopener noreferrer" title="Join the Discord">
+                <img src="../assets/discord.png" alt="" width="24" height="18">Discord
+            </a>
+            <a href="https://www.roblox.com/communities/142244669/OG-Incrementals" target="_blank" rel="noopener noreferrer" title="Join the Roblox group">
+                <img src="../assets/og.png" alt="" width="18" height="18">Roblox group
+            </a>
+            <a href="https://www.roblox.com/games/94712605292020/TNT-Incremental-2" target="_blank" rel="noopener noreferrer" title="Play TNT Incremental 2 on Roblox">
+                <img src="../assets/roblox.svg" alt="" width="18" height="18">Play TNT Incremental 2
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

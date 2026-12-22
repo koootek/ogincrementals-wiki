@@ -467,6 +467,18 @@ svg.hexmap.star {
     background: none;
 }
 
+/* The Star Tree is wider than the page: keep it readable and let it scroll sideways */
+.star-wrap {
+    overflow-x: auto;
+}
+
+@media (min-width: 701px) {
+    .star-wrap svg.hexmap.star {
+        max-width: none;
+        width: 1520px;
+    }
+}
+
 .tree-hint {
     display: none;
     margin: 0 0 6px;
